@@ -1,0 +1,2 @@
+﻿q1_months_in_menu,q1_scrape_month,q1_avg_price,q1_avg_real_price,q1_cpi,q1_inflation_mom,q1_note,q2_n_healthy,q2_n_fast_food,q2_mean_healthy,q2_mean_fast_food,q2_t_stat,q2_p_value,q2_cohens_d,q3_note
+1,2025-12-01,252.97650771388498,,,,Snapshot: compares avg menu prices with CPI/inflation level in the scrape month.,122,1304,125.15983606557377,264.93481595092027,-7.372332774285803,2.512029635872278e-12,-0.47345039523047056,Not enough rows for regression (need ~20+ with rating).

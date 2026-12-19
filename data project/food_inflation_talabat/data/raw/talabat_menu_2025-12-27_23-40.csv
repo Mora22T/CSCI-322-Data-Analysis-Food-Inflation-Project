@@ -1,0 +1,1346 @@
+﻿restaurant_name,food_item,price,category,rating,scrape_date
+Big Zack,Ranch Wrap,95.0,Picks for you 🔥,,2025-12-27T23:40:45
+Big Zack,Crunch Box 3 Pieces,250.0,Picks for you 🔥,,2025-12-27T23:40:45
+Big Zack,Big Family Offer,1197.0,Zack's Festival,,2025-12-27T23:40:45
+Big Zack,Original Wrap,95.0,Wrap,,2025-12-27T23:40:45
+Big Zack,Ranch Wrap,95.0,Wrap,,2025-12-27T23:40:45
+Big Zack,Solo Box 2 Pieces,190.0,Fried Chicken Pieces,,2025-12-27T23:40:45
+Big Zack,Crunch Box 3 Pieces,250.0,Fried Chicken Pieces,,2025-12-27T23:40:45
+Big Zack,Big Box 4 Pieces,295.0,Fried Chicken Pieces,,2025-12-27T23:40:45
+Big Zack,Party Box 8 Pieces ,650.0,Fried Chicken Pieces,,2025-12-27T23:40:45
+Big Zack,Box 12 Pieces,900.0,Fried Chicken Pieces,,2025-12-27T23:40:45
+Big Zack,Box 16 Pieces,1200.0,Fried Chicken Pieces,,2025-12-27T23:40:45
+Big Zack,Box 20 Pieces,1550.0,Fried Chicken Pieces,,2025-12-27T23:40:45
+Big Zack,Chicken Tender Meal,175.0,Magic Meal,,2025-12-27T23:40:45
+Big Zack,Chicken Sandwich Meal,160.0,Magic Meal,,2025-12-27T23:40:45
+Big Zack,3 Chicken Tender Pieces Meal,175.0,Meals,,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Half Grilled Chicken Platter,250.0,Picks for you 🔥,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Orzo Soup,40.0,Picks for you 🔥,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Basmati Rice,55.0,Picks for you 🔥,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Cream Of Chicken With Mushroom Soup,90.0,Picks for you 🔥,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Sunny Side Up Eggs,65.0,Breakfast,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Omelette,65.0,Breakfast,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Cheese Omelette,80.0,Breakfast,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Spanish Omelette,75.0,Breakfast,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Shakshouka,65.0,Breakfast,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Cheese With Tomatoes,65.0,Breakfast,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Cheese With Thyme,65.0,Breakfast,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Chicken Strips,115.0,Appetizers,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Onion Rings,50.0,Appetizers,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Lebanese Meat Sambousek,80.0,Appetizers,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Lebanese Cheese Sambousek,65.0,Appetizers,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Buffalo Chicken Wings,120.0,Appetizers,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Fried Mozzarella Cheese ,70.0,Appetizers,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mombar Platter,105.0,Appetizers,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Orzo Soup,40.0,Soups,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Cream Of Chicken With Mushroom Soup,90.0,Soups,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Cream Of Chicken Soup,75.0,Soups,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Vegetables With Smoked Beef Soup,105.0,Soups,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Shish Tawook Sandwich,150.0,Sandwiches,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Chicken Fajita Sandwich,140.0,Sandwiches,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Cheese Chicken Roll Sandwich,200.0,Sandwiches,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Grilled Sausage Sandwich,150.0,Sandwiches,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Alexandrian Sausage Sandwich,150.0,Sandwiches,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Kofta Sandwich,155.0,Sandwiches,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mix Sahraan Platter Thigh,290.0,Grills Platters,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Half Grilled Chicken Platter,250.0,Grills Platters,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Kebab And Kofta Platter,400.0,Grills Platters,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Shish Tawook Platter,265.0,Grills Platters,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Ribs Platter,480.0,Grills Platters,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mix Grill Platter,375.0,Grills Platters,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Kofta Platter,290.0,Grills Platters,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Chicken Kofta Platter,230.0,Grills Platters,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Stuffed Pigeon,215.0,Grills,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Whole Charcoal Grilled Chicken,420.0,Grills,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Half Charcoal Grilled Chicken,210.0,Grills,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,War2et Lahm,315.0,Casseroles,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,War2et Oriental Sausage,250.0,Casseroles,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Meat With Onion Casserole,300.0,Casseroles,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Okra With Meat Casserole,315.0,Casseroles,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Meat Fatteh,290.0,Casseroles,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Chicken Liver With Pomegranate Molasses Pan,170.0,Pans,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Grilled Oriental Sausage Pan,205.0,Pans,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Liver With Leia Pan,225.0,Pans,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Alexandrian Sausage Pan,205.0,Pans,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Alexandrian Liver Pan,215.0,Pans,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Chicken Liver Pan,170.0,Pans,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Hawawshi Loaf ,100.0,Hawawshi,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Hawawshi With Cheddar Cheese Loaf ,115.0,Hawawshi,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Hawawshi With Mozzarella Cheese Loaf ,120.0,Hawawshi,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,El Lama Tray,1440.0,Trays,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mazagangi Tray,1750.0,Trays,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Sahran Tray,2625.0,Trays,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,El Sohab Tray,1625.0,Trays,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,El Akeel Tray,1315.0,Trays,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Arrabbiata Pasta,90.0,Pastas,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Fettuccine Alfredo Pasta,190.0,Pastas,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Negresco,200.0,Pastas,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Oriental Sausage with Cream Pasta,200.0,Pastas,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Meat Balls Spaghetti,190.0,Pastas,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Italian Meat Balls Pasta,205.0,Pastas,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter, Fried Mac And Cheese Pasta,240.0,Pastas,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Chicken Mac And Cheese,230.0,Pastas,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Greek Salad,95.0,Salads,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Green Salad,25.0,Salads,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Sesame Paste Salad,30.0,Salads,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Fattoush,70.0,Salads,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Coleslaw Salad,40.0,Salads,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Yogurt With Cucumber Salad,30.0,Salads,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Sautéed Vegetables,55.0,Side Items,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mashed Potatoes,50.0,Side Items,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Basmati Rice,55.0,Side Items,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,French Fries,50.0,Side Items,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Cheesecake,95.0,Desserts,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Molten Cake,100.0,Desserts,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Brownies,90.0,Desserts,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Fruit Salad,95.0,Desserts,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Peach Juice,75.0,Fresh Juices,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Kiwi Juice,80.0,Fresh Juices,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Pineapple Juice,75.0,Fresh Juices,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Lemon Mint Juice,55.0,Fresh Juices,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Banana With Milk Juice,70.0,Fresh Juices,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Lemon Juice,50.0,Fresh Juices,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Strawberry Juice,70.0,Fresh Juices,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Guava Juice,70.0,Fresh Juices,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Orange Juice,70.0,Fresh Juices,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mango Juice,70.0,Fresh Juices,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Hulk Cocktail,75.0,Cocktails,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Kiwi Splash Cocktail,90.0,Cocktails,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Banana Berry Cocktail,80.0,Cocktails,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Banana Bounty Cocktail,80.0,Cocktails,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Hawaii Cocktail,95.0,Cocktails,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mojito Cocktail,75.0,Cocktails,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Sun Shine Cocktail,75.0,Cocktails,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Vanilla Milkshake,80.0,Milkshakes,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mango Milkshake,80.0,Milkshakes,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Strawberry Milkshake,80.0,Milkshakes,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Oreo Milkshake,95.0,Milkshakes,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Chocolate Milkshake,80.0,Milkshakes,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Caramel Milkshake,80.0,Milkshakes,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Blueberry Milkshake,80.0,Milkshakes,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Hohoz Milkshake,90.0,Milkshakes,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Twinkes Milkshake,90.0,Milkshakes,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Nutella Chocolate Milkshake,80.0,Milkshakes,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Sahraan Yogurt,80.0,Yoghurt Drinks,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Frappuccino,80.0,Frappé,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mocha Brownies Frappe,100.0,Frappé,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mirinda Apple Can,30.0,Cold Beverages,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,7 Up Can,30.0,Cold Beverages,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Birell Can,40.0,Cold Beverages,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Fayrouz Can,40.0,Cold Beverages,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Red Bull,75.0,Cold Beverages,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Iced Mocha,75.0,Cold Beverages,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Iced Chocolate,70.0,Cold Beverages,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Iced Latte,70.0,Cold Beverages,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mineral Water,16.0,Cold Beverages,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Pepsi Can,30.0,Cold Beverages,4.0,2025-12-27T23:40:45
+Half Grilled Chicken Platter,Mirinda Orange Can,20.0,Cold Beverages,4.0,2025-12-27T23:40:45
+Grilled Chicken,Cream Of Chicken And Mushroom Soup,109.0,Picks for you 🔥,,2025-12-27T23:40:45
+Grilled Chicken,Cream Of Chicken Soup,109.0,Picks for you 🔥,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Caesar Salad,274.0,Picks for you 🔥,,2025-12-27T23:40:45
+Grilled Chicken,Cream Of Chicken Soup,109.0,Soups,,2025-12-27T23:40:45
+Grilled Chicken,Cream Of Chicken And Mushroom Soup,109.0,Soups,,2025-12-27T23:40:45
+Grilled Chicken,Cream Of Tomato Soup,109.0,Soups,,2025-12-27T23:40:45
+Grilled Chicken,Cream Of Mushroom Soup,109.0,Soups,,2025-12-27T23:40:45
+Grilled Chicken,Chicken Veggie Soup,109.0,Soups,,2025-12-27T23:40:45
+Grilled Chicken,Seafood Chowder Soup,120.0,Soups,,2025-12-27T23:40:45
+Grilled Chicken,Classic Onion Soup,109.0,Soups,,2025-12-27T23:40:45
+Grilled Chicken,The Jumbo Combo,434.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Spectra Veggie Combo,434.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Cheese Quasadilla,228.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Fried Mozzarella,149.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Fried Mushroom,149.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Onion Rings,149.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Seafood Combo,559.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Fried Shrimp,320.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Fried Calamari,206.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Fish Fingers,206.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Chicken Strips,170.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Triple Cheese Nachos ,285.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Spring Rolls,149.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Mushroom,149.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Chicken Tacos,206.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Mac And Cheese Balls,149.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Crunchy Chicken Quasadilla,331.0,Starters,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Caesar Salad,274.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Spectra Seafood Caesar Salad,388.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Spectra Chef Salad,320.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Greek Salad,228.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Nicoise Salad,342.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Tuna Salad,320.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Mix Cheese Salad,320.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Mexican Chicken Salad,320.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken With Fresh Mushroom Salad,320.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Italian Chicken Salad,320.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Hickory Smoked Chicken Salad,320.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Salmon Caesar Salad,434.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Shrimp Caesar Salad,388.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Caesar Salad,171.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Spectra Grilled Chicken Caesar Salad,342.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Mix Green Salad,171.0,Salads,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Fajita,411.0,Chicken Platters,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Fajita And Beef Combo,639.0,Chicken Platters,,2025-12-27T23:40:45
+Grilled Chicken,Chicken Combo II,1015.0,Chicken Platters,,2025-12-27T23:40:45
+Grilled Chicken,Chicken Combo III,1425.0,Chicken Platters,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken With Pasta,365.0,Chicken Platters,,2025-12-27T23:40:45
+Grilled Chicken,Blue Ripple Combo Ii,1129.0,Blue Ripple Platters,,2025-12-27T23:40:45
+Grilled Chicken,Blue Ripple Combo Iii,1619.0,Blue Ripple Platters,,2025-12-27T23:40:45
+Grilled Chicken,Mix Chicken Blue Ripple,445.0,Blue Ripple Platters,,2025-12-27T23:40:45
+Grilled Chicken,Beef Steak And Chicken Combo Iii,2041.0,Beef Platters,,2025-12-27T23:40:45
+Grilled Chicken,Beef Steak And Chicken Combo Ii,1368.0,Beef Platters,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Jumbo Beef Fajita,616.0,Beef Platters,,2025-12-27T23:40:45
+Grilled Chicken,Spectra Grilled Fillet Plate,582.0,Beef Platters,,2025-12-27T23:40:45
+Grilled Chicken,Ribeye Combo III,1881.0,Rib-Eye Platters,,2025-12-27T23:40:45
+Grilled Chicken,Ribeye Combo II,1243.0,Rib-Eye Platters,,2025-12-27T23:40:45
+Grilled Chicken,Jumbo Ribeye Fajita With Side Dish,582.0,Rib-Eye Platters,,2025-12-27T23:40:45
+Grilled Chicken,T Bone And New York Steak Combo,1653.0,New York Steak,,2025-12-27T23:40:45
+Grilled Chicken,Tomahawk And Bolognese Steak Combo,1881.0,Tomahawk Platters,,2025-12-27T23:40:45
+Grilled Chicken,Green Bean Rice,92.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,Spectra Fries,97.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,Seafood Rice,103.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,French Fries,80.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,Spinach,97.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,Mexican Rice,86.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,Mashed Potatoes,92.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,Rice,86.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,Sauteed Vegetables,97.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,Croquette Potatoes,97.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,Sweet Corn,97.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,Corn On The Cob,97.0,Side Items,,2025-12-27T23:40:45
+Grilled Chicken,Mix Fish Plate,377.0,Seafood,,2025-12-27T23:40:45
+Grilled Chicken,Seafood Fajita,570.0,Seafood,,2025-12-27T23:40:45
+Grilled Chicken,Seafood Combo II,981.0,Seafood,,2025-12-27T23:40:45
+Grilled Chicken,Salmon Combo,1699.0,Seafood,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken,228.0,Limited Chicken Plates,,2025-12-27T23:40:45
+Grilled Chicken,Fried Chicken,228.0,Limited Chicken Plates,,2025-12-27T23:40:45
+Grilled Chicken,Chicken Strips Meal,228.0,Limited Chicken Plates,,2025-12-27T23:40:45
+Grilled Chicken,Crunchy Chicken Meal,228.0,Limited Chicken Plates,,2025-12-27T23:40:45
+Grilled Chicken,Spaghetti Bolognaise,285.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Alfredo Chicken Mozzarella,365.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Seafood Pasta,479.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Arabiatta Penne Pasta,251.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Chicken Chinese Noodles,331.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Seafood Chinese Noodles,479.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Veggie Chinese Noodles,285.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Shrimp Pasta,479.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Cheese Pasta,331.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Spaghetti Pasta With Eggplant And Mushroom,251.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Alfredo Crunchy Chicken,365.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Fettuccini Pasta,285.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Penne Pasta,206.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Mac Chicken Mozzarella,388.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Fettuccine Pasta With Mushroom,228.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Mac Veggie Mozzarella,365.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Mac Beef Mozzarella,479.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Mac Seafood Mozzarella,502.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Beef Chinese Noodles,479.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Penne Pasta,285.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Salmon Pasta,479.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Fettuccini Pasta,206.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Penne With garlic And Spinach sauce,285.0,Pastas,,2025-12-27T23:40:45
+Grilled Chicken,Mushroom And Spinach Lasagna,365.0,Lasagna,,2025-12-27T23:40:45
+Grilled Chicken,Chicken Lasagna,388.0,Lasagna,,2025-12-27T23:40:45
+Grilled Chicken,Mexican Chicken Lasagna,388.0,Lasagna,,2025-12-27T23:40:45
+Grilled Chicken,Seafood Lasagna,502.0,Lasagna,,2025-12-27T23:40:45
+Grilled Chicken,Salmon Lasagna,502.0,Lasagna,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Blue Ripple Sandwich,205.2,Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Crunchy Chicken Sandwich,171.0,Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Mexican Chicken Sandwich,182.4,Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Cheese And Mushroom Sandwich,182.4,Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Country Fried Chicken Club Sandwich,199.5,Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Fried Chicken Blue Ripple Sandwich,205.2,Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Country Fried Chicken Sandwich,171.0,Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Fish Fillet Sandwich,182.4,Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Tuna Salad Sandwich,182.4,Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Philly's Chicken Sandwich,182.4,Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Blue Ripple Wrap Sandwich,205.2,Club and Wraps,,2025-12-27T23:40:45
+Grilled Chicken,Smoked Turkey Club,182.4,Club and Wraps,,2025-12-27T23:40:45
+Grilled Chicken,Jumbo Club,182.4,Club and Wraps,,2025-12-27T23:40:45
+Grilled Chicken,Spectra Club,182.4,Club and Wraps,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Cheese Club,148.2,Club and Wraps,,2025-12-27T23:40:45
+Grilled Chicken,Smoked Beef Club,182.4,Club and Wraps,,2025-12-27T23:40:45
+Grilled Chicken,Grilled Chicken Fajita Wrap,182.4,Club and Wraps,,2025-12-27T23:40:45
+Grilled Chicken,Country Chicken Blue Ripple Wrap,205.2,Club and Wraps,,2025-12-27T23:40:45
+Grilled Chicken,Crunchy Chicken Wrap,205.2,Club and Wraps,,2025-12-27T23:40:45
+Grilled Chicken,Beef Burger Sandwich,206.0,Burgers Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Mega Mushrooms and Cheese Burger Sandwich,228.0,Burgers Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Melt Cheese Burger Sandwich,228.0,Burgers Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Country Burger Sandwich,228.0,Burgers Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Italian Mozzarella Burger Sandwich,228.0,Burgers Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Mushroom Pepper Sauce Burger Sandwich,228.0,Burgers Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Melt Cheese Burger Sandwich 1,228.0,Burgers Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Double Burger With Cheese Sandwich 1,308.0,Burgers Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Spectra Burger Sandwich,228.0,Burgers Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Cheese Beef Burger Sandwich,217.0,Burgers Sandwiches,,2025-12-27T23:40:45
+Grilled Chicken,Fresh Mushroom,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Cheese Mozzarella,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Mushroom Sauce,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Papper Sauce,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,B.B.Q Sauce,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Lemon Sauce,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Dressing Honey Musterd,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Dressing Thousand Island,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Extra Chicken,103.0,Extras,,2025-12-27T23:40:45
+Grilled Chicken,White Mushroom Sauce,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Caeser Dressing,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,White Sauce,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,BBQ Dressing,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Red Sauce,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Grated Romy Cheese,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Minced Beef,39.9,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Garlic Spinach Sauce,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Basil Sauce,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Spinach Sauce,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,1 Scoop Ice Cream,34.2,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Dessert Sauce,22.8,Extras,,2025-12-27T23:40:45
+Grilled Chicken,Cheese Lovers,217.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Oreo Madness 1,194.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Cheese Madness 1,206.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Brownies And Fudge,149.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Brownies On Ice,194.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Chocolate Lovers,194.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Chocolate Cake,109.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Chocolate Cinnamon Cake,126.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Molten Chocolate Cake,154.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Fruity Ice Cake 1,183.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Date Caramel Cake ,114.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Tiramisu,126.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Fruit Salad,154.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Tutti Fruity,171.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Coup Caramella,154.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Double Chocolate Cake,114.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Red Velvet,114.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Ice Cream,96.9,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Fruity Yoghu,171.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Apple Pie Madness,194.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Apple Pie,114.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Date Madness,194.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Extra Ice Cream,34.2,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Red Velvet Madness,194.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Extra Whipped Cream,30.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Cheese Cake Slice,154.0,Desserts,,2025-12-27T23:40:45
+Grilled Chicken,Cheese Madness Tart,605.0,Cakes and Tarts,,2025-12-27T23:40:45
+Grilled Chicken,Cheese Cake Tart,730.0,Cakes and Tarts,,2025-12-27T23:40:45
+Grilled Chicken,Chocolate Cake Tart,513.0,Cakes and Tarts,,2025-12-27T23:40:45
+Grilled Chicken,Tiramisu Tart,542.0,Cakes and Tarts,,2025-12-27T23:40:45
+Grilled Chicken,Apple Pie Tart,525.0,Cakes and Tarts,,2025-12-27T23:40:45
+Grilled Chicken,Oreo Madness Tart,570.0,Cakes and Tarts,,2025-12-27T23:40:45
+Grilled Chicken,Date Cake,525.0,Cakes and Tarts,,2025-12-27T23:40:45
+Grilled Chicken,Red Valvet Cake,525.0,Cakes and Tarts,,2025-12-27T23:40:45
+Grilled Chicken,Double Chocolate Cake,525.0,Cakes and Tarts,,2025-12-27T23:40:45
+Grilled Chicken,Fresh Orange Juice 1,92.0,Fresh Juices,,2025-12-27T23:40:45
+Grilled Chicken,Mango Juice,92.0,Fresh Juices,,2025-12-27T23:40:45
+Grilled Chicken,Strawberry Juice 1,92.0,Fresh Juices,,2025-12-27T23:40:45
+Grilled Chicken,Lemon Mint Juice,92.0,Fresh Juices,,2025-12-27T23:40:45
+Grilled Chicken,Fresh Lemon Juice,80.0,Fresh Juices,,2025-12-27T23:40:45
+Grilled Chicken,Iced Tea1,69.0,Iced Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Iced Chocolate,92.0,Iced Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Iced Caffe Latte,80.0,Iced Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Iced Flavored Caffe Latte ,92.0,Iced Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Iced Cappuccino,92.0,Iced Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Iced Mocha,92.0,Iced Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Milk 1,52.0,Iced Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Extra Whipped Cream,30.0,Iced Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Pepsi Can 1,52.0,Soft Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Mirinda Can 1,52.0,Soft Drinks,,2025-12-27T23:40:45
+Grilled Chicken,7 Up Can,52.0,Soft Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Perrier,52.0,Soft Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Birell,52.0,Soft Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Fayrouz Pineapple,52.0,Soft Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Pepsi Diet Can,52.0,Soft Drinks,,2025-12-27T23:40:45
+Grilled Chicken,7 Up Diet Can,52.0,Soft Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Tonic,52.0,Soft Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Cafe Mocha,92.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Flavored Tea,80.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Flavored Cappuccino,92.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Flavored Cappuccino Granda,103.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Flavored Cafe Latte,103.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Flavored American Coffee,103.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Hot Cider,92.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Teapot,69.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Cappuccino,80.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Green Teapot,80.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Hot Chocolate,92.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Cappucino Granda,92.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Cafe Latte,92.0,Hot Drinks,,2025-12-27T23:40:45
+Grilled Chicken,Spectra Cocktail ,92.0,Cocktails,,2025-12-27T23:40:45
+Grilled Chicken,Pina Colada,92.0,Cocktails,,2025-12-27T23:40:45
+Grilled Chicken,Strawbery Energy,92.0,Cocktails,,2025-12-27T23:40:45
+Grilled Chicken,Banana Jungle,92.0,Cocktails,,2025-12-27T23:40:45
+Grilled Chicken,Hawaiian Freeze,92.0,Cocktails,,2025-12-27T23:40:45
+Grilled Chicken,Mango Monkey Business,92.0,Cocktails,,2025-12-27T23:40:45
+Grilled Chicken,Florida Cocktail,92.0,Cocktails,,2025-12-27T23:40:45
+Grilled Chicken,Martimo,92.0,Cocktails,,2025-12-27T23:40:45
+Grilled Chicken,Yellow Submarine,92.0,Cocktails,,2025-12-27T23:40:45
+Grilled Chicken,Peach Apple Delight,92.0,Cocktails,,2025-12-27T23:40:45
+Grilled Chicken,Extra Whipped Cream,30.0,Cocktails,,2025-12-27T23:40:45
+Grilled Chicken,Strawberry Smoothie,92.0,Smoothies,,2025-12-27T23:40:45
+Grilled Chicken,Banana Smoothie,92.0,Smoothies,,2025-12-27T23:40:45
+Grilled Chicken,Pineapple Smoothie,92.0,Smoothies,,2025-12-27T23:40:45
+Grilled Chicken,Mango Smoothie,92.0,Smoothies,,2025-12-27T23:40:45
+Grilled Chicken,Pineapple Yoghurt,92.0,Yoghu,,2025-12-27T23:40:45
+Grilled Chicken,Mango Yoghurt,92.0,Yoghu,,2025-12-27T23:40:45
+Grilled Chicken,Strawberry Yoghurt,92.0,Yoghu,,2025-12-27T23:40:45
+Grilled Chicken,Banana Yoghurt,92.0,Yoghu,,2025-12-27T23:40:45
+Grilled Chicken,Spectra Yoghurt,92.0,Yoghu,,2025-12-27T23:40:45
+Grilled Chicken,Peach Yoghurt,92.0,Yoghu,,2025-12-27T23:40:45
+Grilled Chicken,Cherry Temple,75.0,Sodas,,2025-12-27T23:40:45
+Grilled Chicken,Cherry Coke,75.0,Sodas,,2025-12-27T23:40:45
+Grilled Chicken,Star Mint,75.0,Sodas,,2025-12-27T23:40:45
+Grilled Chicken,Mocha Shake,92.0,Shakes,,2025-12-27T23:40:45
+Grilled Chicken,Vanilla Shake,92.0,Shakes,,2025-12-27T23:40:45
+Grilled Chicken,Chocolate Shake,92.0,Shakes,,2025-12-27T23:40:45
+Grilled Chicken,Strawberry Shake,92.0,Shakes,,2025-12-27T23:40:45
+Grilled Chicken,Mango Shake,92.0,Shakes,,2025-12-27T23:40:45
+Grilled Chicken,Oreo Cookies Shake,92.0,Shakes,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Chicken Shawerma Manoucheh,75.0,Manakish,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Soiree Manoucheh,35.0,Manakish,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Egg Manoucheh,27.0,Manakish,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Mix Manoucha With Kiri,55.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Mix Chicken Shawarma Manoucheh,70.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Mix Roumi Cheese Manoucheh,60.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Kraft Cheese Mix Manoucheh,65.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Eggs Mix Manoucheh,60.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Muhammara Mix Manoucheh,48.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Halloumi Cheese Mix Manoucheh,55.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Manoucheh Halloumi Cheese With Thyme And Olevies And Tomato And Felfel Rome,60.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Labneh Mix Manoucheh,32.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Oriental Sausage Mix Manoucheh,60.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Mozzarella Cheese Mix Manoucheh,55.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Smashed Potatoes Mix Manoucheh,45.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Mix Muhammara With Kashkaval Cheese And Slices Of Chicken Manoucha,65.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Labneh With Falafel Mix Manoucheh,39.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Akawi Cheese Mix Manoucheh,54.0,Mix Manoucheh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Large Fried Kobeba,50.0,Hot Appetizers,,2025-12-27T23:40:45
+Hot Dog Manoucheh,large Grilled Kobeba,65.0,Hot Appetizers,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Toasted Bread,17.0,Hot Appetizers,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Lentils Soup,50.0,Soup,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Orzo Soup.,50.0,Soup,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Chicken Shawerma Saj Sandwich,110.0,Chicken Shawerma,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Arabic Chicken Shawerma Meal,160.0,Chicken Shawerma,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Arabic Chicken Shawerma Double Meal,260.0,Chicken Shawerma,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Crispy Chicken Sandwich,120.0,Western Sandwiches,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Cordon Bleu Sandwich,130.0,Western Sandwiches,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Chicken Escalope Sandwich,120.0,Western Sandwiches,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Chicken Zinger Sandwich,120.0,Western Sandwiches,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Mexicano Chicken Sandwich,120.0,Western Sandwiches,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Supreme Sandwich,130.0,Western Sandwiches,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Chicken Liver Sandwich,90.0,Western Sandwiches,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Chicken Fahita Sandwich,120.0,Western Sandwiches,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Hot Dog Sandwich,100.0,Western Sandwiches,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Beef Burger,150.0,Bun Section,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Chicken Burger ,120.0,Bun Section,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Dragon Burger ,150.0,Bun Section,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Smoked Crispy Burger ,150.0,Bun Section,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Royal Burger ,180.0,Bun Section,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Tofaha Burger ,150.0,Bun Section,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Kebab Shaqaf Meal,270.0,Grills Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Mix Grills 3 Skewers,300.0,Grills Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Mix Grills 4 Skewers,350.0,Grills Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Shish Tawook Meal,230.0,Grills Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh, Grilled Meat Kofta Meal,250.0,Grills Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh, Grilled Chicken Kofta Meal,180.0,Grills Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Broasted 2 Pieces Thighs,160.0,Broasted Chicken Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Broasted 3 Pieces Breasts,180.0,Broasted Chicken Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Half Broasted 2 thighs 4 Pieces ,230.0,Broasted Chicken Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Broasted Half Chicken 5 Pieces,260.0,Broasted Chicken Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Broasted Whole Chicken 10 Pieces,500.0,Broasted Chicken Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Mexican Fatteh,165.0,Fatteh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Rizo Fatteh,175.0,Fatteh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Chicken Fries Fatteh,175.0,Fatteh,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Half Kilo Crispy 8 Pieces,420.0,Western Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Kilo Crispy 16 Pieces,750.0,Western Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Crispy  Meal,250.0,Western Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Chicken Meal,250.0,Western Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Zinger Meal,250.0,Western Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Mexicano Meal,230.0,Western Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Cordon Bleu Meal,250.0,Western Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Super Supreme Meal,250.0,Western Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Chicken Liver Meal,180.0,Western Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Chicken Fajita Meal,230.0,Western Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Hot Dog Meal,180.0,Western Meals,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Ceaser Salad,160.0,Cold Appetizers,,2025-12-27T23:40:45
+Hot Dog Manoucheh,V Cola,30.0,Beverages,,2025-12-27T23:40:45
+Hot Dog Manoucheh,V7 Strawberry,30.0,Beverages,,2025-12-27T23:40:45
+Hot Dog Manoucheh,V Cola Diet,30.0,Beverages,,2025-12-27T23:40:45
+Hot Dog Manoucheh,V7 Blueberry,30.0,Beverages,,2025-12-27T23:40:45
+Hot Dog Manoucheh,V7 Pineapple,30.0,Beverages,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Ayran,30.0,Beverages,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Nablusia Konafa With Qeshta,90.0,Dessert,,2025-12-27T23:40:45
+Hot Dog Manoucheh,Nablusia Konafa With Cheese,90.0,Dessert,,2025-12-27T23:40:45
+Boneless Seafood Soup, Ebn El Bahr Super Meal,280.0,Picks for you 🔥,,2025-12-27T23:40:45
+Boneless Seafood Soup,Grey Mullet,390.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Tilapia,220.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Sea Bass,1100.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Gilthead Bream,1100.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Red Mullet,625.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Eel Fish,975.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Baladi Sole Fish,850.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Sohaila Fish,850.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Croaker Fish,520.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Baladi Grouper Fish,1100.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Zander Fish,650.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Baladi Squid,1050.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Zander Fillet,650.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Clams,380.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Mussels,950.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Salmon,1600.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Roe,1900.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Squid Eggs,1200.0,Fish World,,2025-12-27T23:40:45
+Boneless Seafood Soup,Lobster,3950.0,World Of Crustaceans,,2025-12-27T23:40:45
+Boneless Seafood Soup,Mix Casserole,450.0,World Of Crustaceans,,2025-12-27T23:40:45
+Boneless Seafood Soup,Kilo Of Fried Shrimp Kofta,950.0,World Of Dough,,2025-12-27T23:40:45
+Boneless Seafood Soup,Shrimp Kofta With Sauce,950.0,World Of Dough,,2025-12-27T23:40:45
+Boneless Seafood Soup,Shrimp Kofta,950.0,World Of Dough,,2025-12-27T23:40:45
+Boneless Seafood Soup,Add To Trays,50.0,World Of Dough,,2025-12-27T23:40:45
+Boneless Seafood Soup,Fish Kabsa Meal,280.0,Meals,,2025-12-27T23:40:45
+Boneless Seafood Soup, Ebn El Bahr Super Meal,280.0,Meals,,2025-12-27T23:40:45
+Boneless Seafood Soup,Special Ebn El Bahr Meal,380.0,Meals,,2025-12-27T23:40:45
+Boneless Seafood Soup,Viagra Meal,550.0,Meals,,2025-12-27T23:40:45
+Boneless Seafood Soup,Shrimp Kofta Meal,320.0,Meals,,2025-12-27T23:40:45
+Boneless Seafood Soup,Ebn El Bahr Soup,150.0,Soups,,2025-12-27T23:40:45
+Boneless Seafood Soup,Beetroot Salad,50.0,Salads,,2025-12-27T23:40:45
+Boneless Seafood Soup,Potatoes Salad,50.0,Salads,,2025-12-27T23:40:45
+Boneless Seafood Soup,Baladi Pickles,30.0,Salads,,2025-12-27T23:40:45
+Boneless Seafood Soup,Half Dozen Tray For 6 People,2200.0,Trays,,2025-12-27T23:40:45
+Boneless Seafood Soup,Family Tray Is Enough For 8 To 11 People,3900.0,Trays,,2025-12-27T23:40:45
+Boneless Seafood Soup,Saheb Sahbo Tray Is Enough For Two People,880.0,Trays,,2025-12-27T23:40:45
+Boneless Seafood Soup,A 24-carat Tray Is Enough For Three People,1550.0,Trays,,2025-12-27T23:40:45
+Boneless Seafood Soup,Ibn Al Bahr Tray Is Enough For 4 People,1750.0,Trays,,2025-12-27T23:40:45
+Plain Basbousa,Chocolate Cupcake Box,72.0,Picks for you 🔥,,2025-12-27T23:40:45
+Plain Basbousa,Chocolate Eclair,50.0,Picks for you 🔥,,2025-12-27T23:40:45
+Plain Basbousa,Special fruit gateau,40.0,Picks for you 🔥,,2025-12-27T23:40:45
+Plain Basbousa,Small Mineral Water,12.0,Drinks,,2025-12-27T23:40:45
+Plain Basbousa,Cans V Cola,25.0,Drinks,,2025-12-27T23:40:45
+Plain Basbousa,Cans V Seven Lemons,25.0,Drinks,,2025-12-27T23:40:45
+Plain Basbousa,Chocolate Cupcake Box,72.0,Coated cake products,,2025-12-27T23:40:45
+Plain Basbousa,Boomwich Box,72.0,Coated cake products,,2025-12-27T23:40:45
+Plain Basbousa,Rocher Mango Torte ,570.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,Lotus chocolate cake,530.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,"Four Seasons Cake, Size 28",650.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,Quattro Torte,550.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,Mix Chocolate Torte,690.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,Milk Chocolate Torte,540.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,Black Forest Cake,520.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,Chocolate Lovers Torte,580.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,Soiree Gateau,500.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,A Box Of Mini Donuts,385.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Sunday mango,65.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Super Oreo Cup,65.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Super Nutella Cup,65.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Lotus Mousse Cup,65.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Special fruit gateau,40.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Special White Mango Gateau,45.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Special Choco Caramel Gateau,40.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Special Milk Gateau,40.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Special Dark Gateau,45.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Chocolate Eclair,50.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Millefeuille Sugar,50.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Mini Sandwich Box,385.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,Syrian Pastry Box,350.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,Millefeuille Chips ,150.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,White Cheese Pate,20.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,Roumi Cheese Croissant,28.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,plain karasina,70.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,simsm karasina,70.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,Karasina Sun,70.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,Plain feta,70.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,Sun fita,70.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,Sun bread,55.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,Mahlab bread,60.0,Bakery,,2025-12-27T23:40:45
+Plain Basbousa,Plain Kahk box,220.0,Eid Nawaem,,2025-12-27T23:40:45
+Plain Basbousa,Homemade Biscuits box,215.0,Eid Nawaem,,2025-12-27T23:40:45
+Plain Basbousa,A box of butter biscuits,220.0,Eid Nawaem,,2025-12-27T23:40:45
+Plain Basbousa,Halwani Biscuits box,220.0,Eid Nawaem,,2025-12-27T23:40:45
+Plain Basbousa,Dates Ajwa Manin box,210.0,Eid Nawaem,,2025-12-27T23:40:45
+Plain Basbousa,Petit four sable box,270.0,Eid Nawaem,,2025-12-27T23:40:45
+Plain Basbousa,Plain Gharibah box,170.0,Eid Nawaem,,2025-12-27T23:40:45
+Plain Basbousa,Dates Ajwa Manin Package,145.0,Eid Nawaem,,2025-12-27T23:40:45
+Plain Basbousa,Plain Kahk Package,180.0,Eid Nawaem,,2025-12-27T23:40:45
+Plain Basbousa,Homemade Biscuits Package,145.0,Eid Nawaem,,2025-12-27T23:40:45
+Plain Basbousa,Halwani Biscuits Package,150.0,Eid Nawaem,,2025-12-27T23:40:45
+ Share in food boxes , Share in food boxes ,100.0,Trending 🧡,,2025-12-27T23:40:45
+ Share in food boxes , Clothes and blankets,100.0,Trending 🧡,,2025-12-27T23:40:45
+ Share in food boxes ,Share in Pharmaceuticals and Medical Supplies,100.0,Trending 🧡,,2025-12-27T23:40:45
+ Share in food boxes ,Share In Gharmeen Redemption,500.0,Trending 🧡,,2025-12-27T23:40:45
+ Share in food boxes ,Share In A Dialysis Machine,300.0,Trending 🧡,,2025-12-27T23:40:45
+ Share in food boxes ,Share In Water Connection,600.0,Trending 🧡,,2025-12-27T23:40:45
+ Share in food boxes ,Blanket,450.0,Winter Campaign ,,2025-12-27T23:40:45
+ Share in food boxes ,Duvet,425.0,Winter Campaign ,,2025-12-27T23:40:45
+ Share in food boxes ,Elders Clothes Card,500.0,Winter Campaign ,,2025-12-27T23:40:45
+ Share in food boxes ,Velvet Blanket,850.0,Winter Campaign ,,2025-12-27T23:40:45
+ Share in food boxes ,Special Duvet,750.0,Winter Campaign ,,2025-12-27T23:40:45
+ Share in food boxes ,Kids jacket,400.0,Winter Campaign ,,2025-12-27T23:40:45
+ Share in food boxes ,Adult jacket.,450.0,Winter Campaign ,,2025-12-27T23:40:45
+ Share in food boxes ,Wool Scarf  ,300.0,Winter Campaign ,,2025-12-27T23:40:45
+ Share in food boxes ,Ice Cap,100.0,Winter Campaign ,,2025-12-27T23:40:45
+ Share in food boxes ,Lentil Soup,25.0,Winter Campaign ,,2025-12-27T23:40:45
+ Share in food boxes ,Winter Clothing Voucher ,500.0,Winter Campaign ,,2025-12-27T23:40:45
+ Share in food boxes , Share in food boxes ,100.0,Gaza Products,,2025-12-27T23:40:45
+ Share in food boxes , Clothes and blankets,100.0,Gaza Products,,2025-12-27T23:40:45
+ Share in food boxes ,Share in Pharmaceuticals and Medical Supplies,100.0,Gaza Products,,2025-12-27T23:40:45
+ Share in food boxes ,A Dialysis Session,600.0,General,,2025-12-27T23:40:45
+ Share in food boxes ,Share In Gharmeen Redemption,500.0,General,,2025-12-27T23:40:45
+ Share in food boxes ,Share In A Dialysis Machine,300.0,General,,2025-12-27T23:40:45
+ Share in food boxes ,Water Connection For Houses,6000.0,Water Connection Campaign,,2025-12-27T23:40:45
+ Share in food boxes ,Share In Water Connection,600.0,Water Connection Campaign,,2025-12-27T23:40:45
+Chicken Shawerma ,Arabian Chicken Shawerma,245.0,Picks for you 🔥,,2025-12-27T23:40:45
+Chicken Shawerma ,Meat Shawerma ,115.0,Picks for you 🔥,,2025-12-27T23:40:45
+Chicken Shawerma ,V7 Cola,40.0,Picks for you 🔥,,2025-12-27T23:40:45
+Chicken Shawerma ,Tabouleh,81.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Coleslaw,40.5,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Hummus,36.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,French Fries,63.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Sambousek Lahmeh - 4 Pieces,94.5,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Roll Mesakhan Meat - 4 Pieces,99.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Meat Kobeba  - 3 Pieces,94.5,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Chicken Nuggets - 4 Pieces,72.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Masry Chicken Shawerma,81.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Supreme Chicken ,90.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Akleh Beef Burger,207.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Masry Chicken Shawerma,207.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Shish Tawook Fatteh,157.5,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Chicken Fajita Fatteh,130.5,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Crispy Chicken Fatteh,153.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Palestinian Musakhan Chicken Fatteh ,108.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Palestinian Musakhan Meat Fatteh,130.5,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Chicken Supreme Meal,225.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Muhammara With Cheese Manoucheh,76.5,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Kashkaval Cheese Manoucheh,81.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Thyme Muhammara Manoucheh,63.0,Offers,,2025-12-27T23:40:45
+Chicken Shawerma ,Fattoush,90.0,Salads,,2025-12-27T23:40:45
+Chicken Shawerma ,Tabouleh,81.0,Salads,,2025-12-27T23:40:45
+Chicken Shawerma ,Chicken Tabouleh Salad,180.0,Salads,,2025-12-27T23:40:45
+Chicken Shawerma ,Meat Tabouleh Salad,200.0,Salads,,2025-12-27T23:40:45
+Chicken Shawerma ,Halloumi Roka Salad,150.0,Salads,,2025-12-27T23:40:45
+Chicken Shawerma ,Coleslaw,40.5,Cold Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Pickles,45.0,Cold Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Tahini,40.0,Cold Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Hummus,36.0,Cold Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Tomiya ,25.0,Cold Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Yalanji ( Vine Leaves ),95.0,Cold Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Jalapeno Slices,30.0,Cold Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,French Fries,63.0,Hot Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Sambousek Jebneh - 4 Pieces,80.0,Hot Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Sambousek Lahmeh - 4 Pieces,94.5,Hot Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Roll Mesakhan Meat - 4 Pieces,99.0,Hot Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Meat Kobeba  - 3 Pieces,94.5,Hot Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Chicken Nuggets - 4 Pieces,72.0,Hot Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Chicken Cheese Balls - 4 Pieces,80.0,Hot Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Loaded Fries,250.0,Hot Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Shawerma Fries,205.0,Hot Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Fried Bread Box,10.0,Hot Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Shami Bread Loaf,5.0,Hot Mezzeh,,2025-12-27T23:40:45
+Chicken Shawerma ,Cheddar Cheese Sauce,70.0,Sauces,,2025-12-27T23:40:45
+Chicken Shawerma ,Small Pomegranate Molasses,40.0,Sauces,,2025-12-27T23:40:45
+Chicken Shawerma ,Small Ranch Sauce ,50.0,Sauces,,2025-12-27T23:40:45
+Chicken Shawerma ,Small Spicy Sauce,20.0,Sauces,,2025-12-27T23:40:45
+Chicken Shawerma ,Rizo Sauce,30.0,Sauces,,2025-12-27T23:40:45
+Chicken Shawerma ,Akleh Sauce ,30.0,Sauces,,2025-12-27T23:40:45
+Chicken Shawerma ,Mayonnaise Sauce,30.0,Sauces,,2025-12-27T23:40:45
+Chicken Shawerma ,Ketchup Sauce ,10.0,Sauces,,2025-12-27T23:40:45
+Chicken Shawerma ,Akleh Hawawshi Burger,200.0,Akleh Hawawshi,,2025-12-27T23:40:45
+Chicken Shawerma ,Akleh Hawawshi Crispy ,200.0,Akleh Hawawshi,,2025-12-27T23:40:45
+Chicken Shawerma ,Akleh Hawawshi Meat Shawarma ,280.0,Akleh Hawawshi,,2025-12-27T23:40:45
+Chicken Shawerma ,Akleh Hawawshi Chicken Shawarma,200.0,Akleh Hawawshi,,2025-12-27T23:40:45
+Chicken Shawerma ,Meat Shawerma ,115.0,Sandwiches,,2025-12-27T23:40:45
+Chicken Shawerma ,Masry Chicken Shawerma,81.0,Sandwiches,,2025-12-27T23:40:45
+Chicken Shawerma ,Masry Meat Shawerma,115.0,Sandwiches,,2025-12-27T23:40:45
+Chicken Shawerma ,Crispy Chicken ,95.0,Sandwiches,,2025-12-27T23:40:45
+Chicken Shawerma ,Western Shish Tawook ,80.0,Sandwiches,,2025-12-27T23:40:45
+Chicken Shawerma ,Shish Tawook ,80.0,Sandwiches,,2025-12-27T23:40:45
+Chicken Shawerma ,Fried Shish ,150.0,Sandwiches,,2025-12-27T23:40:45
+Chicken Shawerma ,Supreme Chicken ,90.0,Sandwiches,,2025-12-27T23:40:45
+Chicken Shawerma ,Classic Beef Burger,220.0,Akleh Burger ,,2025-12-27T23:40:45
+Chicken Shawerma ,Akleh Beef Burger,207.0,Akleh Burger ,,2025-12-27T23:40:45
+Chicken Shawerma ,Chili Chicken Burger ,200.0,Akleh Burger ,,2025-12-27T23:40:45
+Chicken Shawerma ,Syrian Meat Shawerma,330.0,Kaizer Bundles,,2025-12-27T23:40:45
+Chicken Shawerma ,Syrian Chicken Shawerma,265.0,Kaizer Bundles,,2025-12-27T23:40:45
+Chicken Shawerma ,Akleh Triple Box,270.0,Kaizer Bundles,,2025-12-27T23:40:45
+Chicken Shawerma ,Masry Meat Shawerma,270.0,Kaizer Bundles,,2025-12-27T23:40:45
+Chicken Shawerma ,Masry Chicken Shawerma,207.0,Kaizer Bundles,,2025-12-27T23:40:45
+Chicken Shawerma ,Meat Shawerma Fatteh,230.0,Fatteh,,2025-12-27T23:40:45
+Chicken Shawerma ,Mix Shawerma Fatteh,230.0,Fatteh,,2025-12-27T23:40:45
+Chicken Shawerma ,Shish Tawook Fatteh,157.5,Fatteh,,2025-12-27T23:40:45
+Chicken Shawerma ,Chicken Fajita Fatteh,130.5,Fatteh,,2025-12-27T23:40:45
+Chicken Shawerma ,Chicken Grill Fatteh,190.0,Fatteh,,2025-12-27T23:40:45
+Chicken Shawerma ,Crispy Chicken Fatteh,153.0,Fatteh,,2025-12-27T23:40:45
+Chicken Shawerma ,Akleh Rizo Platter,165.0,Fatteh,,2025-12-27T23:40:45
+Chicken Shawerma ,Palestinian Musakhan Chicken Fatteh ,108.0,Fatteh,,2025-12-27T23:40:45
+Chicken Shawerma ,Palestinian Musakhan Meat Fatteh,130.5,Fatteh,,2025-12-27T23:40:45
+Chicken Shawerma ,Chicken Shawerma Akleh,265.0,Akleh Boxes,,2025-12-27T23:40:45
+Chicken Shawerma ,Meat Shawerma Akleh,300.0,Akleh Boxes,,2025-12-27T23:40:45
+Chicken Shawerma ,Mesahab Meal,315.0,Akleh Boxes,,2025-12-27T23:40:45
+Chicken Shawerma ,Crispy Chicken Meal,295.0,Akleh Boxes,,2025-12-27T23:40:45
+Chicken Shawerma ,Super Akleh Meal,335.0,Akleh Boxes,,2025-12-27T23:40:45
+Chicken Shawerma ,Shish Tawook Meal,270.0,Akleh Boxes,,2025-12-27T23:40:45
+Chicken Shawerma ,Chicken Supreme Meal,225.0,Akleh Boxes,,2025-12-27T23:40:45
+Chicken Shawerma ,Arabian Chicken Shawerma,245.0,Arabian Akleh,,2025-12-27T23:40:45
+Chicken Shawerma ,Arabian Meat Shawerma,300.0,Arabian Akleh,,2025-12-27T23:40:45
+Chicken Shawerma ,Double Arabian Mix Shawerma,375.0,Arabian Akleh,,2025-12-27T23:40:45
+Chicken Shawerma ,Arabian Crispy Chicken,230.0,Arabian Akleh,,2025-12-27T23:40:45
+Chicken Shawerma ,Arabian Shish Tawook,200.0,Arabian Akleh,,2025-12-27T23:40:45
+Chicken Shawerma ,Shami Cheese Manoucheh,90.0,Akleh Cheese Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Halloumi Cheese Manoucheh,90.0,Akleh Cheese Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Cheddar Cheese Manoucheh,100.0,Akleh Cheese Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Muhammara With Cheese Manoucheh,76.5,Akleh Cheese Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Kashkaval Cheese Manoucheh,81.0,Akleh Cheese Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Super Crunchy Manoucheh,170.0,Akleh Chicken Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Chicken Ranch Manoucheh  ,180.0,Akleh Chicken Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Oriental Sausage With Kiri Cheese Manoucheh,150.0,Akleh Meat Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Mix Smoked Kiri Cheese Manoucheh,130.0,Akleh Meat Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Meat Shawerma With Cheese Manoucheh,200.0,Akleh Meat Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Thyme Muhammara Manoucheh,63.0,Akleh Simple Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Nutella Banana Manoucheh,150.0,Akleh Sweet Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Dates Manoucheh,80.0,Akleh Sweet Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Dates With Cream Manoucheh,130.0,Akleh Sweet Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Eshta & Honey Manoucheh,120.0,Akleh Sweet Manoucheh,,2025-12-27T23:40:45
+Chicken Shawerma ,Almarai Milk Rayeb,30.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,Puvana Sparkling Water,50.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma , V 7 Super Soda Diet Cola,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,V7 Pink Lemonade,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,V7 Pina Colada ,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,Fanta Apple,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,V7 Pineapple Flavor,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,V7 Cola,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,V7 Pomegranate,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,Mineral Water Small,20.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,V7 Blueberry,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,V7 Lemon Mint,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,Fanta Orange,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,Sprite,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,Coca-Cola Can,40.0,Beverages,,2025-12-27T23:40:45
+Chicken Shawerma ,Coca-Cola Zero Can,40.0,Beverages,,2025-12-27T23:40:45
+Twin Meal Offer,Twin Meal Offer,251.0,Picks for you 🔥,,2025-12-27T23:40:45
+Twin Meal Offer,Akela Offer,285.0,Picks for you 🔥,,2025-12-27T23:40:45
+Twin Meal Offer,Meal With Beverage Offer,181.0,Picks for you 🔥,,2025-12-27T23:40:45
+Twin Meal Offer,Hero Offer,160.0,Picks for you 🔥,,2025-12-27T23:40:45
+Twin Meal Offer,French Fries,46.0,Picks for you 🔥,,2025-12-27T23:40:45
+Twin Meal Offer,Twin Meal Offer,251.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Value Family Box Offer,661.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Akela Offer,285.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Hero Offer,160.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Mo'men Offer ,160.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Meal With Beverage Offer,181.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Beef Box 2 Sandwiches,256.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Beef Box 4 Sandwiches,416.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Beef Box 6 Sandwiches,598.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Chicken Box 2 Sandwiches,211.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Chicken Box 4 Sandwiches,325.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Chicken Box 6 Sandwiches,484.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Mix Beef And Chicken Box 2 Sandwiches ,234.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Mix Beef And Chicken Box 4 Sandwiches ,359.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Mix Beef And Chicken Box 6 Sandwiches ,541.0,Offers,,2025-12-27T23:40:45
+Twin Meal Offer,Twin Meal Offer,251.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Value Family Box Offer,661.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Akela Offer,285.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Hero Offer,160.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Mo'men Offer ,160.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Meal With Beverage Offer,181.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Beef Box 2 Sandwiches,256.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Beef Box 4 Sandwiches,416.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Beef Box 6 Sandwiches,598.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Chicken Box 2 Sandwiches,211.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Chicken Box 4 Sandwiches,325.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Chicken Box 6 Sandwiches,484.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Mix Beef And Chicken Box 2 Sandwiches ,234.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Mix Beef And Chicken Box 4 Sandwiches ,359.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,Brioche Mix Beef And Chicken Box 6 Sandwiches ,541.0,Up to 40% OFF,,2025-12-27T23:40:45
+Twin Meal Offer,You and who with you,405.0,You and who with you,,2025-12-27T23:40:45
+Twin Meal Offer,Magnum Mexican Chicken Sandwich,239.0,Chicken Sandwiches,,2025-12-27T23:40:45
+Twin Meal Offer,Chicken Pane Magnum Sandwich,239.0,Chicken Sandwiches,,2025-12-27T23:40:45
+Twin Meal Offer,Crispy Blaze Magnum Sandwich - Large,239.0,Chicken Sandwiches,,2025-12-27T23:40:45
+Twin Meal Offer,Mushroom And Cheese Burger Sandwich,171.0,Beef Sandwiches,,2025-12-27T23:40:45
+Twin Meal Offer,Large Magnum Sea Food Sandwich,296.0,Seafood Sandwiches,,2025-12-27T23:40:45
+Twin Meal Offer,Chicken Burger Meal,148.0,Kids Meals,,2025-12-27T23:40:45
+Twin Meal Offer,Chicken Tender Meal,148.0,Kids Meals,,2025-12-27T23:40:45
+Twin Meal Offer,Normal combo,63.0,Combo,,2025-12-27T23:40:45
+Twin Meal Offer,Make It Medium Combo,51.0,Combo,,2025-12-27T23:40:45
+Twin Meal Offer,Make It Large Combo,63.0,Combo,,2025-12-27T23:40:45
+Twin Meal Offer,Mega Mix Grill,279.0,Meals,,2025-12-27T23:40:45
+Twin Meal Offer,Trio Mix Grill Meal,245.0,Meals,,2025-12-27T23:40:45
+Twin Meal Offer,Trio Chicken Meal,227.0,Meals,,2025-12-27T23:40:45
+Twin Meal Offer,Trio Seafood Meal,284.0,Meals,,2025-12-27T23:40:45
+Twin Meal Offer,Shish Kofta Meal,227.0,Meals,,2025-12-27T23:40:45
+Twin Meal Offer,Shish Tawook Meal,205.0,Meals,,2025-12-27T23:40:45
+Twin Meal Offer,Coleslaw Salad,44.0,Salads,,2025-12-27T23:40:45
+Twin Meal Offer,sauce box,17.0,Salads,,2025-12-27T23:40:45
+Twin Meal Offer,Pickles,17.0,Salads,,2025-12-27T23:40:45
+Twin Meal Offer,Green Salad,51.0,Salads,,2025-12-27T23:40:45
+Twin Meal Offer,A piece of strips,125.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,Onion Rings,63.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,Mozzarella Sticks,86.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,Cheddar Sticks,86.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,Potato Wedges With Jalapeno And Cheese Sauce,74.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,French Fries With Jalapeno And Cheese Sauce,74.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,Grilled Potatoes,60.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,Mushroom Sauce,17.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,Buffalo Sauce,17.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,Ranch Sauce,19.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,Cheese Sauce,23.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,French Fries With Cheese And Jalapeno,74.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,Poivre Sauce,17.0,Appetizers,,2025-12-27T23:40:45
+Twin Meal Offer,New rice with kofta,136.0,Side Items,,2025-12-27T23:40:45
+Twin Meal Offer,Combo up size,63.0,Side Items,,2025-12-27T23:40:45
+Twin Meal Offer,French Fries,46.0,Side Items,,2025-12-27T23:40:45
+Twin Meal Offer,Medium BBQ Rice,97.0,Side Items,,2025-12-27T23:40:45
+Twin Meal Offer,Mexican Chicken Rice,97.0,Side Items,,2025-12-27T23:40:45
+Twin Meal Offer,Grilled Seafood Rice,125.0,Side Items,,2025-12-27T23:40:45
+Twin Meal Offer,Bun Bread - Medium,5.0,Side Items,,2025-12-27T23:40:45
+Twin Meal Offer,BBQ Sauce,14.0,Side Items,,2025-12-27T23:40:45
+Twin Meal Offer,Caesar Sauce,17.0,Side Items,,2025-12-27T23:40:45
+Twin Meal Offer,Volcano Cake,68.0,Desserts,,2025-12-27T23:40:45
+Twin Meal Offer,Chocolate Fudge,63.0,Desserts,,2025-12-27T23:40:45
+Twin Meal Offer,Cookies,23.0,Desserts,,2025-12-27T23:40:45
+Twin Meal Offer,Domty Juice 200 ml,25.0,Beverages,,2025-12-27T23:40:45
+Twin Meal Offer,Coca-Cola Liter,48.0,Beverages,,2025-12-27T23:40:45
+Twin Meal Offer,Coca-Cola Can,30.0,Beverages,,2025-12-27T23:40:45
+Twin Meal Offer,Fanta Orange,30.0,Beverages,,2025-12-27T23:40:45
+Twin Meal Offer,Fanta Apple,30.0,Beverages,,2025-12-27T23:40:45
+Twin Meal Offer,Sprite,30.0,Beverages,,2025-12-27T23:40:45
+Cappuccino,Cappuccino,90.0,Picks for you 🔥,,2025-12-27T23:40:45
+Cappuccino,Iced Spanish Latte,100.0,Picks for you 🔥,,2025-12-27T23:40:45
+Cappuccino,Carmel Cream Frappe,110.0,Picks for you 🔥,,2025-12-27T23:40:45
+Cappuccino,Latte,90.0,Picks for you 🔥,,2025-12-27T23:40:45
+Cappuccino,Chicken Tandoori,170.0,Picks for you 🔥,,2025-12-27T23:40:45
+Cappuccino,Flat White,90.0,Picks for you 🔥,,2025-12-27T23:40:45
+Cappuccino,Raw Potatoes With Sea Salt,25.0,Snacks,,2025-12-27T23:40:45
+Cappuccino,Raw Potatoes With Simply Salt And Pepper,25.0,Snacks,,2025-12-27T23:40:45
+Cappuccino,Club Sandwich,150.0,Festive Range,,2025-12-27T23:40:45
+Cappuccino,New Greek Salad,145.0,Festive Range,,2025-12-27T23:40:45
+Cappuccino,New Roast Beef Sandwich,190.0,Festive Range,,2025-12-27T23:40:45
+Cappuccino,New Triple Cheese  Sandwich,180.0,Festive Range,,2025-12-27T23:40:45
+Cappuccino,Salted Caramel Pecan Can Cake,150.0,Festive Range,,2025-12-27T23:40:45
+Cappuccino,Triple Chocolate Can Cake,150.0,Festive Range,,2025-12-27T23:40:45
+Cappuccino,Cappuccino small size + Croissant plain ,155.0,Perfect Match,,2025-12-27T23:40:45
+Cappuccino,Americano Medium + Tiramisu Cake,195.0,Perfect Match,,2025-12-27T23:40:45
+Cappuccino,Flat white small + Caprese brown toast,210.0,Perfect Match,,2025-12-27T23:40:45
+Cappuccino,Latte small size + Croissant cheese,180.0,Perfect Match,,2025-12-27T23:40:45
+Cappuccino,Cappuccino,90.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Latte,90.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Flat White,90.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Americano,75.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Spanish Latte,100.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Caramel Macchiato,100.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Cinnamon Latte,95.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Classic Corto,69.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Caramel Corto,69.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Mocha Corto,69.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Turkish Coffee ,70.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Espresso,60.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Mocha,100.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Hot Chocolate,95.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Hot White Chocolate,100.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Hot White Mocha,100.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Regular Tea,60.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Flavour Herbal Tea,65.0, Hot Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced White Mocha,100.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced White Chocolate,100.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Classic Lemonade Juice,95.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Strawberry Lemonade Juice,95.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Peach Lemonade Juice,90.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Lemon Iced Tea,95.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Peach Iced Tea,95.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Chocolate,95.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Caramel Corto,69.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Black Corto,69.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Classic Corto,69.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Mocha Corto,69.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Americano,75.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Spanish Latte,100.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Mocha,100.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Caramel Macchiato,100.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Flat White,90.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Cappuccino,90.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Iced Latte,90.0,Iced Beverages ,,2025-12-27T23:40:45
+Cappuccino,Raspberry Bubble Frappe,110.0, Iced Beverages Frappe,,2025-12-27T23:40:45
+Cappuccino,Chocolate Cream Frappe,110.0, Iced Beverages Frappe,,2025-12-27T23:40:45
+Cappuccino,Tropical Mango Frappe,100.0, Iced Beverages Frappe,,2025-12-27T23:40:45
+Cappuccino,Mango And Passion Fruit Frappe,100.0, Iced Beverages Frappe,,2025-12-27T23:40:45
+Cappuccino,Blackberry And Raspberry Frappe,100.0, Iced Beverages Frappe,,2025-12-27T23:40:45
+Cappuccino,Coffee Cream Frappe,100.0, Iced Beverages Frappe,,2025-12-27T23:40:45
+Cappuccino,Mocha Cream Frappe,100.0, Iced Beverages Frappe,,2025-12-27T23:40:45
+Cappuccino,Frappe Caramel Shortbread,110.0, Iced Beverages Frappe,,2025-12-27T23:40:45
+Cappuccino,Chocolate Fudge Brownie Frappe,115.0, Iced Beverages Frappe,,2025-12-27T23:40:45
+Cappuccino,Carmel Cream Frappe,110.0, Iced Beverages Frappe,,2025-12-27T23:40:45
+Cappuccino,Hot Matcha Coconut ,100.0,Matcha,,2025-12-27T23:40:45
+Cappuccino,Iced Matcha Coconut,100.0,Matcha,,2025-12-27T23:40:45
+Cappuccino,Chicken Sriracha Sauce Sandwich,165.0,Sandwiches,,2025-12-27T23:40:45
+Cappuccino,Creamy Beef Wrap Sandwich ,165.0,Sandwiches,,2025-12-27T23:40:45
+Cappuccino,Chicken Tandoori,170.0,Sandwiches,,2025-12-27T23:40:45
+Cappuccino,Grilled Halloumi Cheese Sandwich,155.0,Sandwiches,,2025-12-27T23:40:45
+Cappuccino,Smoked Turkey Emmental Panini,160.0,Sandwiches,,2025-12-27T23:40:45
+Cappuccino,Barbecue Chicken,170.0,Sandwiches,,2025-12-27T23:40:45
+Cappuccino,Smoked Salmon,240.0,Sandwiches,,2025-12-27T23:40:45
+Cappuccino,Tuna Baguette,180.0,Sandwiches,,2025-12-27T23:40:45
+Cappuccino,Caprese Brown Toast Sandwich,120.0,Sandwiches,,2025-12-27T23:40:45
+Cappuccino,Plain Croissant,65.0,Bakeries ,,2025-12-27T23:40:45
+Cappuccino,Cheese Croissant,90.0,Bakeries ,,2025-12-27T23:40:45
+Cappuccino,Turkey Croissant,99.0,Bakeries ,,2025-12-27T23:40:45
+Cappuccino,Blueberry Muffin,85.0,Bakeries ,,2025-12-27T23:40:45
+Cappuccino,Double Chocolate Muffin,85.0,Bakeries ,,2025-12-27T23:40:45
+Cappuccino,Raisin Oatmeal And Lemon Cookies,70.0,Bakeries ,,2025-12-27T23:40:45
+Cappuccino,Triple Chocolate Chunk Cookies,70.0,Bakeries ,,2025-12-27T23:40:45
+Cappuccino,Chocolate Chip Cookies,70.0,Bakeries ,,2025-12-27T23:40:45
+Cappuccino,Ginger Cookies,55.0,Bakeries ,,2025-12-27T23:40:45
+Cappuccino,Pan Swiss Labnah Zaatar & Olives,90.0,Bakeries ,,2025-12-27T23:40:45
+Cappuccino,Chocolate Cake,110.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Dark Chocolate Bar,70.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Milk Chocolate Bar,70.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Chocolate Coffee Bean Cake	,110.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Cheesecake Passion and Mango	,125.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Affogato,145.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Honey Cake,110.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Blueberry Cheesecake,110.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Carrot Cake,110.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Tiramisu Cake,110.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Molten Cake,100.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Chocolate Brownies,90.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Marble English Cake,70.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Vanilla English Cake,70.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Assorted Cookies,48.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Profiterole Lotus Cup,90.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Profiterole Chocolate Cup,90.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,San Sabastian Cheesecake,120.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,ters lychee ,130.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Swiss Roll Strwebbery ,130.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Chocolate Bar With hazelnut,75.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Chocolate Bar With almond,75.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Passion fruit Cheesecake ,130.0,Desserts,,2025-12-27T23:40:45
+Cappuccino,Pesto Pasta Chicken Salad	,175.0,Salads,,2025-12-27T23:40:45
+Cappuccino,Chef Salad,165.0,Salads,,2025-12-27T23:40:45
+Cappuccino,Chicken Caesar Salad,155.0,Salads,,2025-12-27T23:40:45
+Cappuccino,Iced Tea Nai,95.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Strawberry Juice,80.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Orange Juice,80.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Guava Juice,80.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Mango Juice,80.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Coca-Cola Can,40.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Redbull White Edition,77.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Redbull Sugar Free,77.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Redbull Blue,77.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Premium Dasani Water,25.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Sprite ,40.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Schweppes,40.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Cappuccino,Sparking water,40.0,Juices And Soft Drinks,,2025-12-27T23:40:45
+Plain Basbousa,Turkey Croissant Sandwich.,60.0,Picks for you 🔥,,2025-12-27T23:40:45
+Plain Basbousa,Mixed Platter 0.900,240.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Mixed Dish 1.250,360.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Mixed Dish 1.500,450.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Mixed Dish 2 Kg,680.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Small Mixed Platter With Nuts ,480.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Medium Mixed Platter With Nuts ,600.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Large Mixed Platter With Nuts ,700.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Hazelnuts Basbousa Format ,350.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Aish As Saraya,240.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Aish El Saraya With Qeshta Format,340.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Creamy Kunafa Formah,300.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Turkey Mix Box Medium,700.0,Oriental Format Platters,,2025-12-27T23:40:45
+Plain Basbousa,Half Dozen Gateau Lux,195.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Dozen Lux Gateaux,390.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Half Dozen Special Gateaux,330.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Dozen Special Gateaux,660.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Half Dozen Super Special Gateaux,430.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Dozen Super Special Gateaux,860.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Lux White Gateaux,33.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Lux Chocolate Gateaux,33.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Special White Gateaux,55.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Special Chocolate Gateaux,55.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Caramel Sponge Gateaux.,55.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Oreo Sponge Gateaux.,55.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Walnuts Tart,72.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Mouse Monamour ,72.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Chocolate Éclair,55.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Lotus Eclair,72.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Jam Millefeuille Gateau,55.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Chocolate Millefeuille Gateau,55.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Sugar Millefeuille Gateau,55.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Brownies Super Special,72.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Lotus Cheesecake Gateaux,72.0,Gateau,,2025-12-27T23:40:45
+Plain Basbousa,Four Seasons Square Torte 26 Cm,760.0,Torte,,2025-12-27T23:40:45
+Plain Basbousa,New Four Season Torte,790.0,Torte,,2025-12-27T23:40:45
+Plain Basbousa,Caramel Torte 24 Cm,460.0,Torte,,2025-12-27T23:40:45
+Plain Basbousa,Half And Half Chocolate Torte,660.0,Torte,,2025-12-27T23:40:45
+Plain Basbousa,Half And Half Louts Torte,660.0,Torte,,2025-12-27T23:40:45
+Plain Basbousa,Lotus Torta,605.0,Torte,,2025-12-27T23:40:45
+Plain Basbousa,Fruits Torte 24 Cm,575.0,Torte,,2025-12-27T23:40:45
+Plain Basbousa,Snickers,490.0,Torte,,2025-12-27T23:40:45
+Plain Basbousa,Kitkat,490.0,Torte,,2025-12-27T23:40:45
+Plain Basbousa,Nancy Candle 15 Cm,15.0,Celebration Candles ,,2025-12-27T23:40:45
+Plain Basbousa,Nancy Candle 20 Cm,20.0,Celebration Candles ,,2025-12-27T23:40:45
+Plain Basbousa,Happy Wax Qawaed,20.0,Celebration Candles ,,2025-12-27T23:40:45
+Plain Basbousa,Large Happy Candle,20.0,Celebration Candles ,,2025-12-27T23:40:45
+Plain Basbousa,Packet Luxe Wax,15.0,Celebration Candles ,,2025-12-27T23:40:45
+Plain Basbousa,Open Heart Candle,15.0,Celebration Candles ,,2025-12-27T23:40:45
+Plain Basbousa,Sun and Moon Wax,20.0,Celebration Candles ,,2025-12-27T23:40:45
+Plain Basbousa,Dozen Dishes,25.0,Celebration Candles ,,2025-12-27T23:40:45
+Plain Basbousa,Dozen Forks,15.0,Celebration Candles ,,2025-12-27T23:40:45
+Plain Basbousa,Dozen Spoons,12.0,Celebration Candles ,,2025-12-27T23:40:45
+Plain Basbousa,Dubai Chocolate Pistachio Kunafa,150.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Dubai Chocolate Yogurt Berry,150.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Dubai Chocolate Kunafa Lotus,135.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Dubai Chocolate Kunafa Nutella,135.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Chocolate Wafer Bar,120.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Coffee Chocolate Bar,120.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Almond Chocolate  Bar,120.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Lotus Chocolate Bar,120.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Plush Chocolate Box,1100.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Arabesque Box 2 Drawers,1500.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Employed Bag Dish,660.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Small Chocolate Box,700.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Medium Premium Box,770.0,Chocolate,,2025-12-27T23:40:45
+Plain Basbousa,Plain Croissant.,33.0,Pastries,,2025-12-27T23:40:45
+Plain Basbousa,Roumi Cheese Croissant Sandwich.,60.0,Pastries,,2025-12-27T23:40:45
+Plain Basbousa,Roast Beef Croissant Sandwich.,60.0,Pastries,,2025-12-27T23:40:45
+Plain Basbousa,Turkey Croissant Sandwich.,60.0,Pastries,,2025-12-27T23:40:45
+Plain Basbousa,Roumi Cheese Pate,33.0,Pastries,,2025-12-27T23:40:45
+Plain Basbousa,Baton Sale with Cumin,66.0,Pastries,,2025-12-27T23:40:45
+Plain Basbousa,Baton Sale With Roumi Cheese,66.0,Pastries,,2025-12-27T23:40:45
+Plain Basbousa,Danish With Fruits,40.0,Pastries,,2025-12-27T23:40:45
+Plain Basbousa,Doughnuts,33.0,Pastries,,2025-12-27T23:40:45
+Plain Basbousa,Bread Bag,22.0,Pastries,,2025-12-27T23:40:45
+Plain Basbousa,Bag Of Rusks,50.0,Pastries,,2025-12-27T23:40:45
+Plain Basbousa,Raisin Cake,90.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,Orange Cake,90.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,Marble Cake,90.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,Chocolate Cake,90.0,Cakes,,2025-12-27T23:40:45
+Plain Basbousa,Niochola Hazelnut Ice Cream Torte Ice Cream Torte,480.0,Ice Cream Torte,,2025-12-27T23:40:45
+Plain Basbousa,Chocolate Ice Cream Torte,480.0,Ice Cream Torte,,2025-12-27T23:40:45
+Plain Basbousa,Four Season Ice Cream Torte,575.0,Ice Cream Torte,,2025-12-27T23:40:45
+Plain Basbousa,Mastic With Pistachio Ice Cream Torte,575.0,Ice Cream Torte,,2025-12-27T23:40:45
+Plain Basbousa,Kahk With Malban,190.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Kahk Agamia ,190.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Kahk Walnut ,275.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Orange Biscuits,110.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Chocolate Biscuits,110.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Mnean With Butter.,110.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Mnean With Agwa,120.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Oras With Dates,165.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Oras With Shamar,130.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Plain Ghoriba,220.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Cookie,135.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Mohawaga Box,165.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Barazek Box,110.0,Eid Kahk,,2025-12-27T23:40:45
+Plain Basbousa,Small Umm Ali,50.0,Dairy products,,2025-12-27T23:40:45
+Plain Basbousa,Small Umm Ali Lotus,65.0,Dairy products,,2025-12-27T23:40:45
+Plain Basbousa,Rice Pudding,35.0,Dairy products,,2025-12-27T23:40:45
+Plain Basbousa,Milk Pudding,35.0,Dairy products,,2025-12-27T23:40:45
+Plain Basbousa,Nutella Cream,90.0,Qashtuta,,2025-12-27T23:40:45
+Plain Basbousa,Extra Ketchup,5.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Extra Harissa,7.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Extra Sugar,7.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Extra Jam,12.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Extra Nuts,25.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Extra Vegetables,10.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Add Olives,7.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Extra Tomato,7.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Extra Pepper,7.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Extra Basbousa,20.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Extra Kunafa,20.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Extra Kiri,15.0,Extras,,2025-12-27T23:40:45
+Plain Basbousa,Soft Regag,100.0,Uncooked Items,,2025-12-27T23:40:45
+Plain Basbousa,Raw Golash,100.0,Uncooked Items,,2025-12-27T23:40:45
+Plain Basbousa,Raw Sambousek,130.0,Uncooked Items,,2025-12-27T23:40:45
+Plain Basbousa,Raw Kunafa ,100.0,Uncooked Items,,2025-12-27T23:40:45
+Plain Basbousa,Semsemya Sakina Large,70.0,Moled Nabawy Collection,,2025-12-27T23:40:45
+Plain Basbousa,Large Sakina Foliya,65.0,Moled Nabawy Collection,,2025-12-27T23:40:45
+Plain Basbousa,Homosiya Sakina Large,65.0,Moled Nabawy Collection,,2025-12-27T23:40:45
+Plain Basbousa,Malban Rope,130.0,Moled Nabawy Collection,,2025-12-27T23:40:45
+Tabbouleh,Half Biryani Chicken,320.0,Picks for you 🔥,4.0,2025-12-27T23:40:45
+Tabbouleh,Mandy Half Chicken Rice,300.0,Picks for you 🔥,4.0,2025-12-27T23:40:45
+Tabbouleh,Coca Cola,30.0,Picks for you 🔥,4.0,2025-12-27T23:40:45
+Tabbouleh,El Karam Offer,300.0,Offers,4.0,2025-12-27T23:40:45
+Tabbouleh,El Mazag Offer,300.0,Offers,4.0,2025-12-27T23:40:45
+Tabbouleh,Mix Meal Offer,300.0,Offers,4.0,2025-12-27T23:40:45
+Tabbouleh,El Dalaa Offer,300.0,Offers,4.0,2025-12-27T23:40:45
+Tabbouleh,Family tray 2 ,1750.0,Family and party trays ,4.0,2025-12-27T23:40:45
+Tabbouleh,Family tray 1 ,1850.0,Family and party trays ,4.0,2025-12-27T23:40:45
+Tabbouleh,Family tray 3 ,1050.0,Family and party trays ,4.0,2025-12-27T23:40:45
+Tabbouleh,Family tray 4 ,2620.0,Family and party trays ,4.0,2025-12-27T23:40:45
+Tabbouleh,Family tray 5 ,1330.0,Family and party trays ,4.0,2025-12-27T23:40:45
+Tabbouleh,Savings Offer ,300.0,Offers of 300 pounds ,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal 1,390.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal 2,1060.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal 3,580.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal Offer 5,880.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal 6,740.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal Offer 7,870.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal 8,2250.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal10,970.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal Offer 11,790.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal 12,460.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal Offer 9,6000.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal Offer 15,440.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,Meal Offer 13,410.0,وجبات عرووض المطعم,4.0,2025-12-27T23:40:45
+Tabbouleh,El Karam Offer,300.0,Special Offers,4.0,2025-12-27T23:40:45
+Tabbouleh,El Mazag Offer,300.0,Special Offers,4.0,2025-12-27T23:40:45
+Tabbouleh,Mix Meal Offer,300.0,Special Offers,4.0,2025-12-27T23:40:45
+Tabbouleh,El Dalaa Offer,300.0,Special Offers,4.0,2025-12-27T23:40:45
+Tabbouleh,Stuffed pigeon with rice and a plate of white rice ,260.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Shami bread ,18.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Pasta with Bechamel Sauce and Minced Meat ,270.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Palestinian Qarshala,250.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,"Quarter Lamb Mansaf, Lamb Meat Pieces",3300.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,1/8 Lamb Munif Meat Mansaf,2000.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Hummus dish with chicken liver,270.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Half Chicken Maftoul,350.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter Chicken Maftoul Breast,245.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter Chicken Maftoul Thigh,230.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Palestinian Maftoul With Mutton Meat,490.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Stew Dish,70.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,"Jordanian Mansaf, quarter chicken and thigh",230.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Mansaf Mutton Meat,490.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Half Mansaf Chicken ,350.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Meat Mansaf - 500 Gm,950.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Jordanian Mansaf Quarter Chicken Breast,245.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Jordanian Gmeed Platter,70.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Half Chicken With Maklouba Rice,300.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,"Palestinian Maqluba, quarter chicken and thigh",200.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Palestinian Maqluba Quarter Chicken Breast,220.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Palestinian Pot Quarter Chicken and Thigh,200.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Maklouba With Mutton Meat,490.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Half Chicken With Kedra Rice,300.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,A Palestinian Qedra Quarter Chicken Breast,220.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh, Palestinian Kedra With Mutton Meat,490.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Half Chicken Fatteh,300.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Palestinian Fatteh With Lamb,490.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter Chicken Fatteh - Thighs,200.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter Chicken Fatteh - Breasts,220.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh, Palestinian Fatteh With Mutton Meat,490.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Musakhan Thigh,200.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Half Maskhan Chicken,300.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Musakhan Quarter Chicken Thigh,200.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter Maskhan Breast,220.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Musakhan Roll - 3 Pieces,170.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Grape Leaves With Palestinian Mixture 5 Pieces ,50.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Vine Leaves Dish 15 Pieces,140.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Chickpeas With Chicken Liver Fatteh,220.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Chickpeas With Minced Meat Fatteh,250.0,Palestinian Food,4.0,2025-12-27T23:40:45
+Tabbouleh,El Lammah Tray 1,2620.0,صواني اللمه,4.0,2025-12-27T23:40:45
+Tabbouleh,Gathering Tray 2,1028.0,صواني اللمه,4.0,2025-12-27T23:40:45
+Tabbouleh,Lamma Tray 3,1250.0,صواني اللمه,4.0,2025-12-27T23:40:45
+Tabbouleh,Gathering Tray 4,1550.0,صواني اللمه,4.0,2025-12-27T23:40:45
+Tabbouleh,Gathering Tray 5,850.0,صواني اللمه,4.0,2025-12-27T23:40:45
+Tabbouleh,Gathering Tray 6,750.0,صواني اللمه,4.0,2025-12-27T23:40:45
+Tabbouleh,El Lama Tray 7,1220.0,صواني اللمه,4.0,2025-12-27T23:40:45
+Tabbouleh,Gathering Tray 8,750.0,صواني اللمه,4.0,2025-12-27T23:40:45
+Tabbouleh,Ellama Tray 9,1300.0,صواني اللمه,4.0,2025-12-27T23:40:45
+Tabbouleh,Shami bread ,18.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Hummus dish with chicken liver,270.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Small Plate Of Hummus ,50.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Foul With Tomatoes ,80.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Foul Platter,65.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Potatoes With Eggs Platter,120.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Shakshouka Platter,120.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Eggs With Tomatoes Platter,120.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Fried Banadora Platter,85.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Large Fried Eggs Platter,85.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Small Fried Eggs Platter,75.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Large Sunny Side Up Eggs Platter,85.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Omelette Platter,65.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Small Sunny Side Up Eggs Platter,75.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Large Fried Eggs with Cheese Platter,120.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Tomatoes And Cucumber Platter,40.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Boiled Eggs,20.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Eggplant Platter,60.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Chicken Liver Platter,200.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Small Fried Eggs With Cheese Patter,85.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Minced Meat Mfarakeh With Eggs Platter,300.0,وجبات الفطار والعشاء,4.0,2025-12-27T23:40:45
+Tabbouleh,Dawood Basha Kofta With Rice,350.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Shami bread ,18.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Okra with a quarter of a chicken breast,245.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Molokhia With Half Chicken,350.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Molokhia Platter,130.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Okra with Meat with Rice ,370.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Plain Okra Platter,140.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Okra With 1/2 Chicken,350.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Okra With 1/4 Chicken Thigh,230.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Kidney Beans With Meat,370.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Bean With Meat Platter,260.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Okra With Meat Platter,260.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Plain Bean Platter,140.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,White Beans With 1/4 Chicken Thigh,230.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,White Beans With 1/2 Chicken,350.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,White Beans With 1/4 Chicken Breast,245.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Peas With Meat ,370.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Peas with carrots and potatoes with quarter chicken thigh,230.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Peas With Carrots And Potatoes With Half Chicken,350.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Peas with Carrots and Potatoes with Quarter Chicken Breast,245.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Peas With Carrots and Potatoes with Meat Platter,260.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Plain Peas with Carrots and Potatoes Platter,140.0,Oriental Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Ouzi Quarter Chicken Breast,245.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Mathbi Quarter Chicken Breast,245.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Mathbi Quarter Chicken And Thigh With Rice,230.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter Chicken Thigh Kabsa,200.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Ozi Quarter Chicken Thigh,230.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Half Ouzi Chicken,350.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Mutton Ouzi Meat,490.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Mandy Half Chicken Rice,300.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Mandy Meat With Rice,490.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter Mandi Chicken Thigh,200.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter Chicken Breast Mandi,220.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Mandy Meat Extra Meal - 450 gm,950.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,1/4 Lamb Mandi Meat Pieces With Rice,3000.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,"1/8 Mandi Lamb Pieces Of Meat, Rice And Sahawy",1600.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,"Mandi lamb cut into pieces, not whole with rice on two trays",9000.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Half A Mandi Lamb Meat Pieces,4700.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Biryani Rice With Meat,490.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Half Biryani Chicken,320.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter Chicken Biryani Hip,200.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Kabsa Quarter Chicken Breast,220.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter chicken breast biryani,220.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Mutton Kabsa Meat,490.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Kabsa Half Chicken Rice,300.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Mathbi Half Chicken Rice,350.0,Gulf Food,4.0,2025-12-27T23:40:45
+Tabbouleh,Charcoal Half Chicken Meal,290.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Mutton Shokaf Kebab Meal,300.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Veal Shokaf Kebab Meal,300.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Mutton Kofta Meal,300.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Mix Grill Meal,310.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Shish Tawook Meal,250.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Chicken Breast Meal - 1/4 Kilo,180.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Veal Kofta Meal,300.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Chicken Breast Meal - 1/2 Kilo,350.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter Charcoal Grilled Chicken Breast Meal,220.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Half chicken on charcoal with rice,320.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Quarter Charcoal Grilled Chicken Thigh Meal,200.0,Grills Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Potato With Minced Meat Tray,320.0,Trays And Casseroles,4.0,2025-12-27T23:40:45
+Tabbouleh,Chicken Liver Casserole,175.0,Trays And Casseroles,4.0,2025-12-27T23:40:45
+Tabbouleh,Meat Kofta Casserole With Sesame Paste And Rice ،,350.0,Trays And Casseroles,4.0,2025-12-27T23:40:45
+Tabbouleh,Potatoes With Mutton Meat Tray With Rice,500.0,Trays And Casseroles,4.0,2025-12-27T23:40:45
+Tabbouleh,Chicken breast casserole with tomatoes + rice dish,300.0,Trays And Casseroles,4.0,2025-12-27T23:40:45
+Tabbouleh,Potato casserole with half a chicken ,350.0,Trays And Casseroles,4.0,2025-12-27T23:40:45
+Tabbouleh,Small Maftool Platter,110.0,Rice,4.0,2025-12-27T23:40:45
+Tabbouleh,White Rice Small Plate,100.0,Rice,4.0,2025-12-27T23:40:45
+Tabbouleh,Large White Rice Plate ,120.0,Rice,4.0,2025-12-27T23:40:45
+Tabbouleh,Large Palestinian Pot of Rice,120.0,Rice,4.0,2025-12-27T23:40:45
+Tabbouleh,Small Palestinian Rice Dish,100.0,Rice,4.0,2025-12-27T23:40:45
+Tabbouleh,Maftool couscous Large ,125.0,Rice,4.0,2025-12-27T23:40:45
+Tabbouleh,Small Maqluba Rice Dish,100.0,Rice,4.0,2025-12-27T23:40:45
+Tabbouleh,Large Palestinian Makloba plate,120.0,Rice,4.0,2025-12-27T23:40:45
+Tabbouleh,Reem El Khaleej With Cream Konafa,135.0,Qatayef,4.0,2025-12-27T23:40:45
+Tabbouleh,Vermicelli Soup,55.0,Soups,4.0,2025-12-27T23:40:45
+Tabbouleh,Mixed Vegetables Soup,60.0,Soups,4.0,2025-12-27T23:40:45
+Tabbouleh,Orzo Soup,55.0,Soups,4.0,2025-12-27T23:40:45
+Tabbouleh,Mutton Kebab Sandwich,110.0,Grills Sandwiches,4.0,2025-12-27T23:40:45
+Tabbouleh,Veal Kebab Sandwich,110.0,Grills Sandwiches,4.0,2025-12-27T23:40:45
+Tabbouleh,Mutton Kofta Sandwich,110.0,Grills Sandwiches,4.0,2025-12-27T23:40:45
+Tabbouleh,Veal Kofta Sandwich ,110.0,Grills Sandwiches,4.0,2025-12-27T23:40:45
+Tabbouleh,Shish Tawook Sandwich,100.0,Grills Sandwiches,4.0,2025-12-27T23:40:45
+Tabbouleh,Shami bread ,18.0,Appetizers,4.0,2025-12-27T23:40:45
+Tabbouleh,Sesame Paste Platter,50.0,Appetizers,4.0,2025-12-27T23:40:45
+Tabbouleh,Large Chickpeas,60.0,Appetizers,4.0,2025-12-27T23:40:45
+Tabbouleh,Large Garlic Dip,60.0,Appetizers,4.0,2025-12-27T23:40:45
+Tabbouleh,Musakhan Roll,60.0,Appetizers,4.0,2025-12-27T23:40:45
+Tabbouleh,Vine Leaves Platter 10 Pieces,90.0,Appetizers,4.0,2025-12-27T23:40:45
+Tabbouleh,Garlic Dip,50.0,Appetizers,4.0,2025-12-27T23:40:45
+Tabbouleh,Chickpeas,50.0,Appetizers,4.0,2025-12-27T23:40:45
+Tabbouleh,Boneless Chicken Pane Meal,180.0,Meals,4.0,2025-12-27T23:40:45
+Tabbouleh,Chicken Rolls,45.0,Sides,4.0,2025-12-27T23:40:45
+Tabbouleh,Vine Leaves Platter - 5 Pieces,50.0,Sides,4.0,2025-12-27T23:40:45
+Tabbouleh,Vine Leaves Platter - 10 Pieces,90.0,Sides,4.0,2025-12-27T23:40:45
+Tabbouleh,Vine Leaves Platter - 15 Pieces,130.0,Sides,4.0,2025-12-27T23:40:45
+Tabbouleh,Chicken Liver Sandwich,55.0,Sandwiches,4.0,2025-12-27T23:40:45
+Tabbouleh,Fried Eggs With Cheese Sandwich,30.0,Sandwiches,4.0,2025-12-27T23:40:45
+Tabbouleh,Fried Eggs Sandwich,25.0,Sandwiches,4.0,2025-12-27T23:40:45
+Tabbouleh,Boiled Eggs Sandwich,30.0,Sandwiches,4.0,2025-12-27T23:40:45
+Tabbouleh,Molten cake,100.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,Nutella Volcano ,100.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,Volcano Gnash,100.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,Fruit Pieces Platter,130.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,Chocolate Cheesecake,90.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,Blueberry Cheesecake,90.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,Tiramisu ,90.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,ريد فيلفت,90.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,Honey cake,90.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,Brownies,80.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,Strawberry Cheesecake,90.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,Fruit Salad,100.0,Desserts,4.0,2025-12-27T23:40:45
+Tabbouleh,Dew can,30.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Diet Pepsi,30.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Twist,35.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Fayrouz Pineapple,30.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,V Cola Diet,35.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Red Bull,95.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Aqua Water 650 Ml,18.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Mirinda Orange Drink,30.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Cola V,35.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Sting,30.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,7 Up,30.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Schweppes Pineapple,30.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Birell Can,30.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Pepsi Can ,30.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Coca Cola,30.0,Beverages,4.0,2025-12-27T23:40:45
+Tabbouleh,Single Espresso,50.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Double Espresso,65.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Single Macchato,60.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Macchiato Double,75.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Single Turkish Coffee,35.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Double Turkish Coffee,50.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Single French Coffee,65.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Double French Coffee,75.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Single Hazelnut Coffee,65.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Hazelnut Coffee Double ,75.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Tea,30.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Green Tea,35.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Tea With Milk,45.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Classic Cappuccino,60.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Latte,60.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Flat white,75.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Nescafe black,45.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Mocha White Chocolate,75.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Hot Chocolate,75.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Hot Oreo,85.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Hot Cider,70.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Plain Cinnamon Drink,40.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Cinnamon With Milk,55.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Nut Salep,70.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Lotus Sahleb,85.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Nutella Salep,100.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Chocolate Sahlab,75.0,مشروبات ساخنه,4.0,2025-12-27T23:40:45
+Tabbouleh,Mango Juice,100.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Avocado Juice ,230.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Fresh Strawberry Juice,100.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Guava Juice,100.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Banana juice with milk,100.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Fresh Kiwi Juice,145.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Lemon Juice with Mint,100.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Orange Juice,100.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Fresh Watermelon Juice,100.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Cantaloupe Juice,100.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Fresh Pomegranate Juice,100.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Fresh Strawberry Juice With Milk,100.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Guava Juice with Milk,100.0,العصائر,4.0,2025-12-27T23:40:45
+Tabbouleh,Mango Milkshake,85.0,ميلك تشيك,4.0,2025-12-27T23:40:45
+Tabbouleh,Vanilla Milkshake,80.0,ميلك تشيك,4.0,2025-12-27T23:40:45
+Tabbouleh,Strawberry Milkshake,85.0,ميلك تشيك,4.0,2025-12-27T23:40:45
+Tabbouleh,Chocolate Milkshake,85.0,ميلك تشيك,4.0,2025-12-27T23:40:45
+Tabbouleh,Blueberry Milkshake,85.0,ميلك تشيك,4.0,2025-12-27T23:40:45
+Tabbouleh,KitKat Milkshake,95.0,ميلك تشيك,4.0,2025-12-27T23:40:45
+Tabbouleh,Snickers Milkshake,95.0,ميلك تشيك,4.0,2025-12-27T23:40:45
+Tabbouleh,Oreo Milkshake,95.0,ميلك تشيك,4.0,2025-12-27T23:40:45
+Tabbouleh,Lotus Milkshake,85.0,ميلك تشيك,4.0,2025-12-27T23:40:45
+Tabbouleh,Florida Cocktail,90.0,كوكتيلات,4.0,2025-12-27T23:40:45
+Tabbouleh,Havana Cocktail,100.0,كوكتيلات,4.0,2025-12-27T23:40:45
+Tabbouleh,Happy Fruit Cocktail,105.0,كوكتيلات,4.0,2025-12-27T23:40:45
+Tabbouleh,Fruit Salad,85.0,كوكتيلات,4.0,2025-12-27T23:40:45
+Tabbouleh,Freeze Cocktail,85.0,كوكتيلات,4.0,2025-12-27T23:40:45
+Tabbouleh,Freeze Mango Cocktail,85.0,كوكتيلات,4.0,2025-12-27T23:40:45
+Tabbouleh,Manga Smoothie,80.0,عصائر سموزي,4.0,2025-12-27T23:40:45
+Tabbouleh,Lemon Mint Smoothie ,80.0,عصائر سموزي,4.0,2025-12-27T23:40:45
+Tabbouleh,Strawberry Smoothie Juice,80.0,عصائر سموزي,4.0,2025-12-27T23:40:45
+Tabbouleh,Pineapple Smoothie Juice,100.0,عصائر سموزي,4.0,2025-12-27T23:40:45
+Tabbouleh,Watermelon mint smoothie juice,90.0,عصائر سموزي,4.0,2025-12-27T23:40:45
+Tabbouleh,Mango Smoothie,80.0,عصائر سموزي,4.0,2025-12-27T23:40:45
+Tabbouleh,Mango Smoothie,80.0,عصائر سموزي,4.0,2025-12-27T23:40:45
+Tabbouleh,Mango Mint Smoothie,80.0,عصائر سموزي,4.0,2025-12-27T23:40:45
+Tabbouleh,Cherry Cola Soda,75.0,صودا كوكتيل,4.0,2025-12-27T23:40:45
+Tabbouleh,Mojito,90.0,صودا كوكتيل,4.0,2025-12-27T23:40:45
+Tabbouleh,Sunshine,90.0,صودا كوكتيل,4.0,2025-12-27T23:40:45
+Tabbouleh,Blueberry Mojito,90.0,صودا كوكتيل,4.0,2025-12-27T23:40:45
+Tabbouleh,Ice Latte,90.0,ايس كوفي,4.0,2025-12-27T23:40:45
+Tabbouleh,Ice Mocha,90.0,ايس كوفي,4.0,2025-12-27T23:40:45
+Tabbouleh,Ice Cappuccino,90.0,ايس كوفي,4.0,2025-12-27T23:40:45
+Tabbouleh,Ice Coffee,90.0,ايس كوفي,4.0,2025-12-27T23:40:45
+Tabbouleh,Iced Coffee Nutella,100.0,ايس كوفي,4.0,2025-12-27T23:40:45
+Tabbouleh,Americano Coffee,90.0,ايس كوفي,4.0,2025-12-27T23:40:45

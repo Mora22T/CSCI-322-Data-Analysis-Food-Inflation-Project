@@ -1,0 +1,1427 @@
+﻿restaurant_name,food_item,price,category,rating,scrape_date,category_norm,month,price_group
+Pink Sauce Pasta with Crispy Chicken,Pastaweesy Fries,55.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Pepsi Can,32.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Magnificent 4 Offer,550.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Solo Crispy ,140.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Double Crispy,190.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Vegetarian Mix,99.0,Offers,,2025-12-27 01:26:50,offers,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,Pasta Crispy Chicken Combo,135.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Green Meets Chicken,147.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Meaty Meet,180.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Wrap It Up,120.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Fantastic Two,250.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Magnificent Two,285.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Fantastic 4,470.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Dawood X Ranch,220.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Mushroom Lover,194.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Chicken Curry Pasta Nossein,128.0,Pastaweesy Nossein,,2025-12-27 01:26:50,pastaweesy nossein,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,White Sauce Pasta with Shrimps Nossein,205.0,Pastaweesy Nossein,,2025-12-27 01:26:50,pastaweesy nossein,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,White Sauce Pasta with Chicken Fajita in White Sauce Nossein,128.0,Pastaweesy Nossein,,2025-12-27 01:26:50,pastaweesy nossein,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Red Sauce Pasta with Dawood Basha Meatballs Nossein,100.0,Pastaweesy Nossein,,2025-12-27 01:26:50,pastaweesy nossein,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Red Sauce Pasta with Crispy Chicken Breast Nossein,110.0,Pastaweesy Nossein,,2025-12-27 01:26:50,pastaweesy nossein,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,White Sauce Pasta with Chicken Paprika Nossein,130.0,Pastaweesy Nossein,,2025-12-27 01:26:50,pastaweesy nossein,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,XL White Sauce Pasta with Mushroom,290.0,Xlarge Pasta,,2025-12-27 01:26:50,xlarge pasta,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Xl White Sauce Pasta with Shrimp,585.0,Xlarge Pasta,,2025-12-27 01:26:50,xlarge pasta,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,XL Oven Baked Pasta with Mushroom,347.0,Xlarge Pasta,,2025-12-27 01:26:50,xlarge pasta,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,XL Oven Baked Pasta with Chicken,420.0,Xlarge Pasta,,2025-12-27 01:26:50,xlarge pasta,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Butterfly Hot Dog Sandwich,77.0,Sandwiches And Wraps,,2025-12-27 01:26:50,sandwiches and wraps,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Double Cheese Burger,120.0,Sandwiches And Wraps,,2025-12-27 01:26:50,sandwiches and wraps,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,The Classic Burger,116.0,Sandwiches And Wraps,,2025-12-27 01:26:50,sandwiches and wraps,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Mushroom Lava Burger,130.0,Sandwiches And Wraps,,2025-12-27 01:26:50,sandwiches and wraps,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Dynamite Buffalo Chicken Sandwich,134.0,Sandwiches And Wraps,,2025-12-27 01:26:50,sandwiches and wraps,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,French Ranch Chicken Sandwich,114.0,Sandwiches And Wraps,,2025-12-27 01:26:50,sandwiches and wraps,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Golden Crunch Chicken Sandwich,124.0,Sandwiches And Wraps,,2025-12-27 01:26:50,sandwiches and wraps,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,The Cordon Bleu Chicken Sandwich,154.0,Sandwiches And Wraps,,2025-12-27 01:26:50,sandwiches and wraps,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Messy Tower Chicken Sandwich,172.0,Sandwiches And Wraps,,2025-12-27 01:26:50,sandwiches and wraps,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Buffalo Sauce,15.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,Pickles,23.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,Garden Salad,62.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,BBQ Sauce,15.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,Buffalo Crispy Chicken Strips,98.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,BBQ Crispy Chicken Strips,98.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,Pastaweesy Bites,65.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,French Fries,45.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,Cheesy French Fries,78.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,French Fries with Cheese and Hot Sauce,78.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,French Fries with Cheese and Minced Meat,93.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,Mozzarella Cheesy Sticks,73.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,Golden Crispy Chicken Strips,98.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,Ranch Sauce,15.0,Side Items & Salads,,2025-12-27 01:26:50,side items & salads,2025-12,healthy
+Pink Sauce Pasta with Crispy Chicken,Blueberry Cheesecake,89.0,Beverages & Desserts,,2025-12-27 01:26:50,beverages & desserts,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Honey Cake,90.0,Beverages & Desserts,,2025-12-27 01:26:50,beverages & desserts,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Lo2met Orio,85.0,Beverages & Desserts,,2025-12-27 01:26:50,beverages & desserts,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Small Mineral Water,15.0,Beverages & Desserts,,2025-12-27 01:26:50,beverages & desserts,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Guava Juice,23.0,Beverages & Desserts,,2025-12-27 01:26:50,beverages & desserts,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Apple Juice,23.0,Beverages & Desserts,,2025-12-27 01:26:50,beverages & desserts,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,7 Up Can,32.0,Beverages & Desserts,,2025-12-27 01:26:50,beverages & desserts,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Mirinda Orange Can,32.0,Beverages & Desserts,,2025-12-27 01:26:50,beverages & desserts,2025-12,fast_food
+Pink Sauce Pasta with Crispy Chicken,Mirinda Apple Can,32.0,Beverages & Desserts,,2025-12-27 01:26:50,beverages & desserts,2025-12,fast_food
+Half Grilled Chicken Platter,Half Grilled Chicken Platter,250.0,Picks for you 🔥,4.0,2025-12-27 01:26:50,featured,2025-12,healthy
+Half Grilled Chicken Platter,Orzo Soup,40.0,Picks for you 🔥,4.0,2025-12-27 01:26:50,featured,2025-12,fast_food
+Half Grilled Chicken Platter,Basmati Rice,55.0,Picks for you 🔥,4.0,2025-12-27 01:26:50,featured,2025-12,fast_food
+Half Grilled Chicken Platter,Cream Of Chicken With Mushroom Soup,90.0,Picks for you 🔥,4.0,2025-12-27 01:26:50,featured,2025-12,fast_food
+Half Grilled Chicken Platter,Sunny Side Up Eggs,65.0,Breakfast,4.0,2025-12-27 01:26:50,breakfast,2025-12,fast_food
+Half Grilled Chicken Platter,Omelette,65.0,Breakfast,4.0,2025-12-27 01:26:50,breakfast,2025-12,fast_food
+Half Grilled Chicken Platter,Cheese Omelette,80.0,Breakfast,4.0,2025-12-27 01:26:50,breakfast,2025-12,fast_food
+Half Grilled Chicken Platter,Spanish Omelette,75.0,Breakfast,4.0,2025-12-27 01:26:50,breakfast,2025-12,fast_food
+Half Grilled Chicken Platter,Shakshouka,65.0,Breakfast,4.0,2025-12-27 01:26:50,breakfast,2025-12,fast_food
+Half Grilled Chicken Platter,Cheese With Tomatoes,65.0,Breakfast,4.0,2025-12-27 01:26:50,breakfast,2025-12,fast_food
+Half Grilled Chicken Platter,Cheese With Thyme,65.0,Breakfast,4.0,2025-12-27 01:26:50,breakfast,2025-12,fast_food
+Half Grilled Chicken Platter,Chicken Strips,115.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Onion Rings,50.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Lebanese Meat Sambousek,80.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Lebanese Cheese Sambousek,65.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Buffalo Chicken Wings,120.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Fried Mozzarella Cheese ,70.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Mombar Platter,105.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Cream Of Chicken Soup,75.0,Soups,4.0,2025-12-27 01:26:50,soups,2025-12,fast_food
+Half Grilled Chicken Platter,Vegetables With Smoked Beef Soup,105.0,Soups,4.0,2025-12-27 01:26:50,soups,2025-12,fast_food
+Half Grilled Chicken Platter,Shish Tawook Sandwich,150.0,Sandwiches,4.0,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Half Grilled Chicken Platter,Chicken Fajita Sandwich,140.0,Sandwiches,4.0,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Half Grilled Chicken Platter,Cheese Chicken Roll Sandwich,200.0,Sandwiches,4.0,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Half Grilled Chicken Platter,Grilled Sausage Sandwich,150.0,Sandwiches,4.0,2025-12-27 01:26:50,sandwiches,2025-12,healthy
+Half Grilled Chicken Platter,Alexandrian Sausage Sandwich,150.0,Sandwiches,4.0,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Half Grilled Chicken Platter,Kofta Sandwich,155.0,Sandwiches,4.0,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Half Grilled Chicken Platter,Mix Sahraan Platter Thigh,290.0,Grills Platters,4.0,2025-12-27 01:26:50,grills platters,2025-12,fast_food
+Half Grilled Chicken Platter,Kebab And Kofta Platter,400.0,Grills Platters,4.0,2025-12-27 01:26:50,grills platters,2025-12,fast_food
+Half Grilled Chicken Platter,Shish Tawook Platter,265.0,Grills Platters,4.0,2025-12-27 01:26:50,grills platters,2025-12,fast_food
+Half Grilled Chicken Platter,Ribs Platter,480.0,Grills Platters,4.0,2025-12-27 01:26:50,grills platters,2025-12,fast_food
+Half Grilled Chicken Platter,Mix Grill Platter,375.0,Grills Platters,4.0,2025-12-27 01:26:50,grills platters,2025-12,fast_food
+Half Grilled Chicken Platter,Kofta Platter,290.0,Grills Platters,4.0,2025-12-27 01:26:50,grills platters,2025-12,fast_food
+Half Grilled Chicken Platter,Chicken Kofta Platter,230.0,Grills Platters,4.0,2025-12-27 01:26:50,grills platters,2025-12,fast_food
+Half Grilled Chicken Platter,Stuffed Pigeon,215.0,Grills,4.0,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Whole Charcoal Grilled Chicken,420.0,Grills,4.0,2025-12-27 01:26:50,grill,2025-12,healthy
+Half Grilled Chicken Platter,Half Charcoal Grilled Chicken,210.0,Grills,4.0,2025-12-27 01:26:50,grill,2025-12,healthy
+Half Grilled Chicken Platter,War2et Lahm,315.0,Casseroles,4.0,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,War2et Oriental Sausage,250.0,Casseroles,4.0,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Meat With Onion Casserole,300.0,Casseroles,4.0,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Okra With Meat Casserole,315.0,Casseroles,4.0,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Meat Fatteh,290.0,Casseroles,4.0,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Chicken Liver With Pomegranate Molasses Pan,170.0,Pans,4.0,2025-12-27 01:26:50,pans,2025-12,fast_food
+Half Grilled Chicken Platter,Grilled Oriental Sausage Pan,205.0,Pans,4.0,2025-12-27 01:26:50,pans,2025-12,healthy
+Half Grilled Chicken Platter,Liver With Leia Pan,225.0,Pans,4.0,2025-12-27 01:26:50,pans,2025-12,fast_food
+Half Grilled Chicken Platter,Alexandrian Sausage Pan,205.0,Pans,4.0,2025-12-27 01:26:50,pans,2025-12,fast_food
+Half Grilled Chicken Platter,Alexandrian Liver Pan,215.0,Pans,4.0,2025-12-27 01:26:50,pans,2025-12,fast_food
+Half Grilled Chicken Platter,Chicken Liver Pan,170.0,Pans,4.0,2025-12-27 01:26:50,pans,2025-12,fast_food
+Half Grilled Chicken Platter,Hawawshi Loaf ,100.0,Hawawshi,4.0,2025-12-27 01:26:50,hawawshi,2025-12,fast_food
+Half Grilled Chicken Platter,Hawawshi With Cheddar Cheese Loaf ,115.0,Hawawshi,4.0,2025-12-27 01:26:50,hawawshi,2025-12,fast_food
+Half Grilled Chicken Platter,Hawawshi With Mozzarella Cheese Loaf ,120.0,Hawawshi,4.0,2025-12-27 01:26:50,hawawshi,2025-12,fast_food
+Half Grilled Chicken Platter,El Lama Tray,1440.0,Trays,4.0,2025-12-27 01:26:50,trays,2025-12,fast_food
+Half Grilled Chicken Platter,Mazagangi Tray,1750.0,Trays,4.0,2025-12-27 01:26:50,trays,2025-12,fast_food
+Half Grilled Chicken Platter,Sahran Tray,2625.0,Trays,4.0,2025-12-27 01:26:50,trays,2025-12,fast_food
+Half Grilled Chicken Platter,El Sohab Tray,1625.0,Trays,4.0,2025-12-27 01:26:50,trays,2025-12,fast_food
+Half Grilled Chicken Platter,El Akeel Tray,1315.0,Trays,4.0,2025-12-27 01:26:50,trays,2025-12,fast_food
+Half Grilled Chicken Platter,Arrabbiata Pasta,90.0,Pastas,4.0,2025-12-27 01:26:50,pastas,2025-12,fast_food
+Half Grilled Chicken Platter,Fettuccine Alfredo Pasta,190.0,Pastas,4.0,2025-12-27 01:26:50,pastas,2025-12,fast_food
+Half Grilled Chicken Platter,Negresco,200.0,Pastas,4.0,2025-12-27 01:26:50,pastas,2025-12,fast_food
+Half Grilled Chicken Platter,Oriental Sausage with Cream Pasta,200.0,Pastas,4.0,2025-12-27 01:26:50,pastas,2025-12,fast_food
+Half Grilled Chicken Platter,Meat Balls Spaghetti,190.0,Pastas,4.0,2025-12-27 01:26:50,pastas,2025-12,fast_food
+Half Grilled Chicken Platter,Italian Meat Balls Pasta,205.0,Pastas,4.0,2025-12-27 01:26:50,pastas,2025-12,fast_food
+Half Grilled Chicken Platter, Fried Mac And Cheese Pasta,240.0,Pastas,4.0,2025-12-27 01:26:50,pastas,2025-12,fast_food
+Half Grilled Chicken Platter,Chicken Mac And Cheese,230.0,Pastas,4.0,2025-12-27 01:26:50,pastas,2025-12,fast_food
+Half Grilled Chicken Platter,Greek Salad,95.0,Salads,4.0,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Green Salad,25.0,Salads,4.0,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Sesame Paste Salad,30.0,Salads,4.0,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Fattoush,70.0,Salads,4.0,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Coleslaw Salad,40.0,Salads,4.0,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Yogurt With Cucumber Salad,30.0,Salads,4.0,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Sautéed Vegetables,55.0,Side Items,4.0,2025-12-27 01:26:50,sides,2025-12,fast_food
+Half Grilled Chicken Platter,Mashed Potatoes,50.0,Side Items,4.0,2025-12-27 01:26:50,sides,2025-12,fast_food
+Half Grilled Chicken Platter,French Fries,50.0,Side Items,4.0,2025-12-27 01:26:50,sides,2025-12,fast_food
+Half Grilled Chicken Platter,Cheesecake,95.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Half Grilled Chicken Platter,Molten Cake,100.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Half Grilled Chicken Platter,Brownies,90.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Half Grilled Chicken Platter,Fruit Salad,95.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,healthy
+Half Grilled Chicken Platter,Peach Juice,75.0,Fresh Juices,4.0,2025-12-27 01:26:50,fresh juices,2025-12,fast_food
+Half Grilled Chicken Platter,Kiwi Juice,80.0,Fresh Juices,4.0,2025-12-27 01:26:50,fresh juices,2025-12,fast_food
+Half Grilled Chicken Platter,Pineapple Juice,75.0,Fresh Juices,4.0,2025-12-27 01:26:50,fresh juices,2025-12,fast_food
+Half Grilled Chicken Platter,Lemon Mint Juice,55.0,Fresh Juices,4.0,2025-12-27 01:26:50,fresh juices,2025-12,fast_food
+Half Grilled Chicken Platter,Banana With Milk Juice,70.0,Fresh Juices,4.0,2025-12-27 01:26:50,fresh juices,2025-12,fast_food
+Half Grilled Chicken Platter,Lemon Juice,50.0,Fresh Juices,4.0,2025-12-27 01:26:50,fresh juices,2025-12,fast_food
+Half Grilled Chicken Platter,Strawberry Juice,70.0,Fresh Juices,4.0,2025-12-27 01:26:50,fresh juices,2025-12,fast_food
+Half Grilled Chicken Platter,Guava Juice,70.0,Fresh Juices,4.0,2025-12-27 01:26:50,fresh juices,2025-12,fast_food
+Half Grilled Chicken Platter,Orange Juice,70.0,Fresh Juices,4.0,2025-12-27 01:26:50,fresh juices,2025-12,fast_food
+Half Grilled Chicken Platter,Mango Juice,70.0,Fresh Juices,4.0,2025-12-27 01:26:50,fresh juices,2025-12,fast_food
+Half Grilled Chicken Platter,Hulk Cocktail,75.0,Cocktails,4.0,2025-12-27 01:26:50,cocktails,2025-12,fast_food
+Half Grilled Chicken Platter,Kiwi Splash Cocktail,90.0,Cocktails,4.0,2025-12-27 01:26:50,cocktails,2025-12,fast_food
+Half Grilled Chicken Platter,Banana Berry Cocktail,80.0,Cocktails,4.0,2025-12-27 01:26:50,cocktails,2025-12,fast_food
+Half Grilled Chicken Platter,Banana Bounty Cocktail,80.0,Cocktails,4.0,2025-12-27 01:26:50,cocktails,2025-12,fast_food
+Half Grilled Chicken Platter,Hawaii Cocktail,95.0,Cocktails,4.0,2025-12-27 01:26:50,cocktails,2025-12,fast_food
+Half Grilled Chicken Platter,Mojito Cocktail,75.0,Cocktails,4.0,2025-12-27 01:26:50,cocktails,2025-12,fast_food
+Half Grilled Chicken Platter,Sun Shine Cocktail,75.0,Cocktails,4.0,2025-12-27 01:26:50,cocktails,2025-12,fast_food
+Half Grilled Chicken Platter,Vanilla Milkshake,80.0,Milkshakes,4.0,2025-12-27 01:26:50,milkshakes,2025-12,fast_food
+Half Grilled Chicken Platter,Mango Milkshake,80.0,Milkshakes,4.0,2025-12-27 01:26:50,milkshakes,2025-12,fast_food
+Half Grilled Chicken Platter,Strawberry Milkshake,80.0,Milkshakes,4.0,2025-12-27 01:26:50,milkshakes,2025-12,fast_food
+Half Grilled Chicken Platter,Oreo Milkshake,95.0,Milkshakes,4.0,2025-12-27 01:26:50,milkshakes,2025-12,fast_food
+Half Grilled Chicken Platter,Chocolate Milkshake,80.0,Milkshakes,4.0,2025-12-27 01:26:50,milkshakes,2025-12,fast_food
+Half Grilled Chicken Platter,Caramel Milkshake,80.0,Milkshakes,4.0,2025-12-27 01:26:50,milkshakes,2025-12,fast_food
+Half Grilled Chicken Platter,Blueberry Milkshake,80.0,Milkshakes,4.0,2025-12-27 01:26:50,milkshakes,2025-12,fast_food
+Half Grilled Chicken Platter,Hohoz Milkshake,90.0,Milkshakes,4.0,2025-12-27 01:26:50,milkshakes,2025-12,fast_food
+Half Grilled Chicken Platter,Twinkes Milkshake,90.0,Milkshakes,4.0,2025-12-27 01:26:50,milkshakes,2025-12,fast_food
+Half Grilled Chicken Platter,Nutella Chocolate Milkshake,80.0,Milkshakes,4.0,2025-12-27 01:26:50,milkshakes,2025-12,fast_food
+Half Grilled Chicken Platter,Sahraan Yogurt,80.0,Yoghurt Drinks,4.0,2025-12-27 01:26:50,yoghurt drinks,2025-12,healthy
+Half Grilled Chicken Platter,Frappuccino,80.0,Frappé,4.0,2025-12-27 01:26:50,frappé,2025-12,fast_food
+Half Grilled Chicken Platter,Mocha Brownies Frappe,100.0,Frappé,4.0,2025-12-27 01:26:50,frappé,2025-12,fast_food
+Half Grilled Chicken Platter,Mirinda Apple Can,30.0,Cold Beverages,4.0,2025-12-27 01:26:50,cold beverages,2025-12,fast_food
+Half Grilled Chicken Platter,7 Up Can,30.0,Cold Beverages,4.0,2025-12-27 01:26:50,cold beverages,2025-12,fast_food
+Half Grilled Chicken Platter,Birell Can,40.0,Cold Beverages,4.0,2025-12-27 01:26:50,cold beverages,2025-12,fast_food
+Half Grilled Chicken Platter,Fayrouz Can,40.0,Cold Beverages,4.0,2025-12-27 01:26:50,cold beverages,2025-12,fast_food
+Half Grilled Chicken Platter,Red Bull,75.0,Cold Beverages,4.0,2025-12-27 01:26:50,cold beverages,2025-12,fast_food
+Half Grilled Chicken Platter,Iced Mocha,75.0,Cold Beverages,4.0,2025-12-27 01:26:50,cold beverages,2025-12,fast_food
+Half Grilled Chicken Platter,Iced Chocolate,70.0,Cold Beverages,4.0,2025-12-27 01:26:50,cold beverages,2025-12,fast_food
+Half Grilled Chicken Platter,Iced Latte,70.0,Cold Beverages,4.0,2025-12-27 01:26:50,cold beverages,2025-12,fast_food
+Half Grilled Chicken Platter,Mineral Water,16.0,Cold Beverages,4.0,2025-12-27 01:26:50,cold beverages,2025-12,fast_food
+Half Grilled Chicken Platter,Pepsi Can,30.0,Cold Beverages,4.0,2025-12-27 01:26:50,cold beverages,2025-12,fast_food
+Half Grilled Chicken Platter,Mirinda Orange Can,20.0,Cold Beverages,4.0,2025-12-27 01:26:50,cold beverages,2025-12,fast_food
+ Share in food boxes , Share in food boxes ,100.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+ Share in food boxes , Clothes and blankets,100.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+ Share in food boxes ,Share in Pharmaceuticals and Medical Supplies,100.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+ Share in food boxes ,Share In Gharmeen Redemption,500.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+ Share in food boxes ,Share In A Dialysis Machine,300.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+ Share in food boxes ,Share In Water Connection,600.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+ Share in food boxes ,Blanket,450.0,Winter Campaign ,,2025-12-27 01:26:50,winter campaign,2025-12,fast_food
+ Share in food boxes ,Duvet,425.0,Winter Campaign ,,2025-12-27 01:26:50,winter campaign,2025-12,fast_food
+ Share in food boxes ,Elders Clothes Card,500.0,Winter Campaign ,,2025-12-27 01:26:50,winter campaign,2025-12,fast_food
+ Share in food boxes ,Velvet Blanket,850.0,Winter Campaign ,,2025-12-27 01:26:50,winter campaign,2025-12,fast_food
+ Share in food boxes ,Special Duvet,750.0,Winter Campaign ,,2025-12-27 01:26:50,winter campaign,2025-12,fast_food
+ Share in food boxes ,Kids jacket,400.0,Winter Campaign ,,2025-12-27 01:26:50,winter campaign,2025-12,fast_food
+ Share in food boxes ,Adult jacket.,450.0,Winter Campaign ,,2025-12-27 01:26:50,winter campaign,2025-12,fast_food
+ Share in food boxes ,Wool Scarf  ,300.0,Winter Campaign ,,2025-12-27 01:26:50,winter campaign,2025-12,fast_food
+ Share in food boxes ,Ice Cap,100.0,Winter Campaign ,,2025-12-27 01:26:50,winter campaign,2025-12,fast_food
+ Share in food boxes ,Lentil Soup,25.0,Winter Campaign ,,2025-12-27 01:26:50,winter campaign,2025-12,fast_food
+ Share in food boxes ,Winter Clothing Voucher ,500.0,Winter Campaign ,,2025-12-27 01:26:50,winter campaign,2025-12,fast_food
+ Share in food boxes ,A Dialysis Session,600.0,General,,2025-12-27 01:26:50,general,2025-12,fast_food
+Chicken Shawerma ,Arabian Chicken Shawerma,245.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawerma ,Meat Shawerma ,115.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawerma ,V7 Cola,40.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawerma ,Tabouleh,81.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Coleslaw,40.5,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Hummus,36.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,French Fries,63.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Sambousek Lahmeh - 4 Pieces,94.5,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Roll Mesakhan Chicken - 4 Pieces,90.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Roll Mesakhan Meat - 4 Pieces,99.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Meat Kobeba  - 3 Pieces,94.5,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Chicken Nuggets - 4 Pieces,72.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Masry Chicken Shawerma,81.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Supreme Chicken ,90.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Akleh Beef Burger,207.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Masry Chicken Shawerma,207.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Shish Tawook Fatteh,157.5,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Chicken Fajita Fatteh,130.5,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Crispy Chicken Fatteh,153.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Palestinian Musakhan Chicken Fatteh ,108.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Palestinian Musakhan Meat Fatteh,130.5,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Chicken Supreme Meal,225.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Arabian Falafel,112.5,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Plain Mozzarella Cheese Manoucheh,81.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Muhammara With Cheese Manoucheh,76.5,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Kashkaval Cheese Manoucheh,81.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Muhammara Manoucheh,45.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Spinach Manoucheh,54.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Thyme With Vegetables Manoucheh,81.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Thyme Muhammara Manoucheh,63.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Falafel Manoucheh,58.5,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Thyme Manoucheh,72.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma ,Fattoush,90.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Chicken Shawerma ,Chicken Tabouleh Salad,180.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Chicken Shawerma ,Halloumi Roka Salad,150.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Chicken Shawerma ,Pickles,45.0,Cold Mezzeh,,2025-12-27 01:26:50,cold mezzeh,2025-12,fast_food
+Chicken Shawerma ,Tahini,40.0,Cold Mezzeh,,2025-12-27 01:26:50,cold mezzeh,2025-12,fast_food
+Chicken Shawerma ,Tomiya ,25.0,Cold Mezzeh,,2025-12-27 01:26:50,cold mezzeh,2025-12,fast_food
+Chicken Shawerma ,Jalapeno Slices,30.0,Cold Mezzeh,,2025-12-27 01:26:50,cold mezzeh,2025-12,fast_food
+Chicken Shawerma ,5 Pieces Falafel Box,65.0,Hot Mezzeh,,2025-12-27 01:26:50,hot mezzeh,2025-12,fast_food
+Chicken Shawerma ,10 Pieces Falafel Box,100.0,Hot Mezzeh,,2025-12-27 01:26:50,hot mezzeh,2025-12,fast_food
+Chicken Shawerma ,Sambousek Jebneh - 4 Pieces,80.0,Hot Mezzeh,,2025-12-27 01:26:50,hot mezzeh,2025-12,fast_food
+Chicken Shawerma ,Chicken Cheese Balls - 4 Pieces,80.0,Hot Mezzeh,,2025-12-27 01:26:50,hot mezzeh,2025-12,fast_food
+Chicken Shawerma ,Loaded Fries,250.0,Hot Mezzeh,,2025-12-27 01:26:50,hot mezzeh,2025-12,fast_food
+Chicken Shawerma ,Fried Bread Box,10.0,Hot Mezzeh,,2025-12-27 01:26:50,hot mezzeh,2025-12,fast_food
+Chicken Shawerma ,Shami Bread Loaf,5.0,Hot Mezzeh,,2025-12-27 01:26:50,hot mezzeh,2025-12,fast_food
+Chicken Shawerma ,Cheddar Cheese Sauce,70.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Chicken Shawerma ,Small Pomegranate Molasses,40.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Chicken Shawerma ,Small Ranch Sauce ,50.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Chicken Shawerma ,Small Spicy Sauce,20.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Chicken Shawerma ,Rizo Sauce,30.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Chicken Shawerma ,Akleh Sauce ,30.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Chicken Shawerma ,Mayonnaise Sauce,30.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Chicken Shawerma ,Ketchup Sauce ,10.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Chicken Shawerma ,Akleh Hawawshi Burger,200.0,Akleh Hawawshi,,2025-12-27 01:26:50,akleh hawawshi,2025-12,fast_food
+Chicken Shawerma ,Akleh Hawawshi Crispy ,200.0,Akleh Hawawshi,,2025-12-27 01:26:50,akleh hawawshi,2025-12,fast_food
+Chicken Shawerma ,Akleh Hawawshi Meat Shawarma ,280.0,Akleh Hawawshi,,2025-12-27 01:26:50,akleh hawawshi,2025-12,fast_food
+Chicken Shawerma ,Akleh Hawawshi Chicken Shawarma,200.0,Akleh Hawawshi,,2025-12-27 01:26:50,akleh hawawshi,2025-12,fast_food
+Chicken Shawerma ,Akleh Hawawshi Falafel,100.0,Akleh Hawawshi,,2025-12-27 01:26:50,akleh hawawshi,2025-12,fast_food
+Chicken Shawerma ,Masry Meat Shawerma,115.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawerma ,Crispy Chicken ,95.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawerma ,Western Shish Tawook ,80.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawerma ,Shish Tawook ,80.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawerma ,Fried Shish ,150.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawerma ,Classic Beef Burger,220.0,Akleh Burger ,,2025-12-27 01:26:50,akleh burger,2025-12,fast_food
+Chicken Shawerma ,Chili Chicken Burger ,200.0,Akleh Burger ,,2025-12-27 01:26:50,akleh burger,2025-12,fast_food
+Chicken Shawerma ,Masry Meat Shawerma,270.0,Kaizer Bundles,,2025-12-27 01:26:50,kaizer bundles,2025-12,fast_food
+Chicken Shawerma ,Chicken Grill Fatteh,190.0,Fatteh,,2025-12-27 01:26:50,fatteh,2025-12,fast_food
+Chicken Shawerma ,Akleh Rizo Platter,165.0,Fatteh,,2025-12-27 01:26:50,fatteh,2025-12,fast_food
+Chicken Shawerma ,Chicken Shawerma Akleh,265.0,Akleh Boxes,,2025-12-27 01:26:50,akleh boxes,2025-12,fast_food
+Chicken Shawerma ,Meat Shawerma Akleh,300.0,Akleh Boxes,,2025-12-27 01:26:50,akleh boxes,2025-12,fast_food
+Chicken Shawerma ,Mesahab Meal,315.0,Akleh Boxes,,2025-12-27 01:26:50,akleh boxes,2025-12,fast_food
+Chicken Shawerma ,Crispy Chicken Meal,295.0,Akleh Boxes,,2025-12-27 01:26:50,akleh boxes,2025-12,fast_food
+Chicken Shawerma ,Chicken Grill Meal,300.0,Akleh Boxes,,2025-12-27 01:26:50,akleh boxes,2025-12,fast_food
+Chicken Shawerma ,Super Akleh Meal,335.0,Akleh Boxes,,2025-12-27 01:26:50,akleh boxes,2025-12,fast_food
+Chicken Shawerma ,Shish Tawook Meal,270.0,Akleh Boxes,,2025-12-27 01:26:50,akleh boxes,2025-12,fast_food
+Chicken Shawerma ,Arabian Meat Shawerma,300.0,Arabian Akleh,,2025-12-27 01:26:50,arabian akleh,2025-12,fast_food
+Chicken Shawerma ,Double Arabian Mix Shawerma,375.0,Arabian Akleh,,2025-12-27 01:26:50,arabian akleh,2025-12,fast_food
+Chicken Shawerma ,Arabian Crispy Chicken,230.0,Arabian Akleh,,2025-12-27 01:26:50,arabian akleh,2025-12,fast_food
+Chicken Shawerma ,Arabian Shish Tawook,200.0,Arabian Akleh,,2025-12-27 01:26:50,arabian akleh,2025-12,fast_food
+Chicken Shawerma ,Shami Cheese Manoucheh,90.0,Akleh Cheese Manoucheh,,2025-12-27 01:26:50,akleh cheese manoucheh,2025-12,fast_food
+Chicken Shawerma ,Halloumi Cheese Manoucheh,90.0,Akleh Cheese Manoucheh,,2025-12-27 01:26:50,akleh cheese manoucheh,2025-12,fast_food
+Chicken Shawerma ,Cheddar Cheese Manoucheh,100.0,Akleh Cheese Manoucheh,,2025-12-27 01:26:50,akleh cheese manoucheh,2025-12,fast_food
+Chicken Shawerma ,Kiri Cheese With Turkey Manoucheh,130.0,Akleh Cheese Manoucheh,,2025-12-27 01:26:50,akleh cheese manoucheh,2025-12,fast_food
+Chicken Shawerma ,Kiri Cheese Manoucheh,100.0,Akleh Cheese Manoucheh,,2025-12-27 01:26:50,akleh cheese manoucheh,2025-12,fast_food
+Chicken Shawerma ,Cheese With Thyme Manoucheh,90.0,Akleh Cheese Manoucheh,,2025-12-27 01:26:50,akleh cheese manoucheh,2025-12,fast_food
+Chicken Shawerma ,Mix Cheese Manoucheh,100.0,Akleh Cheese Manoucheh,,2025-12-27 01:26:50,akleh cheese manoucheh,2025-12,fast_food
+Chicken Shawerma ,Cheese With Smoked Turkey Manoucheh,100.0,Akleh Cheese Manoucheh,,2025-12-27 01:26:50,akleh cheese manoucheh,2025-12,fast_food
+Chicken Shawerma ,Cheese With Salami Manoucheh,115.0,Akleh Cheese Manoucheh,,2025-12-27 01:26:50,akleh cheese manoucheh,2025-12,fast_food
+Chicken Shawerma ,Chicken Fajita With Cheese Manoucheh,130.0,Akleh Chicken Manoucheh,,2025-12-27 01:26:50,akleh chicken manoucheh,2025-12,fast_food
+Chicken Shawerma ,Crispy Chicken With Cheese Manoucheh,160.0,Akleh Chicken Manoucheh,,2025-12-27 01:26:50,akleh chicken manoucheh,2025-12,fast_food
+Chicken Shawerma ,Super Crunchy Manoucheh,170.0,Akleh Chicken Manoucheh,,2025-12-27 01:26:50,akleh chicken manoucheh,2025-12,fast_food
+Chicken Shawerma ,Chicken Ranch Manoucheh  ,180.0,Akleh Chicken Manoucheh,,2025-12-27 01:26:50,akleh chicken manoucheh,2025-12,fast_food
+Chicken Shawerma ,Kiri Cheese With Pastrami Manoucheh,170.0,Akleh Meat Manoucheh,,2025-12-27 01:26:50,akleh meat manoucheh,2025-12,fast_food
+Chicken Shawerma ,Oriental Sausage With Kiri Cheese Manoucheh,150.0,Akleh Meat Manoucheh,,2025-12-27 01:26:50,akleh meat manoucheh,2025-12,fast_food
+Chicken Shawerma ,Mix Smoked Kiri Cheese Manoucheh,130.0,Akleh Meat Manoucheh,,2025-12-27 01:26:50,akleh meat manoucheh,2025-12,fast_food
+Chicken Shawerma ,Pastrami With Cheese Manoucheh,150.0,Akleh Meat Manoucheh,,2025-12-27 01:26:50,akleh meat manoucheh,2025-12,fast_food
+Chicken Shawerma ,Lahmeh B’ajeen Manoucheh,115.0,Akleh Meat Manoucheh,,2025-12-27 01:26:50,akleh meat manoucheh,2025-12,fast_food
+Chicken Shawerma ,Oriental Sausage With Cheese Manoucheh,140.0,Akleh Meat Manoucheh,,2025-12-27 01:26:50,akleh meat manoucheh,2025-12,fast_food
+Chicken Shawerma ,Kiri Cheese Labneh Manoucheh,100.0,Akleh Simple Manoucheh,,2025-12-27 01:26:50,akleh simple manoucheh,2025-12,fast_food
+Chicken Shawerma ,Vegetables Labneh Manoucheh,120.0,Akleh Simple Manoucheh,,2025-12-27 01:26:50,akleh simple manoucheh,2025-12,fast_food
+Chicken Shawerma ,Labneh Za’atar Manoucheh,120.0,Akleh Simple Manoucheh,,2025-12-27 01:26:50,akleh simple manoucheh,2025-12,fast_food
+Chicken Shawerma ,Omelette With Pastrami Manoucheh,150.0,Akleh Omelette Manoucheh,,2025-12-27 01:26:50,akleh omelette manoucheh,2025-12,fast_food
+Chicken Shawerma ,Omelette With Oriental Sausage Manoucheh,120.0,Akleh Omelette Manoucheh,,2025-12-27 01:26:50,akleh omelette manoucheh,2025-12,fast_food
+Chicken Shawerma ,Omelette With Muhammara Manoucheh,75.0,Akleh Omelette Manoucheh,,2025-12-27 01:26:50,akleh omelette manoucheh,2025-12,fast_food
+Chicken Shawerma ,Omelette With Cheese Manoucheh,85.0,Akleh Omelette Manoucheh,,2025-12-27 01:26:50,akleh omelette manoucheh,2025-12,fast_food
+Chicken Shawerma ,Nutella Manoucheh,140.0,Akleh Sweet Manoucheh,,2025-12-27 01:26:50,akleh sweet manoucheh,2025-12,fast_food
+Chicken Shawerma ,Nutella Banana Manoucheh,150.0,Akleh Sweet Manoucheh,,2025-12-27 01:26:50,akleh sweet manoucheh,2025-12,fast_food
+Chicken Shawerma ,Dates Manoucheh,80.0,Akleh Sweet Manoucheh,,2025-12-27 01:26:50,akleh sweet manoucheh,2025-12,fast_food
+Chicken Shawerma ,Dates With Cream Manoucheh,130.0,Akleh Sweet Manoucheh,,2025-12-27 01:26:50,akleh sweet manoucheh,2025-12,fast_food
+Chicken Shawerma ,Eshta & Honey Manoucheh,120.0,Akleh Sweet Manoucheh,,2025-12-27 01:26:50,akleh sweet manoucheh,2025-12,fast_food
+Chicken Shawerma ,Almarai Milk Rayeb,30.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,Puvana Sparkling Water,50.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma , V 7 Super Soda Diet Cola,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,healthy
+Chicken Shawerma ,V7 Pink Lemonade,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,V7 Pina Colada ,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,Fanta Apple,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,V7 Pineapple Flavor,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,V7 Pomegranate,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,Mineral Water Small,20.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,V7 Blueberry,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,V7 Lemon Mint,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,Fanta Orange,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,Sprite,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,Coca-Cola Can,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Chicken Shawerma ,Coca-Cola Zero Can,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,Half Biryani Chicken,320.0,Picks for you 🔥,4.0,2025-12-27 01:26:50,featured,2025-12,fast_food
+Tabbouleh,Coca Cola,30.0,Picks for you 🔥,4.0,2025-12-27 01:26:50,featured,2025-12,fast_food
+Tabbouleh,Mandy Half Chicken Rice,300.0,Picks for you 🔥,4.0,2025-12-27 01:26:50,featured,2025-12,fast_food
+Tabbouleh,El Karam Offer,300.0,Offers,4.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Tabbouleh,El Mazag Offer,300.0,Offers,4.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Tabbouleh,Mix Meal Offer,300.0,Offers,4.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Tabbouleh,El Dalaa Offer,300.0,Offers,4.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Tabbouleh,Family tray 2 ,1750.0,Family and party trays ,4.0,2025-12-27 01:26:50,family and party trays,2025-12,fast_food
+Tabbouleh,Family tray 1 ,1850.0,Family and party trays ,4.0,2025-12-27 01:26:50,family and party trays,2025-12,fast_food
+Tabbouleh,Family tray 3 ,1050.0,Family and party trays ,4.0,2025-12-27 01:26:50,family and party trays,2025-12,fast_food
+Tabbouleh,Family tray 4 ,2620.0,Family and party trays ,4.0,2025-12-27 01:26:50,family and party trays,2025-12,fast_food
+Tabbouleh,Family tray 5 ,1330.0,Family and party trays ,4.0,2025-12-27 01:26:50,family and party trays,2025-12,fast_food
+Tabbouleh,Savings Offer ,300.0,Offers of 300 pounds ,4.0,2025-12-27 01:26:50,offers of 300 pounds,2025-12,fast_food
+Tabbouleh,Meal 1,390.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Meal 2,1060.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Meal 3,580.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Meal Offer 5,880.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Meal 6,740.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Meal Offer 7,870.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Meal 8,2250.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Meal10,970.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Meal Offer 11,790.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Meal 12,460.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Meal Offer 15,440.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Meal Offer 13,410.0,وجبات عرووض المطعم,4.0,2025-12-27 01:26:50,وجبات عرووض المطعم,2025-12,fast_food
+Tabbouleh,Stuffed pigeon with rice and a plate of white rice ,260.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Shami bread ,18.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Pasta with Bechamel Sauce and Minced Meat ,270.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Palestinian Qarshala,250.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,"Quarter Lamb Mansaf, Lamb Meat Pieces",3300.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,1/8 Lamb Munif Meat Mansaf,2000.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Hummus dish with chicken liver,270.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Half Chicken Maftoul,350.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Quarter Chicken Maftoul Breast,245.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Quarter Chicken Maftoul Thigh,230.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Palestinian Maftoul With Mutton Meat,490.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Stew Dish,70.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,"Jordanian Mansaf, quarter chicken and thigh",230.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Mansaf Mutton Meat,490.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Half Mansaf Chicken ,350.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Meat Mansaf - 500 Gm,950.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Jordanian Mansaf Quarter Chicken Breast,245.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Jordanian Gmeed Platter,70.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Half Chicken With Maklouba Rice,300.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,"Palestinian Maqluba, quarter chicken and thigh",200.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Palestinian Maqluba Quarter Chicken Breast,220.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Palestinian Pot Quarter Chicken and Thigh,200.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Maklouba With Mutton Meat,490.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Half Chicken With Kedra Rice,300.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,A Palestinian Qedra Quarter Chicken Breast,220.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh, Palestinian Kedra With Mutton Meat,490.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Half Chicken Fatteh,300.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Palestinian Fatteh With Lamb,490.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Quarter Chicken Fatteh - Thighs,200.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Quarter Chicken Fatteh - Breasts,220.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh, Palestinian Fatteh With Mutton Meat,490.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Musakhan Thigh,200.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Half Maskhan Chicken,300.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Musakhan Quarter Chicken Thigh,200.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Quarter Maskhan Breast,220.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Musakhan Roll - 3 Pieces,170.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Grape Leaves With Palestinian Mixture 5 Pieces ,50.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Vine Leaves Dish 15 Pieces,140.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Chickpeas With Chicken Liver Fatteh,220.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,Chickpeas With Minced Meat Fatteh,250.0,Palestinian Food,4.0,2025-12-27 01:26:50,middle eastern,2025-12,fast_food
+Tabbouleh,El Lammah Tray 1,2620.0,صواني اللمه,4.0,2025-12-27 01:26:50,صواني اللمه,2025-12,fast_food
+Tabbouleh,Gathering Tray 2,1028.0,صواني اللمه,4.0,2025-12-27 01:26:50,صواني اللمه,2025-12,fast_food
+Tabbouleh,Lamma Tray 3,1250.0,صواني اللمه,4.0,2025-12-27 01:26:50,صواني اللمه,2025-12,fast_food
+Tabbouleh,Gathering Tray 4,1550.0,صواني اللمه,4.0,2025-12-27 01:26:50,صواني اللمه,2025-12,fast_food
+Tabbouleh,Gathering Tray 5,850.0,صواني اللمه,4.0,2025-12-27 01:26:50,صواني اللمه,2025-12,fast_food
+Tabbouleh,Gathering Tray 6,750.0,صواني اللمه,4.0,2025-12-27 01:26:50,صواني اللمه,2025-12,fast_food
+Tabbouleh,El Lama Tray 7,1220.0,صواني اللمه,4.0,2025-12-27 01:26:50,صواني اللمه,2025-12,fast_food
+Tabbouleh,Gathering Tray 8,750.0,صواني اللمه,4.0,2025-12-27 01:26:50,صواني اللمه,2025-12,fast_food
+Tabbouleh,Ellama Tray 9,1300.0,صواني اللمه,4.0,2025-12-27 01:26:50,صواني اللمه,2025-12,fast_food
+Tabbouleh,Small Plate Of Hummus ,50.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Foul With Tomatoes ,80.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Foul Platter,65.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Potatoes With Eggs Platter,120.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Shakshouka Platter,120.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Eggs With Tomatoes Platter,120.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Fried Banadora Platter,85.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Large Fried Eggs Platter,85.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Small Fried Eggs Platter,75.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Large Sunny Side Up Eggs Platter,85.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Omelette Platter,65.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Small Sunny Side Up Eggs Platter,75.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Large Fried Eggs with Cheese Platter,120.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Tomatoes And Cucumber Platter,40.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Boiled Eggs,20.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Eggplant Platter,60.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Chicken Liver Platter,200.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Small Fried Eggs With Cheese Patter,85.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Minced Meat Mfarakeh With Eggs Platter,300.0,وجبات الفطار والعشاء,4.0,2025-12-27 01:26:50,وجبات الفطار والعشاء,2025-12,fast_food
+Tabbouleh,Dawood Basha Kofta With Rice,350.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Okra with a quarter of a chicken breast,245.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Molokhia With Half Chicken,350.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Molokhia Platter,130.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Okra with Meat with Rice ,370.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Plain Okra Platter,140.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Okra With 1/2 Chicken,350.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Okra With 1/4 Chicken Thigh,230.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Kidney Beans With Meat,370.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Bean With Meat Platter,260.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Okra With Meat Platter,260.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Plain Bean Platter,140.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,White Beans With 1/4 Chicken Thigh,230.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,White Beans With 1/2 Chicken,350.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,White Beans With 1/4 Chicken Breast,245.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Peas With Meat ,370.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Peas with carrots and potatoes with quarter chicken thigh,230.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Peas With Carrots And Potatoes With Half Chicken,350.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Peas with Carrots and Potatoes with Quarter Chicken Breast,245.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Peas With Carrots and Potatoes with Meat Platter,260.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Plain Peas with Carrots and Potatoes Platter,140.0,Oriental Food,4.0,2025-12-27 01:26:50,oriental food,2025-12,fast_food
+Tabbouleh,Ouzi Quarter Chicken Breast,245.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Mathbi Quarter Chicken Breast,245.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Mathbi Quarter Chicken And Thigh With Rice,230.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Quarter Chicken Thigh Kabsa,200.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Ozi Quarter Chicken Thigh,230.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Half Ouzi Chicken,350.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Mutton Ouzi Meat,490.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Mandy Meat With Rice,490.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Quarter Mandi Chicken Thigh,200.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Quarter Chicken Breast Mandi,220.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Mandy Meat Extra Meal - 450 gm,950.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,1/4 Lamb Mandi Meat Pieces With Rice,3000.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,"1/8 Mandi Lamb Pieces Of Meat, Rice And Sahawy",1600.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Half A Mandi Lamb Meat Pieces,4700.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Biryani Rice With Meat,490.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Quarter Chicken Biryani Hip,200.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Kabsa Quarter Chicken Breast,220.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Quarter chicken breast biryani,220.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Mutton Kabsa Meat,490.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Kabsa Half Chicken Rice,300.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Mathbi Half Chicken Rice,350.0,Gulf Food,4.0,2025-12-27 01:26:50,gulf food,2025-12,fast_food
+Tabbouleh,Charcoal Half Chicken Meal,290.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,fast_food
+Tabbouleh,Mutton Shokaf Kebab Meal,300.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,fast_food
+Tabbouleh,Veal Shokaf Kebab Meal,300.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,fast_food
+Tabbouleh,Mutton Kofta Meal,300.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,fast_food
+Tabbouleh,Mix Grill Meal,310.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,fast_food
+Tabbouleh,Shish Tawook Meal,250.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,fast_food
+Tabbouleh,Chicken Breast Meal - 1/4 Kilo,180.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,fast_food
+Tabbouleh,Veal Kofta Meal,300.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,fast_food
+Tabbouleh,Chicken Breast Meal - 1/2 Kilo,350.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,fast_food
+Tabbouleh,Quarter Charcoal Grilled Chicken Breast Meal,220.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,healthy
+Tabbouleh,Half chicken on charcoal with rice,320.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,fast_food
+Tabbouleh,Quarter Charcoal Grilled Chicken Thigh Meal,200.0,Grills Meals,4.0,2025-12-27 01:26:50,grills meals,2025-12,healthy
+Tabbouleh,Potato With Minced Meat Tray,320.0,Trays And Casseroles,4.0,2025-12-27 01:26:50,trays and casseroles,2025-12,fast_food
+Tabbouleh,Chicken Liver Casserole,175.0,Trays And Casseroles,4.0,2025-12-27 01:26:50,trays and casseroles,2025-12,fast_food
+Tabbouleh,Meat Kofta Casserole With Sesame Paste And Rice ،,350.0,Trays And Casseroles,4.0,2025-12-27 01:26:50,trays and casseroles,2025-12,fast_food
+Tabbouleh,Potatoes With Mutton Meat Tray With Rice,500.0,Trays And Casseroles,4.0,2025-12-27 01:26:50,trays and casseroles,2025-12,fast_food
+Tabbouleh,Chicken breast casserole with tomatoes + rice dish,300.0,Trays And Casseroles,4.0,2025-12-27 01:26:50,trays and casseroles,2025-12,fast_food
+Tabbouleh,Potato casserole with half a chicken ,350.0,Trays And Casseroles,4.0,2025-12-27 01:26:50,trays and casseroles,2025-12,fast_food
+Tabbouleh,Small Maftool Platter,110.0,Rice,4.0,2025-12-27 01:26:50,rice,2025-12,fast_food
+Tabbouleh,White Rice Small Plate,100.0,Rice,4.0,2025-12-27 01:26:50,rice,2025-12,fast_food
+Tabbouleh,Large White Rice Plate ,120.0,Rice,4.0,2025-12-27 01:26:50,rice,2025-12,fast_food
+Tabbouleh,Large Palestinian Pot of Rice,120.0,Rice,4.0,2025-12-27 01:26:50,rice,2025-12,fast_food
+Tabbouleh,Small Palestinian Rice Dish,100.0,Rice,4.0,2025-12-27 01:26:50,rice,2025-12,fast_food
+Tabbouleh,Maftool couscous Large ,125.0,Rice,4.0,2025-12-27 01:26:50,rice,2025-12,fast_food
+Tabbouleh,Small Maqluba Rice Dish,100.0,Rice,4.0,2025-12-27 01:26:50,rice,2025-12,fast_food
+Tabbouleh,Large Palestinian Makloba plate,120.0,Rice,4.0,2025-12-27 01:26:50,rice,2025-12,fast_food
+Tabbouleh,Reem El Khaleej With Cream Konafa,135.0,Qatayef,4.0,2025-12-27 01:26:50,qatayef,2025-12,fast_food
+Tabbouleh,Vermicelli Soup,55.0,Soups,4.0,2025-12-27 01:26:50,soups,2025-12,fast_food
+Tabbouleh,Mixed Vegetables Soup,60.0,Soups,4.0,2025-12-27 01:26:50,soups,2025-12,fast_food
+Tabbouleh,Orzo Soup,55.0,Soups,4.0,2025-12-27 01:26:50,soups,2025-12,fast_food
+Tabbouleh,Mutton Kebab Sandwich,110.0,Grills Sandwiches,4.0,2025-12-27 01:26:50,grills sandwiches,2025-12,fast_food
+Tabbouleh,Veal Kebab Sandwich,110.0,Grills Sandwiches,4.0,2025-12-27 01:26:50,grills sandwiches,2025-12,fast_food
+Tabbouleh,Mutton Kofta Sandwich,110.0,Grills Sandwiches,4.0,2025-12-27 01:26:50,grills sandwiches,2025-12,fast_food
+Tabbouleh,Veal Kofta Sandwich ,110.0,Grills Sandwiches,4.0,2025-12-27 01:26:50,grills sandwiches,2025-12,fast_food
+Tabbouleh,Shish Tawook Sandwich,100.0,Grills Sandwiches,4.0,2025-12-27 01:26:50,grills sandwiches,2025-12,fast_food
+Tabbouleh,Sesame Paste Platter,50.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Tabbouleh,Large Chickpeas,60.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Tabbouleh,Large Garlic Dip,60.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Tabbouleh,Musakhan Roll,60.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Tabbouleh,Vine Leaves Platter 10 Pieces,90.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Tabbouleh,Garlic Dip,50.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Tabbouleh,Chickpeas,50.0,Appetizers,4.0,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Tabbouleh,Boneless Chicken Pane Meal,180.0,Meals,4.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Tabbouleh,Chicken Rolls,45.0,Sides,4.0,2025-12-27 01:26:50,sides,2025-12,fast_food
+Tabbouleh,Vine Leaves Platter - 5 Pieces,50.0,Sides,4.0,2025-12-27 01:26:50,sides,2025-12,fast_food
+Tabbouleh,Vine Leaves Platter - 10 Pieces,90.0,Sides,4.0,2025-12-27 01:26:50,sides,2025-12,fast_food
+Tabbouleh,Vine Leaves Platter - 15 Pieces,130.0,Sides,4.0,2025-12-27 01:26:50,sides,2025-12,fast_food
+Tabbouleh,Chicken Liver Sandwich,55.0,Sandwiches,4.0,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Tabbouleh,Fried Eggs With Cheese Sandwich,30.0,Sandwiches,4.0,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Tabbouleh,Fried Eggs Sandwich,25.0,Sandwiches,4.0,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Tabbouleh,Boiled Eggs Sandwich,30.0,Sandwiches,4.0,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Tabbouleh,Molten cake,100.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Tabbouleh,Nutella Volcano ,100.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Tabbouleh,Volcano Gnash,100.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Tabbouleh,Fruit Pieces Platter,130.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Tabbouleh,Chocolate Cheesecake,90.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Tabbouleh,Blueberry Cheesecake,90.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Tabbouleh,Tiramisu ,90.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Tabbouleh,ريد فيلفت,90.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Tabbouleh,Honey cake,90.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Tabbouleh,Brownies,80.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Tabbouleh,Strawberry Cheesecake,90.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Tabbouleh,Fruit Salad,100.0,Desserts,4.0,2025-12-27 01:26:50,desserts,2025-12,healthy
+Tabbouleh,Dew can,30.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,Diet Pepsi,30.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,healthy
+Tabbouleh,Twist,35.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,Fayrouz Pineapple,30.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,V Cola Diet,35.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,healthy
+Tabbouleh,Red Bull,95.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,Aqua Water 650 Ml,18.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,Mirinda Orange Drink,30.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,Cola V,35.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,Sting,30.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,7 Up,30.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,Schweppes Pineapple,30.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,Birell Can,30.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,Pepsi Can ,30.0,Beverages,4.0,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Tabbouleh,Single Espresso,50.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Double Espresso,65.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Single Macchato,60.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Macchiato Double,75.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Single Turkish Coffee,35.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Double Turkish Coffee,50.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Single French Coffee,65.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Double French Coffee,75.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Single Hazelnut Coffee,65.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Hazelnut Coffee Double ,75.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Tea,30.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Green Tea,35.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Tea With Milk,45.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Classic Cappuccino,60.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Latte,60.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Flat white,75.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Nescafe black,45.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Mocha White Chocolate,75.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Hot Chocolate,75.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Hot Oreo,85.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Hot Cider,70.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Plain Cinnamon Drink,40.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Cinnamon With Milk,55.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Nut Salep,70.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Lotus Sahleb,85.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Nutella Salep,100.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Chocolate Sahlab,75.0,مشروبات ساخنه,4.0,2025-12-27 01:26:50,hot drinks,2025-12,fast_food
+Tabbouleh,Mango Juice,100.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Avocado Juice ,230.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Fresh Strawberry Juice,100.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Guava Juice,100.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Banana juice with milk,100.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Fresh Kiwi Juice,145.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Lemon Juice with Mint,100.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Orange Juice,100.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Fresh Watermelon Juice,100.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Cantaloupe Juice,100.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Fresh Pomegranate Juice,100.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Fresh Strawberry Juice With Milk,100.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Guava Juice with Milk,100.0,العصائر,4.0,2025-12-27 01:26:50,العصائر,2025-12,fast_food
+Tabbouleh,Mango Milkshake,85.0,ميلك تشيك,4.0,2025-12-27 01:26:50,ميلك تشيك,2025-12,fast_food
+Tabbouleh,Vanilla Milkshake,80.0,ميلك تشيك,4.0,2025-12-27 01:26:50,ميلك تشيك,2025-12,fast_food
+Tabbouleh,Strawberry Milkshake,85.0,ميلك تشيك,4.0,2025-12-27 01:26:50,ميلك تشيك,2025-12,fast_food
+Tabbouleh,Chocolate Milkshake,85.0,ميلك تشيك,4.0,2025-12-27 01:26:50,ميلك تشيك,2025-12,fast_food
+Tabbouleh,Blueberry Milkshake,85.0,ميلك تشيك,4.0,2025-12-27 01:26:50,ميلك تشيك,2025-12,fast_food
+Tabbouleh,KitKat Milkshake,95.0,ميلك تشيك,4.0,2025-12-27 01:26:50,ميلك تشيك,2025-12,fast_food
+Tabbouleh,Snickers Milkshake,95.0,ميلك تشيك,4.0,2025-12-27 01:26:50,ميلك تشيك,2025-12,fast_food
+Tabbouleh,Oreo Milkshake,95.0,ميلك تشيك,4.0,2025-12-27 01:26:50,ميلك تشيك,2025-12,fast_food
+Tabbouleh,Lotus Milkshake,85.0,ميلك تشيك,4.0,2025-12-27 01:26:50,ميلك تشيك,2025-12,fast_food
+Tabbouleh,Florida Cocktail,90.0,كوكتيلات,4.0,2025-12-27 01:26:50,كوكتيلات,2025-12,fast_food
+Tabbouleh,Havana Cocktail,100.0,كوكتيلات,4.0,2025-12-27 01:26:50,كوكتيلات,2025-12,fast_food
+Tabbouleh,Happy Fruit Cocktail,105.0,كوكتيلات,4.0,2025-12-27 01:26:50,كوكتيلات,2025-12,fast_food
+Tabbouleh,Fruit Salad,85.0,كوكتيلات,4.0,2025-12-27 01:26:50,كوكتيلات,2025-12,healthy
+Tabbouleh,Freeze Cocktail,85.0,كوكتيلات,4.0,2025-12-27 01:26:50,كوكتيلات,2025-12,fast_food
+Tabbouleh,Freeze Mango Cocktail,85.0,كوكتيلات,4.0,2025-12-27 01:26:50,كوكتيلات,2025-12,fast_food
+Tabbouleh,Manga Smoothie,80.0,عصائر سموزي,4.0,2025-12-27 01:26:50,عصائر سموزي,2025-12,fast_food
+Tabbouleh,Lemon Mint Smoothie ,80.0,عصائر سموزي,4.0,2025-12-27 01:26:50,عصائر سموزي,2025-12,fast_food
+Tabbouleh,Strawberry Smoothie Juice,80.0,عصائر سموزي,4.0,2025-12-27 01:26:50,عصائر سموزي,2025-12,fast_food
+Tabbouleh,Pineapple Smoothie Juice,100.0,عصائر سموزي,4.0,2025-12-27 01:26:50,عصائر سموزي,2025-12,fast_food
+Tabbouleh,Watermelon mint smoothie juice,90.0,عصائر سموزي,4.0,2025-12-27 01:26:50,عصائر سموزي,2025-12,fast_food
+Tabbouleh,Mango Smoothie,80.0,عصائر سموزي,4.0,2025-12-27 01:26:50,عصائر سموزي,2025-12,fast_food
+Tabbouleh,Mango Mint Smoothie,80.0,عصائر سموزي,4.0,2025-12-27 01:26:50,عصائر سموزي,2025-12,fast_food
+Tabbouleh,Cherry Cola Soda,75.0,صودا كوكتيل,4.0,2025-12-27 01:26:50,صودا كوكتيل,2025-12,fast_food
+Tabbouleh,Mojito,90.0,صودا كوكتيل,4.0,2025-12-27 01:26:50,صودا كوكتيل,2025-12,fast_food
+Tabbouleh,Sunshine,90.0,صودا كوكتيل,4.0,2025-12-27 01:26:50,صودا كوكتيل,2025-12,fast_food
+Tabbouleh,Blueberry Mojito,90.0,صودا كوكتيل,4.0,2025-12-27 01:26:50,صودا كوكتيل,2025-12,fast_food
+Tabbouleh,Ice Latte,90.0,ايس كوفي,4.0,2025-12-27 01:26:50,ايس كوفي,2025-12,fast_food
+Tabbouleh,Ice Mocha,90.0,ايس كوفي,4.0,2025-12-27 01:26:50,ايس كوفي,2025-12,fast_food
+Tabbouleh,Ice Cappuccino,90.0,ايس كوفي,4.0,2025-12-27 01:26:50,ايس كوفي,2025-12,fast_food
+Tabbouleh,Ice Coffee,90.0,ايس كوفي,4.0,2025-12-27 01:26:50,ايس كوفي,2025-12,fast_food
+Tabbouleh,Iced Coffee Nutella,100.0,ايس كوفي,4.0,2025-12-27 01:26:50,ايس كوفي,2025-12,fast_food
+Tabbouleh,Americano Coffee,90.0,ايس كوفي,4.0,2025-12-27 01:26:50,ايس كوفي,2025-12,fast_food
+Buffalo Deal 150 gm,Buffalo Deal 150 gm,175.0,Buffalo Offers,,2025-12-27 01:26:50,buffalo offers,2025-12,fast_food
+Buffalo Deal 150 gm,Buff Combo 200,235.0,Buffalo Offers,,2025-12-27 01:26:50,buffalo offers,2025-12,fast_food
+Buffalo Deal 150 gm,4 In The Box,899.0,Buffalo Offers,,2025-12-27 01:26:50,buffalo offers,2025-12,fast_food
+Buffalo Deal 150 gm,Take It Cheesy,275.0,Buffalo Offers,,2025-12-27 01:26:50,buffalo offers,2025-12,fast_food
+Buffalo Deal 150 gm,Grungy 100gm,145.0,100gm Sandwiches,,2025-12-27 01:26:50,100gm sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Old School 100gm,145.0,100gm Sandwiches,,2025-12-27 01:26:50,100gm sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Cholo's 100gm,150.0,100gm Sandwiches,,2025-12-27 01:26:50,100gm sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Shiitake Mushroom 100gm,165.0,100gm Sandwiches,,2025-12-27 01:26:50,100gm sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Charbroiled BBQ 100gm,165.0,100gm Sandwiches,,2025-12-27 01:26:50,100gm sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Bacon Mushroom Jack 100gm,205.0,100gm Sandwiches,,2025-12-27 01:26:50,100gm sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Truffle Beef Burger 100gm,205.0,100gm Sandwiches,,2025-12-27 01:26:50,100gm sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Grungy 100gm Combo,226.0,100gm Combos,,2025-12-27 01:26:50,100gm combos,2025-12,fast_food
+Buffalo Deal 150 gm,Old School 100gm Combo,226.0,100gm Combos,,2025-12-27 01:26:50,100gm combos,2025-12,fast_food
+Buffalo Deal 150 gm,Cholo's 100gm Combo,231.0,100gm Combos,,2025-12-27 01:26:50,100gm combos,2025-12,fast_food
+Buffalo Deal 150 gm,Shiitake Mushroom 100gm Combo,246.0,100gm Combos,,2025-12-27 01:26:50,100gm combos,2025-12,fast_food
+Buffalo Deal 150 gm,Charbroiled BBQ 100gm Combo,246.0,100gm Combos,,2025-12-27 01:26:50,100gm combos,2025-12,fast_food
+Buffalo Deal 150 gm,Bacon Mushroom Jack 100gm Combo,286.0,100gm Combos,,2025-12-27 01:26:50,100gm combos,2025-12,fast_food
+Buffalo Deal 150 gm,Truffle Beef Burger 100gm Combo,286.0,100gm Combos,,2025-12-27 01:26:50,100gm combos,2025-12,fast_food
+Buffalo Deal 150 gm,Cholo's,210.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,The Secret Burger,230.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Shiitake Mushroom,209.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Blue Cheese,204.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Hitchhiker,252.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Bacon Mushroom Jack,258.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Old School,205.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,The Muscular,231.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Charbroiled BBQ,210.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Double Jab,265.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,X Urban,235.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Grungy,198.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Truffle Beef Burger,217.0,Burger Sandwiches,,2025-12-27 01:26:50,burger sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Cholo's Combo,291.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,The Secret Burger Combo,311.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,Shiitake Mushroom Combo,290.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,Blue Cheese Combo,285.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,Hitchhiker Combo,333.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,Bacon Mushroom Jack Combo,339.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,Old School Combo,286.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,The Muscular Combo,312.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,Charbroiled BBQ Combo,291.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,Double Jab Combo,346.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,X Urban Combo,334.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,Grungy Combo,279.0,Burger Combos,,2025-12-27 01:26:50,burger combos,2025-12,fast_food
+Buffalo Deal 150 gm,Cholo's Chicken,190.0,Chicken Sandwiches,,2025-12-27 01:26:50,chicken sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Rastafari Chicken,201.0,Chicken Sandwiches,,2025-12-27 01:26:50,chicken sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Chicken Buster,191.0,Chicken Sandwiches,,2025-12-27 01:26:50,chicken sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Chicken Ditch,247.0,Chicken Sandwiches,,2025-12-27 01:26:50,chicken sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Chicken Mattress,215.0,Chicken Sandwiches,,2025-12-27 01:26:50,chicken sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Spicy Chicken Mattress,215.0,Chicken Sandwiches,,2025-12-27 01:26:50,chicken sandwiches,2025-12,fast_food
+Buffalo Deal 150 gm,Cholo's Chicken Combo,271.0,Chicken Combos.,,2025-12-27 01:26:50,chicken combos,2025-12,fast_food
+Buffalo Deal 150 gm,Rastafari Chicken Combo,282.0,Chicken Combos.,,2025-12-27 01:26:50,chicken combos,2025-12,fast_food
+Buffalo Deal 150 gm,Chicken Buster Combo,272.0,Chicken Combos.,,2025-12-27 01:26:50,chicken combos,2025-12,fast_food
+Buffalo Deal 150 gm,Chicken Ditch Combo,328.0,Chicken Combos.,,2025-12-27 01:26:50,chicken combos,2025-12,fast_food
+Buffalo Deal 150 gm,Buffalo Play,170.0,Kids Meals,,2025-12-27 01:26:50,kids meals,2025-12,fast_food
+Buffalo Deal 150 gm,French Fries,62.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Buffalo Deal 150 gm,Cheesy Fries,109.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Buffalo Deal 150 gm,Mozzarella Bites,105.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Buffalo Deal 150 gm,Onion Rings,68.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Buffalo Deal 150 gm,Bacon Fries,81.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Buffalo Deal 150 gm,Fried Buffalo Wings,113.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Buffalo Deal 150 gm,Onion Rings Cheese Bomb,87.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Buffalo Deal 150 gm,Chicken Fries,104.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Buffalo Deal 150 gm,Truffle Puff Fries,128.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Buffalo Deal 150 gm,Truffle Nachos Fries,128.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Buffalo Deal 150 gm,Cheese Madness,113.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Buffalo Deal 150 gm,Ranch Sauce,15.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Buffalo Deal 150 gm,Cheddar Cheese Sauce,30.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Buffalo Deal 150 gm,Buffalo Sauce,15.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Buffalo Deal 150 gm,Mayonnaise,15.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Buffalo Deal 150 gm,Mustard,15.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Buffalo Deal 150 gm,Ketchup,3.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Buffalo Deal 150 gm,BBQ Sauce,15.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Buffalo Deal 150 gm,Thousand Island Sauce,10.0,Sauces,,2025-12-27 01:26:50,sauces,2025-12,fast_food
+Buffalo Deal 150 gm,Cookie Slice,99.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Buffalo Deal 150 gm,Lotus Cheesecake,104.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Buffalo Deal 150 gm,Blueberry Cheesecake,104.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Buffalo Deal 150 gm,Apple Pie,51.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Buffalo Deal 150 gm,Water Bottle,12.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Buffalo Deal 150 gm,V Cola,40.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Mix Cheese Pasta,Small Mineral Water,10.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Mix Cheese Pasta,Pomme Frites,35.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Mix Cheese Pasta,Double Offer 2 Medium Italian Pizza,370.0,Promotions,,2025-12-27 01:26:50,promotions,2025-12,fast_food
+Mix Cheese Pasta,Double Offer 2 Large Size Italian Pizza,520.0,Promotions,,2025-12-27 01:26:50,promotions,2025-12,fast_food
+Mix Cheese Pasta,Double Offer 2 Small Italian Pizza,260.0,Promotions,,2025-12-27 01:26:50,promotions,2025-12,fast_food
+Mix Cheese Pasta,Medium Shrimp Pie,450.0,Savory Pie,,2025-12-27 01:26:50,savory pie,2025-12,fast_food
+Mix Cheese Pasta,Medium Shrimp Oriental Pizza,500.0,Oriental Pizza,,2025-12-27 01:26:50,oriental pizza,2025-12,fast_food
+Mix Cheese Pasta,Medium Shrimp Italian Pizza,400.0,Italian Pizza,,2025-12-27 01:26:50,italian pizza,2025-12,fast_food
+Mix Cheese Pasta,Crepe Wala'aha,200.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Mix Hot Dog & Crispy Crepe,180.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Super Crunchy Crepe,180.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Mix Chicken Crepe,180.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Fajita Chicken Crepe,150.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Shawarma Chicken Crepe,150.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Crispy Chicken Crepe,150.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Zinger Chicken Crepe,150.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Burger Crepe,150.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Sausage Crepe,150.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Mixed Meat Crepe,200.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Mixed Cheese Crepe,150.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Potato Crepe,80.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Shish Crepe,150.0,Savory Crepes,,2025-12-27 01:26:50,savory crepes,2025-12,fast_food
+Mix Cheese Pasta,Large Meshletet Pie ,200.0,Al Meshaltet,,2025-12-27 01:26:50,al meshaltet,2025-12,fast_food
+Mix Cheese Pasta,Medium Meshletet Pie ,150.0,Al Meshaltet,,2025-12-27 01:26:50,al meshaltet,2025-12,fast_food
+Mix Cheese Pasta,2 Triangles Of Feteer Meshaltet And A Bowl Of Powdered Sugar,160.0,Al Meshaltet,,2025-12-27 01:26:50,al meshaltet,2025-12,healthy
+Mix Cheese Pasta,Green Salad,20.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,healthy
+Mix Cheese Pasta,Burger Sauce Box,25.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Mix Cheese Pasta,Pickles,15.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Mix Cheese Pasta,Coleslaw,25.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Mix Cheese Pasta,Marinated Potato Salad,20.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,healthy
+Mix Cheese Pasta,Olive,25.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Mix Cheese Pasta,Ranch Sauce,25.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Mix Cheese Pasta,BBQ Sauce,25.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Mix Cheese Pasta,Jalapeno Peppers ,20.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Mix Cheese Pasta,Green Pickled Olives,20.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Mix Cheese Pasta,V Cola,30.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Mix Cheese Pasta,Fresh Mango Juice ,60.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+1/4 kilo liver,1/4 kilo liver,150.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+1/4 kilo liver,Medium shrimp sandwich,90.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+1/4 kilo liver,Liver sandwich,45.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+1/4 kilo liver,Mokh sandwich,80.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+1/4 kilo liver,Bread,2.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+1/4 kilo liver,Liver salad,10.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,healthy
+1/4 kilo liver,Mixed sandwich,70.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/4 kilo liver,Fillet sandwich,50.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/4 kilo liver,Liver loaf,90.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/4 kilo liver,Mokh loaf,160.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/4 kilo liver,Medium shrimp loaf,180.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/4 kilo liver,Fillet loaf,100.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/4 kilo liver,kilo liver,570.0,Liver,,2025-12-27 01:26:50,liver,2025-12,fast_food
+1/4 kilo liver,3/4 kilo liver,430.0,Liver,,2025-12-27 01:26:50,liver,2025-12,fast_food
+1/4 kilo liver,1/2 kilo liver,290.0,Liver,,2025-12-27 01:26:50,liver,2025-12,fast_food
+1/4 kilo liver,1/8 kilo liver,80.0,Liver,,2025-12-27 01:26:50,liver,2025-12,fast_food
+1/4 kilo liver,kilo Mokh,1350.0,Mokh,,2025-12-27 01:26:50,mokh,2025-12,fast_food
+1/4 kilo liver,3/4 kilo Mokh,1020.0,Mokh,,2025-12-27 01:26:50,mokh,2025-12,fast_food
+1/4 kilo liver,1/2 kilo Mokh,680.0,Mokh,,2025-12-27 01:26:50,mokh,2025-12,fast_food
+1/4 kilo liver,1/4 kilo Mokh,340.0,Mokh,,2025-12-27 01:26:50,mokh,2025-12,fast_food
+1/4 kilo liver,1/8 kilo Mokh,170.0,Mokh,,2025-12-27 01:26:50,mokh,2025-12,fast_food
+1/4 kilo liver,kilo mixed,760.0,Mixed,,2025-12-27 01:26:50,mixed,2025-12,fast_food
+1/4 kilo liver,3/4 kilo mixed,600.0,Mixed,,2025-12-27 01:26:50,mixed,2025-12,fast_food
+1/4 kilo liver,1/2 kilo mixed,400.0,Mixed,,2025-12-27 01:26:50,mixed,2025-12,fast_food
+1/4 kilo liver,1/4 kilo mixed,200.0,Mixed,,2025-12-27 01:26:50,mixed,2025-12,fast_food
+1/4 kilo liver,1/8 kilo mixed,105.0,Mixed,,2025-12-27 01:26:50,mixed,2025-12,fast_food
+1/4 kilo liver,kilo fillet,650.0,Fillet,,2025-12-27 01:26:50,fillet,2025-12,fast_food
+1/4 kilo liver,3/4 kilo fillet,510.0,Fillet,,2025-12-27 01:26:50,fillet,2025-12,fast_food
+1/4 kilo liver,1/2 kilo fillet,340.0,Fillet,,2025-12-27 01:26:50,fillet,2025-12,fast_food
+1/4 kilo liver,1/4 kilo fillet,170.0,Fillet,,2025-12-27 01:26:50,fillet,2025-12,fast_food
+1/4 kilo liver,1/8 kilo fillet,100.0,Fillet,,2025-12-27 01:26:50,fillet,2025-12,fast_food
+1/4 kilo liver,1/4 Kilo Shrimp,425.0,Medium shrimp,,2025-12-27 01:26:50,medium shrimp,2025-12,fast_food
+1/4 kilo liver,1/8 Kilo Shrimp,230.0,Medium shrimp,,2025-12-27 01:26:50,medium shrimp,2025-12,fast_food
+1/4 kilo liver,Liver meal,110.0,Meals,,2025-12-27 01:26:50,meals,2025-12,fast_food
+1/4 kilo liver,Mokh meal,200.0,Meals,,2025-12-27 01:26:50,meals,2025-12,fast_food
+1/4 kilo liver,Fillet meal,120.0,Meals,,2025-12-27 01:26:50,meals,2025-12,fast_food
+1/4 kilo liver,Shrimp meal,220.0,Meals,,2025-12-27 01:26:50,meals,2025-12,fast_food
+1/4 kilo liver,Plain rice small,30.0,rice,,2025-12-27 01:26:50,rice,2025-12,fast_food
+1/4 kilo liver,Plain rice Large,60.0,rice,,2025-12-27 01:26:50,rice,2025-12,fast_food
+1/4 kilo liver,Green salad,10.0,Extras,,2025-12-27 01:26:50,extras,2025-12,healthy
+1/4 kilo liver,Tahini salad,10.0,Extras,,2025-12-27 01:26:50,extras,2025-12,healthy
+1/4 kilo liver,Pickled Cucumbers,15.0,Extras,,2025-12-27 01:26:50,extras,2025-12,fast_food
+1/4 kilo liver,Pickled eggplant,15.0,Extras,,2025-12-27 01:26:50,extras,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,1/2 Grilled Chicken On Charcoal,255.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Orzo Soup,64.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Vermicelli white rice,80.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Green Salad,35.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Single Stuffed Pigeon With Potatoes,270.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Garlic dip salad,45.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Cream of mushroom soup with chicken pieces,112.0,Soup,,2025-12-27 01:26:50,soup,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Pigeon Soup With Pigeon Pieces,112.0,Soup,,2025-12-27 01:26:50,soup,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Plain Pigeon Soup,45.0,Soup,,2025-12-27 01:26:50,soup,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Vegetables Soup,64.0,Soup,,2025-12-27 01:26:50,soup,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal, Lentil Soup With Toast,91.0,Soup,,2025-12-27 01:26:50,soup,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Knuckles Soup With Knuckles Pieces,235.0,Soup,,2025-12-27 01:26:50,soup,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Plain Knuckles Soup,45.0,Soup,,2025-12-27 01:26:50,soup,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Large kebab sandwich,238.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Large kofta sandwich,179.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Medium kofta sandwich,126.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Large alexandrian liver sandwich,126.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Medium meat shawerma sandwich,136.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Large meat shawerma sandwich,175.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Medium chicken shawerma sandwich,112.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Large chicken shawerma sandwich,144.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Medium shish tawook sandwich,112.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Large shish tawook sandwich,140.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Medium pane sandwich,119.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Large pane sandwich,147.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Medium sausage sandwich,154.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Large sausage sandwich,189.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Large a la grecque sandwich,147.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Medium fajita sandwich,119.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Large fajita sandwich,147.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Medium mutton liver sandwich,140.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Plain burger sandwich,136.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Burger eggs and cheese mix sandwich,182.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Chicken shawerma fatteh dish,263.0,Main courses,,2025-12-27 01:26:50,main courses,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Meat shawerma fatteh dish,287.0,Main courses,,2025-12-27 01:26:50,main courses,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Fatteh with casserole boneless knuckles and soup dish,543.0,Main courses,,2025-12-27 01:26:50,main courses,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Abu khaled fatteh with 3 pieces veal kebab dish,363.0,Main courses,,2025-12-27 01:26:50,main courses,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Grilled pane with sauteed vegetables dish,381.0,Main courses,,2025-12-27 01:26:50,main courses,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Chicken pane with potatoes dish,344.0,Main courses,,2025-12-27 01:26:50,main courses,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Escalope pane dish,560.0,Main courses,,2025-12-27 01:26:50,main courses,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mix grill dish,778.0,Main courses,,2025-12-27 01:26:50,main courses,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Abu khaled mix grill dish,634.0,Main courses,,2025-12-27 01:26:50,main courses,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Chicken piccata dish,417.0,Main courses,,2025-12-27 01:26:50,main courses,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Alexandrian liver dish,273.0,Main courses,,2025-12-27 01:26:50,main courses,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,1 kilo mix lamb kebab,1504.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Kilo Lamb Tarb,1487.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Lamb Nefa Fattah Casserole,599.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mozza Casserole Abu Khaled,644.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Charcoal grilled pigeon,218.0,Grills,,2025-12-27 01:26:50,grill,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Shank With Khalta Rice,644.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton shank with fatteh,608.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton shank with white rice,571.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton shank with basmati rice,591.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton shank with potatoes,571.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Chicken shish chunks grilled on charcoal,510.0,Grills,,2025-12-27 01:26:50,grill,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,1 kilo grilled pane,1014.0,Grills,,2025-12-27 01:26:50,grill,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,1 kilo shish tawook,904.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,1 kilo mutton filetto,1742.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,1 kilo entrecote,1700.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,1 kilo sausage,1378.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,1 kilo nefa,1487.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,1 kilo mutton liver,1487.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,1 kilo mombar,725.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Hawawshi,143.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Ribs 1/4,485.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Ribs 1/2,970.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Ribs 3/4,1455.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Kebab 1/2,851.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Veal Kebab 1/4,445.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Veal kebab 1/2,890.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Veal Kebab 3/4,1336.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Veal Ribs 1/2,970.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Liver 1/4,372.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Liver 1/2,743.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Liver 3/4,1115.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Nefa 1/4,372.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Nefa 1/2,743.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Sausage 1/4,344.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Sausage 1/2,689.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Sausage 3/4,1033.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Tarb 1/4,372.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Tarb 1/2,743.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Tarb 3/4,1115.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Shish Tawook 1/4,226.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Shish Tawook 1/2,452.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Shish Tawook 3/4,678.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Filetto 1/4,435.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Filetto 1/2,871.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Filetto 3/4,1306.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Balady Intercott 1/4,425.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Balady Intercott 1/2,850.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Balady Intercott 3/4,1275.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Grilled pane 1/4,253.0,Grills,,2025-12-27 01:26:50,grill,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Grilled pane 1/2,507.0,Grills,,2025-12-27 01:26:50,grill,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Grilled pane 3/4,760.0,Grills,,2025-12-27 01:26:50,grill,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Mutton Mombar 1/4,181.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Mombar 1/2,363.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Mombar 3/4,544.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mixed Mutton 1/4,376.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mixed Mutton 1/2,752.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mixed Mutton 3/4,1128.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mixed Veal 1/2,776.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mixed Kebab 3/4 Veal,1163.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mixed Kebab 1/4 Mutton,376.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Kebab 1/3,638.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Veal Kebab 1/3,668.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Ribs 1/3,728.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Veal Ribs 1/3,728.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Kofta 1/3,496.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Liver 1/3,558.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Nefa 1/3,558.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Sausage 1/3,517.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Tarb 1/3,558.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Balady Intercott 1/3,637.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mutton Filetto 1/3,653.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Shish Tawook 1/3,339.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Grilled Pane 1/3,380.0,Grills,,2025-12-27 01:26:50,grill,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Mutton Mumbar 1/3,272.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,pigeon with Grits casserole,364.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Onion with meat casserole,381.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Veal cubes casserole,381.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Okra with meat casserole,363.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mixed vegetables with meat casserole,346.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Molokhia Casserole With Meat Served With Rice And Bread.,346.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Potatoes with meat casserole,346.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Beans with meat casserole,346.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mesakaa with minced meat casserole,245.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Sauteed vegetables casserole,118.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Plain Potato ,112.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Akkawi Casserole,606.0,Casseroles corner,,2025-12-27 01:26:50,casseroles corner,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mahashi Service with knuckles And Soup,581.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Pommes frites dish,95.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Basmati rice,126.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Liver rice,126.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Khalta Rice With Nuts,160.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Oven baked pasta,182.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Spaghetti pasta with minced meat,182.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Oven baked rice casserole,164.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mexican pasta with chicken breast chunks,182.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Lasagna pasta,270.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Sambousek,136.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Kobeba,164.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Dolma,127.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,cabbage Mahshi ,127.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,baladi Mombar ,182.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Mahashi service,435.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Negresco pasta,182.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,potatoes stuffed with Meat ,182.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Vine Leaves,127.0,Mahashi and pastries,,2025-12-27 01:26:50,mahashi and pastries,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,Yogurt salad,45.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Chickpeas salad,45.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Tabbouleh salad,45.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Coleslaw salad,45.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Marinated eggplant salad,45.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Baba Ghannoug salad,45.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Pickles,35.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Potatoes salad,64.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+1/2 Grilled Chicken On Charcoal,Small water,29.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+1/2 Grilled Chicken On Charcoal,V Cola,49.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Roumi Roe,Roumi Roe,81.5,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Roumi Roe,Natural Light Salt Cheese,52.5,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,healthy
+Roumi Roe,Lammet El Sheta Offer,200.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Roumi Roe,Yogurt Offer Small Yogurt 4+1 Gift,40.5,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,healthy
+Roumi Roe,Plain Feta Cheese,35.5,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Roumi Roe,Bekherha Cheese 250 Gm,40.5,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Roumi Roe, 3 Cheddar + 1 Gift Offer,120.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Roumi Roe,3 Natural Spread Offer + 1 for Free,210.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Roumi Roe,Offer 3 Milks + 1 Gift,76.5,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Roumi Roe,Offer 4 Small Rayeb + 1 Gift,84.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Roumi Roe,Yogurt Offer Large Yogurt Full Fat 4+1 Gift ,62.0,Offers,,2025-12-27 01:26:50,offers,2025-12,healthy
+Roumi Roe,Shagaret El Gebna Offer,300.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Roumi Roe,Box El Sahra Offer,120.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Roumi Roe,Box El Healthy Offer,120.0,Offers,,2025-12-27 01:26:50,offers,2025-12,healthy
+Roumi Roe,3 Vanilla Ice Creams + 1 Gift,100.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Roumi Roe,Salmon Spread 200 Gm,88.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Roumi Roe,Natural Light Cheddar 250 Gm,42.0,Offers,,2025-12-27 01:26:50,offers,2025-12,healthy
+Roumi Roe,Momo Caramel,37.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Momo pasteurized milk,29.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Strawberry Momo,37.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Momo with banana,37.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Full Fat Buffalo Milk 850 Ml,62.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Pasteurized Milk Full Cream 850 Ml,49.5,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Pasteurized Milk Fat Free 850 Ml,45.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Lactose Free Pasteurized Milk 850 Ml,69.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Milk With Dates,25.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Milk With Coffee ,25.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Remas Land Fresh Milk With Banana 250ml,25.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Strawberry Milk 250 Ml,26.5,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Remas Land Fresh Milk With Caramel 250ml,25.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Rayeb Milk 250 Ml,21.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Rayeb Milk 850 Ml,52.0,Milk and Rayeb,,2025-12-27 01:26:50,milk and rayeb,2025-12,fast_food
+Roumi Roe,Remas Land Special Yogurt - Large 170 Gm,15.5,Remas Land Yogurt,,2025-12-27 01:26:50,remas land yogurt,2025-12,healthy
+Roumi Roe,Large Fat-free Yogurt,14.0,Remas Land Yogurt,,2025-12-27 01:26:50,remas land yogurt,2025-12,healthy
+Roumi Roe,Small Yogurt,10.5,Remas Land Yogurt,,2025-12-27 01:26:50,remas land yogurt,2025-12,healthy
+Roumi Roe,Natural Cheese with Qeshta,60.5,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Feta Cheddar Cheese,50.5,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Alexandrian Natural Cheese,51.5,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Plain Barameli Cheese,54.5,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Baramily Cheese Pepper,54.5,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Double Cream Cheese,51.5,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Buttery Cheese,47.0,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Old Cheese,57.0,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Fat Free Quarish Cheese,29.5,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Quraish Yogurt,40.5,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,healthy
+Roumi Roe,Natural Cheese Spread,60.5,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Cheddar Sauce,59.0,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Roumi Sauce,58.0,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe, Roquefort Cheese Sauce,62.0,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Qeshta Keda Keda Natural,70.0,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Baladi Qeshta,70.0,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Qeshta Wrap,89.5,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,New Roumi Cheese,75.0,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Cow Butter,82.0,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe, Buffalo Butter,86.0,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Baldi Morta,41.0,Fresh Natural Products,,2025-12-27 01:26:50,fresh natural products,2025-12,fast_food
+Roumi Roe,Light Salt Cheese,36.5,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,healthy
+Roumi Roe,Feta Cheese With Pepper,35.5,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe,Feta Cheese With Olives,35.5,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe,Yellow Feta Cheese,35.5,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,healthy
+Roumi Roe,Feta Roumy,35.0,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe,Cheese Cream,37.0,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe, Cheese With Cream And Roumi,48.0,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe,Roumi Cheese Spread,34.5,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe,Spread Cheese With Olives,34.5,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe,Spread Cheese Pastrami,43.0,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe, Pasteurized Cream,33.0,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe,Mesh Roumi,28.0,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe,Nutella,43.0,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe,Pasteurized Plain Qeshta,33.0,Fresh Products,,2025-12-27 01:26:50,fresh products,2025-12,fast_food
+Roumi Roe,Plain Rice Pudding,20.0,Rice Pudding,,2025-12-27 01:26:50,rice pudding,2025-12,fast_food
+Roumi Roe,Shabah Rice Pudding,27.0,Rice Pudding,,2025-12-27 01:26:50,rice pudding,2025-12,fast_food
+Roumi Roe,Special Shabah Rice Pudding,33.0,Rice Pudding,,2025-12-27 01:26:50,rice pudding,2025-12,fast_food
+Roumi Roe,Oriental Rice Pudding,46.0,Rice Pudding,,2025-12-27 01:26:50,rice pudding,2025-12,fast_food
+Roumi Roe,Remas Rice Pudding With Nuts,42.0,Rice Pudding,,2025-12-27 01:26:50,rice pudding,2025-12,fast_food
+Roumi Roe,Rice Pudding Cream Roll,40.0,Rice Pudding,,2025-12-27 01:26:50,rice pudding,2025-12,fast_food
+Roumi Roe,Rice Pudding With Mango,54.0,Rice Pudding,,2025-12-27 01:26:50,rice pudding,2025-12,fast_food
+Roumi Roe,Natural Light Salt Cheese 500 GM,101.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,healthy
+Roumi Roe,Texas Burger Spread 200 Gm,68.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Natural Light Salt Fat Free Salt 500 GM,111.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,healthy
+Roumi Roe,Natural Spread With Caviar 200 GM,68.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Natural Spread With Smoked Beef 200 GM,68.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Natural Spread With Nesto Cheese 200 GM,76.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Natural Spread Cheese 500 Gm,125.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Spread Cheese Pastrami 200 Gm,68.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Cheddar Natural Sauce 250gm,66.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Roquefort Cheese Sauce Box - 250 Gm,69.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Roumi Sauce Box - 250gm,66.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Mix Cheese 250g,64.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Mix Cheese 500 Gm,126.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Mozzarella Cheese - 300 Gm,91.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Mozzarella Cheese - 500 Gm,141.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Baladi Morta 350 gm,50.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Morta - Box 125 Gm,22.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Baladi Buffalo Ghee ,345.0,Natural Canned Products,,2025-12-27 01:26:50,natural canned products,2025-12,fast_food
+Roumi Roe,Plain Spread Cheese - 500 Gm,68.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe,Spread Roumi Cheese - 500 Gm,70.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe,Plain Mish Box - 500 Grams,47.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe,Plain Qeshta - 500 Gm,65.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe,Plain Qeshta- 125 Gm,21.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe,Qeshta With Honey - 125 Gm,19.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe,Cheddar Cheese Pastrami 250 Gm,46.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe,Plain Cheddar Cheese 250 Gm,40.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe,Cheddar Cheese Olives 250 Gm,40.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe,Smoked Cheddar Cheese 250 Gm,40.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe,Cheddar Cheese Pepper 250 Gm,40.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe,Cheddar Cheese Cumin 250 Gm,40.0,Canned Products,,2025-12-27 01:26:50,canned products,2025-12,fast_food
+Roumi Roe, Chef Salad,49.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Homemade Remas Natural Salad,44.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Requeford Natural Salad,53.5,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Zaatar And Basil Natural Salad,56.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Shamya Salad,40.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Feta Salad,40.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Qurish Cheese Natural Salad,43.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Diet Quarish Natural Cheese Salad,41.5,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Greek Salad,40.5,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Talaga salad with olive oil,41.5,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Marinated Cheese Salad,41.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Bshawesh Salad,39.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,El Kwakeb Salad,60.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Natural Sultana Salad,62.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Natural Mashmesho Salad,40.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Roumi Roe,Oven Milk Pudding Pottery,38.0,Milk Pudding,,2025-12-27 01:26:50,milk pudding,2025-12,fast_food
+Roumi Roe,Remas Qonbela Large,53.0,Remas Nawawy,,2025-12-27 01:26:50,remas nawawy,2025-12,fast_food
+Roumi Roe,Dynamite,69.0,Remas Nawawy,,2025-12-27 01:26:50,remas nawawy,2025-12,fast_food
+Roumi Roe,Fatteh Rice Pudding With Lotus,54.0,Rice Pudding Fatteh,,2025-12-27 01:26:50,rice pudding fatteh,2025-12,fast_food
+Roumi Roe,Fatteh Rice Pudding With Pistachio ,59.0,Rice Pudding Fatteh,,2025-12-27 01:26:50,rice pudding fatteh,2025-12,fast_food
+Roumi Roe,Fattah Rice Pudding With Hazelnut ,59.0,Rice Pudding Fatteh,,2025-12-27 01:26:50,rice pudding fatteh,2025-12,fast_food
+Roumi Roe,Lotus Casserole,74.0,Retro,,2025-12-27 01:26:50,retro,2025-12,fast_food
+Roumi Roe,Nutella Chocolate Retro,72.0,Retro,,2025-12-27 01:26:50,retro,2025-12,fast_food
+Roumi Roe,Kitkat Retro,72.0,Retro,,2025-12-27 01:26:50,retro,2025-12,fast_food
+Roumi Roe,Rice Pudding Four Seasons,122.0,Retro,,2025-12-27 01:26:50,retro,2025-12,fast_food
+Roumi Roe,Kinder Kunafa Cup,62.0,Konafa,,2025-12-27 01:26:50,konafa,2025-12,fast_food
+Roumi Roe,Pistachio Kunafa Cup,72.0,Konafa,,2025-12-27 01:26:50,konafa,2025-12,fast_food
+Roumi Roe,Umm Ali Pottery,42.0,Umm Ali,,2025-12-27 01:26:50,umm ali,2025-12,fast_food
+Roumi Roe,Lady Velvet,59.0,Ladies,,2025-12-27 01:26:50,ladies,2025-12,fast_food
+Roumi Roe,Lady Mango,64.0,Ladies,,2025-12-27 01:26:50,ladies,2025-12,fast_food
+Roumi Roe,Pina Colada Lady,67.0,Ladies,,2025-12-27 01:26:50,ladies,2025-12,fast_food
+Roumi Roe,Mousse Rfayelo Chocolate ,64.0,Mousse,,2025-12-27 01:26:50,mousse,2025-12,fast_food
+Roumi Roe,Mousse Kinder ,64.0,Mousse,,2025-12-27 01:26:50,mousse,2025-12,fast_food
+Roumi Roe,Chocolate Mousse Rocher,64.0,Mousse,,2025-12-27 01:26:50,mousse,2025-12,fast_food
+Roumi Roe,Lotus Mousse,64.0,Mousse,,2025-12-27 01:26:50,mousse,2025-12,fast_food
+Roumi Roe,Oreo Mousse,64.0,Mousse,,2025-12-27 01:26:50,mousse,2025-12,fast_food
+Roumi Roe,Red Velvet Mousse,64.0,Mousse,,2025-12-27 01:26:50,mousse,2025-12,fast_food
+Roumi Roe,Red Berry Cheesecake,52.0,Cheesecake,,2025-12-27 01:26:50,cheesecake,2025-12,fast_food
+Roumi Roe,Lotus Cheese Cake,57.0,Cheesecake,,2025-12-27 01:26:50,cheesecake,2025-12,fast_food
+Roumi Roe,Pistachio Cheesecake,62.0,Cheesecake,,2025-12-27 01:26:50,cheesecake,2025-12,fast_food
+Roumi Roe,Tofe Cheesecake,57.0,Cheesecake,,2025-12-27 01:26:50,cheesecake,2025-12,fast_food
+Roumi Roe,Raspberry Cheesecake Jar,65.0,Cheesecake,,2025-12-27 01:26:50,cheesecake,2025-12,fast_food
+Roumi Roe,Pistachio Lazloza,92.0,Lazloza ,,2025-12-27 01:26:50,lazloza,2025-12,fast_food
+Roumi Roe,Lotus Lazloza,82.0,Lazloza ,,2025-12-27 01:26:50,lazloza,2025-12,fast_food
+Roumi Roe,Jelly.,29.0,Jelly ,,2025-12-27 01:26:50,jelly,2025-12,fast_food
+Roumi Roe,Jelly Pudding,32.0,Jelly ,,2025-12-27 01:26:50,jelly,2025-12,fast_food
+Roumi Roe,Vanilla Ice Cream,30.0,Soft Ice Cream ,,2025-12-27 01:26:50,soft ice cream,2025-12,fast_food
+Roumi Roe,Ice cream (3 scoops),90.0,Hard Ice Cream,,2025-12-27 01:26:50,hard ice cream,2025-12,fast_food
+Roumi Roe,Creme Caramel,31.0,Creme Caramel,,2025-12-27 01:26:50,creme caramel,2025-12,fast_food
+Roumi Roe,Oven Baked Creme Caramel,37.0,Creme Caramel,,2025-12-27 01:26:50,creme caramel,2025-12,fast_food
+Roumi Roe,Ramousa Caramel,49.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Roumi Roe,Momo Chocolate,37.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Roumi Roe,Tata Batata,62.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Roumi Roe,Ramousa Nuts,49.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Roumi Roe,Hakona Batata,51.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Roumi Roe,Red Velvet,34.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Roumi Roe,Jar Cheese Cream Salted Caramel,62.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Chicken Shawarma In Saj Bread Sandwich,123.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,French Fries,48.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Small Garlic Cup,14.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Chicken Shawarma In Saj Box,178.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Spicy Fries,51.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Mexican Chicken Shawarma In Saj Box,178.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Akkawi Cheese,59.0,Wrap Sandwiches,,2025-12-27 01:26:50,wrap sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Thyme Sandwich,48.0,Wrap Sandwiches,,2025-12-27 01:26:50,wrap sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Cheese With Thyme Sandwich,59.0,Wrap Sandwiches,,2025-12-27 01:26:50,wrap sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Oriental Sausage Sandwich,96.0,Wrap Sandwiches,,2025-12-27 01:26:50,wrap sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Oriental Sausage With Cheese Sandwich,108.0,Wrap Sandwiches,,2025-12-27 01:26:50,wrap sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Kofta Sandwich,96.0,Wrap Sandwiches,,2025-12-27 01:26:50,wrap sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Kofta With Cheese Sandwich,108.0,Wrap Sandwiches,,2025-12-27 01:26:50,wrap sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Chicken With Mushroom Sandwich,101.0,Wrap Sandwiches,,2025-12-27 01:26:50,wrap sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Steak With Mushroom Sandwich,108.0,Wrap Sandwiches,,2025-12-27 01:26:50,wrap sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Hot Dog With Cheese Sandwich,96.0,Wrap Sandwiches,,2025-12-27 01:26:50,wrap sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Labneh Sandwich,47.0,Wrap Sandwiches,,2025-12-27 01:26:50,wrap sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Beef Hotdog Sandwich,103.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,French Fries Sandwich,55.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Spicy French Fries Sandwich,57.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Triple Triple Offer,397.0,Sharing Box,,2025-12-27 01:26:50,sharing box,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,EL Akeel Offer,287.0,Sharing Box,,2025-12-27 01:26:50,sharing box,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Tex Mix Box,300.0,Sharing Box,,2025-12-27 01:26:50,sharing box,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Tex Fries Box,122.0,Sharing Box,,2025-12-27 01:26:50,sharing box,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Junior BOX 1 Chicken And 2 Shish,290.0,Juniors,,2025-12-27 01:26:50,juniors,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Junior Box 2 Chicken And 1 Beef,342.0,Juniors,,2025-12-27 01:26:50,juniors,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Junior Saj Beef,100.0,Juniors,,2025-12-27 01:26:50,juniors,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Junior Saj Chicken,78.0,Juniors,,2025-12-27 01:26:50,juniors,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Junior Saj Shish Taouk,66.0,Juniors,,2025-12-27 01:26:50,juniors,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Mexican Shawarma In Pita Bread Sandwich,101.0,Shawerma,,2025-12-27 01:26:50,shawerma,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Beef Shawarma In Pita Bread Sandwich,130.0,Shawerma,,2025-12-27 01:26:50,shawerma,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Chicken Shawarma In Pita Bread Sandwich,101.0,Shawerma,,2025-12-27 01:26:50,shawerma,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Mexican Shawarma In Saj Bread Sandwich,123.0,Shawerma,,2025-12-27 01:26:50,shawerma,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Beef Shawerma In Saj Bread Sandwich,171.0,Shawerma,,2025-12-27 01:26:50,shawerma,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Chicken Shawerma In Samoun Bread,126.0,Shawerma,,2025-12-27 01:26:50,shawerma,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Mexican Chicken Shawerma In Samoun Bread,126.0,Shawerma,,2025-12-27 01:26:50,shawerma,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Beef Shawerma In Samoun Bread,178.0,Shawerma,,2025-12-27 01:26:50,shawerma,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Beef Shawarma In Saj Box,226.0,Shawerma,,2025-12-27 01:26:50,shawerma,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Mixed Shawarma In Saj Box,226.0,Shawerma,,2025-12-27 01:26:50,shawerma,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Fattoush Salad,60.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Chicken Shawarma In Saj Bread Sandwich,Tabbouleh Salad,53.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Chicken Shawarma In Saj Bread Sandwich,Greek Salad,75.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Chicken Shawarma In Saj Bread Sandwich,Big Cup Garlic,34.0,Extra,,2025-12-27 01:26:50,extra,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Small Cup Mexican,14.0,Extra,,2025-12-27 01:26:50,extra,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Big Cup Mexican,34.0,Extra,,2025-12-27 01:26:50,extra,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Small Cup Tahina,14.0,Extra,,2025-12-27 01:26:50,extra,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Big Cup Tahini,34.0,Extra,,2025-12-27 01:26:50,extra,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,V Super Soda Cola Drink,30.0,Drinks,,2025-12-27 01:26:50,drinks,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Mineral Water,16.0,Drinks,,2025-12-27 01:26:50,drinks,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Mango Juice,62.0,Drinks,,2025-12-27 01:26:50,drinks,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Sobia Juice,55.0,Drinks,,2025-12-27 01:26:50,drinks,2025-12,fast_food
+Chicken Shawarma In Saj Bread Sandwich,Big Cola,21.0,Drinks,,2025-12-27 01:26:50,drinks,2025-12,fast_food
+Chicken Shawerma Sandwich,Chicken Shawerma Sandwich,120.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawerma Sandwich,Garlic Dip,17.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawerma Sandwich,French Fries Packet,50.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawerma Sandwich,Meat Shawerma Sandwich,135.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawerma Sandwich,French Fries Sandwich,50.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Chicken Shawerma Sandwich,Trio Offer,207.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma Sandwich,Mix Box Offer,250.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma Sandwich,Duetto Offer,109.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma Sandwich,Take Off Offer ,265.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma Sandwich,Shawarmer Sausage Meal Offer,276.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma Sandwich,Shawermer Mix Grill Meal Offer,276.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma Sandwich,Shawermer Shish Tawook Meal Offer,276.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma Sandwich,Shawermer Iranian Kebab Meal Offer,276.0,Offers,,2025-12-27 01:26:50,offers,2025-12,fast_food
+Chicken Shawerma Sandwich,Iranian Kebab Sandwich,105.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawerma Sandwich,Oriental Sausage Sandwich,95.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawerma Sandwich,Shish Tawook Sandwich,110.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawerma Sandwich,Hawawshi,110.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Chicken Shawerma Sandwich,Tahini,23.0,Sides & Baverages,,2025-12-27 01:26:50,sides & baverages,2025-12,fast_food
+Chicken Shawerma Sandwich,Pickles,17.0,Sides & Baverages,,2025-12-27 01:26:50,sides & baverages,2025-12,fast_food
+Chicken Shawerma Sandwich,FLO Water,17.0,Sides & Baverages,,2025-12-27 01:26:50,sides & baverages,2025-12,fast_food
+Oriental Sausage Sandwich,Oriental Sausage Sandwich,39.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Oriental Sausage Sandwich,Smoked Sausage Sandwich,39.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Oriental Sausage Sandwich,Marinated Tomatoes Salad,12.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,healthy
+Oriental Sausage Sandwich,Tahini salad ,10.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,healthy
+Oriental Sausage Sandwich,Sakalans Sandwich,37.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Oriental Sausage Sandwich,Turkish Sausage Sandwich,36.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Oriental Sausage Sandwich,Ezz Basha Kofta,42.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Oriental Sausage Sandwich,Qeshta With Jam Sandwich,34.0,Sweet Sandwiches,,2025-12-27 01:26:50,sweet sandwiches,2025-12,fast_food
+Oriental Sausage Sandwich,Qeshta With Halawa Sandwich,34.0,Sweet Sandwiches,,2025-12-27 01:26:50,sweet sandwiches,2025-12,fast_food
+Oriental Sausage Sandwich,Qeshta With Honey Sandwich,34.0,Sweet Sandwiches,,2025-12-27 01:26:50,sweet sandwiches,2025-12,fast_food
+Oriental Sausage Sandwich,Green Hot Pepper,7.0,Side Dishes,,2025-12-27 01:26:50,side dishes,2025-12,fast_food
+Oriental Sausage Sandwich, Pickles,7.0,Side Dishes,,2025-12-27 01:26:50,side dishes,2025-12,fast_food
+Oriental Sausage Sandwich,Mineral Water,10.0,Soft Drinks,,2025-12-27 01:26:50,soft drinks,2025-12,fast_food
+Monthly Feeding,Monthly Feeding,300.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+Monthly Feeding,Kafarat Meal 1,85.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+Monthly Feeding,Kafarat Meal 2,85.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+Monthly Feeding,Daily Hot Meal For A Student For A Month- Schools,550.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+Monthly Feeding,First Chance Program  (Fighting stunting)- Pregnant Mother Food Box For a Month,1000.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+Monthly Feeding,Food Box ,1500.0,Gaza Urgent Relief,,2025-12-27 01:26:50,gaza urgent relief,2025-12,fast_food
+Monthly Feeding,Money Zakat,50.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Sadaqah Jariyah,50.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Gaza Urgent relief,1000.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Nurseries and Schools Daily Nutrition,50.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Daily Feeding for orphans,95.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Free Mart,700.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Endowment Local Fisheries,1000.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Empowering housewives,1000.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Forsa Oula to Combat Stunting,1200.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Kaffara,85.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Monthly Feeding,700.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Tekia El Mahrousa,85.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Charitable meat program,690.0,Donations ,,2025-12-27 01:26:50,donations,2025-12,fast_food
+Monthly Feeding,Monthly food box,400.0,Supporting Palestinian families in Egypt,,2025-12-27 01:26:50,supporting palestinian families in egypt,2025-12,fast_food
+Monthly Feeding,Purchase voucher 600.LE,600.0,Supporting Palestinian families in Egypt,,2025-12-27 01:26:50,supporting palestinian families in egypt,2025-12,fast_food
+Monthly Feeding,Purchase voucher 900.LE,900.0,Supporting Palestinian families in Egypt,,2025-12-27 01:26:50,supporting palestinian families in egypt,2025-12,fast_food
+Monthly Feeding,Purchase voucher 1200.LE,1200.0,Supporting Palestinian families in Egypt,,2025-12-27 01:26:50,supporting palestinian families in egypt,2025-12,fast_food
+Monthly Feeding,Hot Meals,65.0,Supporting Palestinian families in Egypt,,2025-12-27 01:26:50,supporting palestinian families in egypt,2025-12,fast_food
+Monthly Feeding,First Chance Program (Fighting stunting)- Breast Feeding Mother Food Box For a Month,800.0,First Chance Program  (Fighting Stunting),,2025-12-27 01:26:50,first chance program fighting stunting,2025-12,fast_food
+Monthly Feeding,Daily Hot Meal For The Student- Nurseries,25.0,Build for Tomorrow's Program,,2025-12-27 01:26:50,build for tomorrows program,2025-12,fast_food
+Monthly Feeding,Daily Hot Meal For The Student- Schools ,25.0,Build for Tomorrow's Program,,2025-12-27 01:26:50,build for tomorrows program,2025-12,fast_food
+Monthly Feeding,Daily Hot Meal For A Student For A Month- Nurseries ,550.0,Build for Tomorrow's Program,,2025-12-27 01:26:50,build for tomorrows program,2025-12,fast_food
+Monthly Feeding,Daily Hot Meal For The Student For An Academic Year (7 months)- Nurseries ,2300.0,Build for Tomorrow's Program,,2025-12-27 01:26:50,build for tomorrows program,2025-12,fast_food
+Monthly Feeding,Daily Hot Meal For The Student For An Academic Year (7 months)- Schools,2300.0,Build for Tomorrow's Program,,2025-12-27 01:26:50,build for tomorrows program,2025-12,fast_food
+Special Hawawshi,Orzo Soup,15.0,Picks for you 🔥,5.0,2025-12-27 01:26:50,featured,2025-12,fast_food
+Special Hawawshi,Large Meal Offer,190.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Special Hawawshi,Shish Tawook Offer,185.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Special Hawawshi,El Primo 1 Offer ,195.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Special Hawawshi,Small Meal Offer ,110.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Special Hawawshi,El Afrad Meal 1 Offer,145.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Special Hawawshi,Ana W Sa7by Meal Offer ,290.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Special Hawawshi,Al Azouma Offer,1000.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Special Hawawshi,Combo Offer,185.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Special Hawawshi,Al Awfar Offer,475.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Special Hawawshi,Family Meal Offer,900.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Special Hawawshi,Medium Meal Offer ,175.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,fast_food
+Special Hawawshi,Charcoal Grilled Liver And Giblets And Rice Order,99.0,Offers,5.0,2025-12-27 01:26:50,offers,2025-12,healthy
+Special Hawawshi,Kebab Sandwich,150.0,Sandwiches,5.0,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Special Hawawshi,Sliced Charcoal Grilled Chicken,400.0,Grills,5.0,2025-12-27 01:26:50,grill,2025-12,healthy
+Special Hawawshi,Whole Charcoal Grilled Chicken,400.0,Grills,5.0,2025-12-27 01:26:50,grill,2025-12,healthy
+Special Hawawshi,Grilled Chicken,410.0,Grills,5.0,2025-12-27 01:26:50,grill,2025-12,healthy
+Special Hawawshi,Morsi Meal,200.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Al Awfar Meal,200.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Quarter Chicken Meal,110.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Quarter Chicken Meal With Rice,125.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Meal of quarter chicken and 2 fingers of kunduz kofta,125.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Kofta Meal ,125.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Kofta Meal With Rice,140.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Quarter Chicken Meal With Quarter Kofta And Rice And Vegetables,240.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Half Chicken Meal With Rice,200.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Kandouz Tarb Meal With Rice,125.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Quarter Chicken Meal With Liver And Giblets,150.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Mutton Kofta Meal With Rice,150.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Mutton Kebab And Kofta Meal And Rice,250.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Mutton Tarb Meal With Rice,150.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Order Liver And Giblets With Roasted Onions And Rice ,110.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,A Quarter Chicken Meal With A Skewer Of Kofta And Skewer Of Liver And Giblets And Rice,180.0,Meals,5.0,2025-12-27 01:26:50,meals,2025-12,fast_food
+Special Hawawshi,Pickled Eggplant Platter,20.0,Salads,5.0,2025-12-27 01:26:50,salads,2025-12,healthy
+Special Hawawshi,Baladi Bread ,3.0,Side Items,5.0,2025-12-27 01:26:50,sides,2025-12,fast_food
+Special Hawawshi,Ketchup Packet ,1.0,Side Items,5.0,2025-12-27 01:26:50,sides,2025-12,fast_food
+Special Hawawshi,Spiro Spats 330ml,20.0,Soft Drinks,5.0,2025-12-27 01:26:50,soft drinks,2025-12,fast_food
+Half Grilled Chicken Platter,Half Grilled Chicken Platter,234.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,healthy
+Half Grilled Chicken Platter,Orzo Soup,46.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Half Grilled Chicken Platter,Large Molokhia,78.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Half Grilled Chicken Platter,Vermicelli Rice,46.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Half Grilled Chicken Platter,Shish Tawook Meal,150.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Half Grilled Chicken Platter,Green Salad,26.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,healthy
+Half Grilled Chicken Platter,Rokak Piece,85.0,Appetizers,,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Rokak With Minced Meat Tray,325.0,Appetizers,,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Kobeba - 2 Pieces,85.0,Appetizers,,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Meat Sambousek,129.0,Appetizers,,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Cabbage,103.0,Appetizers,,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Mombar,111.0,Appetizers,,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Bahia Appetizers Platter - Medium,338.0,Appetizers,,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Kobeba - 4 Pieces,156.0,Appetizers,,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,French Fries,52.0,Appetizers,,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Plain Muammar Rice Casserole ,117.0,Appetizers,,2025-12-27 01:26:50,appetizers,2025-12,fast_food
+Half Grilled Chicken Platter,Potatoes,42.0,Breakfast,,2025-12-27 01:26:50,breakfast,2025-12,fast_food
+Half Grilled Chicken Platter,Pigeon With Grits Soup,48.0,Soups,,2025-12-27 01:26:50,soups,2025-12,fast_food
+Half Grilled Chicken Platter,Plain Knuckles Soup,39.0,Soups,,2025-12-27 01:26:50,soups,2025-12,fast_food
+Half Grilled Chicken Platter,Cream Of Chicken Soup,78.0,Soups,,2025-12-27 01:26:50,soups,2025-12,fast_food
+Half Grilled Chicken Platter,Lentil Soup,52.0,Soups,,2025-12-27 01:26:50,soups,2025-12,fast_food
+Half Grilled Chicken Platter,Baladi Hawawshi,111.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Half Grilled Chicken Platter,Mix Hawawshi Meal,273.0,Snacks Meals,,2025-12-27 01:26:50,snacks meals,2025-12,fast_food
+Half Grilled Chicken Platter,Mix Grills And Kofta Meal,228.0,Snacks Meals,,2025-12-27 01:26:50,snacks meals,2025-12,fast_food
+Half Grilled Chicken Platter,Kofta Meal,228.0,Snacks Meals,,2025-12-27 01:26:50,snacks meals,2025-12,fast_food
+Half Grilled Chicken Platter,Shish Tawook With Kofta Meal,234.0,Snacks Meals,,2025-12-27 01:26:50,snacks meals,2025-12,fast_food
+Half Grilled Chicken Platter,Tarb Meal,371.0,Snacks Meals,,2025-12-27 01:26:50,snacks meals,2025-12,fast_food
+Half Grilled Chicken Platter,Grilled Chicken Breasts Meal,241.0,Snacks Meals,,2025-12-27 01:26:50,snacks meals,2025-12,healthy
+Half Grilled Chicken Platter,Casserole of trotters,371.0,Casseroles,,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Okra With Mutton Meat Casserole And Chickpeas,351.0,Casseroles,,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Meat With Onions And Carrots Casserole,325.0,Casseroles,,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,+18 Casserole,423.0,Casseroles,,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Oxtail Casserole,481.0,Casseroles,,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Mesakaa With Minced Meat Casserole,143.0,Casseroles,,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Sauteed Vegetables,59.0,Casseroles,,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Plain Vegetables,59.0,Casseroles,,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,El Sultan Casserole,338.0,Casseroles,,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Oven Baked Rice With Meat Casserole,364.0,Casseroles,,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,Oven Baked Bechamel Pasta Casserole,182.0,Casseroles,,2025-12-27 01:26:50,casseroles,2025-12,fast_food
+Half Grilled Chicken Platter,1/2 Kilo Shish Tawook,358.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/4 Kilo Kebab And Kofta,364.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/2 Kilo Lamb Ribs,845.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/4 Kilo Lamb Kebab,397.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Shish Chicken,455.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Whole Grilled Chicken,455.0,Grills,,2025-12-27 01:26:50,grill,2025-12,healthy
+Half Grilled Chicken Platter,Shish Tawook,715.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Beef Fillet,1299.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Grilled Oriental Sausage,819.0,Grills,,2025-12-27 01:26:50,grill,2025-12,healthy
+Half Grilled Chicken Platter,Mutton Tarb,1430.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Mutton Nefa,1235.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Mutton Kebab,1560.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Mutton Kebab And Kofta,1430.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Bahia Mix,519.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/4 Kilo Shish Tawook,182.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/3 Kilo Lamb Kofta,390.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/3 Kilo Kebab And Kofta,481.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/3 Kilo Lamb Kebab,520.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Mix Nefa,389.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/4 Kilo Neva,312.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/3 Kilo Nefa,416.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/2 Kilo Neva,618.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Mix Stuffed Pigeon,514.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/3 Kilo Shish Tawook,241.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Small Mix Kebab,384.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Large Mix Kebab,514.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Mutton Kofta,1170.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/2 Kilo Lamb Kebab,780.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/2 Kilo Kebab And Kofta,715.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/2 Kilo Lamb Kofta,585.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/3 Kilo Oriental Sausage,273.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/4 Kilo Oriental Sausage,208.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/2 Kilo Oriental Sausage,410.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/4 Kilo Of Lamb Kofta,299.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/2 Kilo Grilled Beef Fillet,650.0,Grills,,2025-12-27 01:26:50,grill,2025-12,healthy
+Half Grilled Chicken Platter,Grilled Steak ,442.0,Grills,,2025-12-27 01:26:50,grill,2025-12,healthy
+Half Grilled Chicken Platter,Mutton Ribs,1690.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/3 Kilo Muton Ribs,566.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,1/4 Kilo Mutton Ribs,429.0,Grills,,2025-12-27 01:26:50,grill,2025-12,fast_food
+Half Grilled Chicken Platter,Mutton Shank Platter,514.0,Grills Platter,,2025-12-27 01:26:50,grills platter,2025-12,fast_food
+Half Grilled Chicken Platter,Mutton Ouzi Platter,514.0,Grills Platter,,2025-12-27 01:26:50,grills platter,2025-12,fast_food
+Half Grilled Chicken Platter,Mutton Nefa Platter,436.0,Grills Platter,,2025-12-27 01:26:50,grills platter,2025-12,fast_food
+Half Grilled Chicken Platter,Half Shish Chicken Platter,234.0,Grills Platter,,2025-12-27 01:26:50,grills platter,2025-12,fast_food
+Half Grilled Chicken Platter,Lamb Rib,416.0,Grills Platter,,2025-12-27 01:26:50,grills platter,2025-12,fast_food
+Half Grilled Chicken Platter,Stuffed Pigeon With Rice,234.0,Roasted Items,,2025-12-27 01:26:50,roasted items,2025-12,fast_food
+Half Grilled Chicken Platter,War2et Sogo2,234.0,Eldasma Orders,,2025-12-27 01:26:50,eldasma orders,2025-12,fast_food
+Half Grilled Chicken Platter,Mix Baladi Platter With Leia,306.0,Eldasma Orders,,2025-12-27 01:26:50,eldasma orders,2025-12,fast_food
+Half Grilled Chicken Platter,War2et Lahm,488.0,Eldasma Orders,,2025-12-27 01:26:50,eldasma orders,2025-12,fast_food
+Half Grilled Chicken Platter,Grilled Mutton Liver Platter,306.0,Eldasma Orders,,2025-12-27 01:26:50,eldasma orders,2025-12,healthy
+Half Grilled Chicken Platter,Oriental Sausage Platter,228.0,Eldasma Orders,,2025-12-27 01:26:50,eldasma orders,2025-12,fast_food
+Half Grilled Chicken Platter,Bahia Tray,1599.0,Family Meals,,2025-12-27 01:26:50,family meals,2025-12,fast_food
+Half Grilled Chicken Platter,Elbaraka Tray,1495.0,Family Meals,,2025-12-27 01:26:50,family meals,2025-12,fast_food
+Half Grilled Chicken Platter,El Senya,1138.0,Family Meals,,2025-12-27 01:26:50,family meals,2025-12,fast_food
+Half Grilled Chicken Platter,El Walema,1274.0,Family Meals,,2025-12-27 01:26:50,family meals,2025-12,fast_food
+Half Grilled Chicken Platter,Lmet El 7bayeb,1755.0,Family Meals,,2025-12-27 01:26:50,family meals,2025-12,fast_food
+Half Grilled Chicken Platter,Basmati Rice,59.0,Rice,,2025-12-27 01:26:50,rice,2025-12,fast_food
+Half Grilled Chicken Platter,Khalta Rice With Nuts,78.0,Rice,,2025-12-27 01:26:50,rice,2025-12,fast_food
+Half Grilled Chicken Platter,Liver Rice,156.0,Rice,,2025-12-27 01:26:50,rice,2025-12,fast_food
+Half Grilled Chicken Platter,Oriental Sausage Rice,156.0,Rice,,2025-12-27 01:26:50,rice,2025-12,fast_food
+Half Grilled Chicken Platter,Bahia Mutton Ouzi Fatteh,519.0,Fatteh,,2025-12-27 01:26:50,fatteh,2025-12,fast_food
+Half Grilled Chicken Platter,Fatteh With Roasted Meat Fatteh,1131.0,Fatteh,,2025-12-27 01:26:50,fatteh,2025-12,fast_food
+Half Grilled Chicken Platter,Plain Fatteh With Vinegar And Garlic,59.0,Fatteh,,2025-12-27 01:26:50,fatteh,2025-12,fast_food
+Half Grilled Chicken Platter,Roasted Meat Fatteh,319.0,Fatteh,,2025-12-27 01:26:50,fatteh,2025-12,fast_food
+Half Grilled Chicken Platter,Mutton Shank Fatteh,519.0,Fatteh,,2025-12-27 01:26:50,fatteh,2025-12,fast_food
+Half Grilled Chicken Platter,Garlic Dip,31.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Pickled Tomato,29.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Sesame Paste Salad,31.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Pickled Eggplant,29.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Turkish Salad,29.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Baba Ghannoug,31.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Yogurt Salad,31.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Pickles,26.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Mix Salad Platter,59.0,Salads,,2025-12-27 01:26:50,salads,2025-12,healthy
+Half Grilled Chicken Platter,Bread,13.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Half Grilled Chicken Platter,Nuts,59.0,Side Items,,2025-12-27 01:26:50,sides,2025-12,fast_food
+Half Grilled Chicken Platter,Shish Tawook With Kofta And Rice,208.0,Kids Meals,,2025-12-27 01:26:50,kids meals,2025-12,fast_food
+Half Grilled Chicken Platter,Shish Tawook With Rice Meal Kids,182.0,Kids Meals,,2025-12-27 01:26:50,kids meals,2025-12,fast_food
+Half Grilled Chicken Platter,Small Mineral Water,22.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Half Grilled Chicken Platter,Pepsi Can,35.0,Beverages,,2025-12-27 01:26:50,beverages,2025-12,fast_food
+Half Grilled Chicken Platter,Rice Pudding,52.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,fast_food
+Half Grilled Chicken Platter,Charcoal Grilled Konafa,117.0,Desserts,,2025-12-27 01:26:50,desserts,2025-12,healthy
+Medium shrimp sandwich,Medium shrimp sandwich,90.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Medium shrimp sandwich,Liver sandwich,45.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Medium shrimp sandwich,1/4 kilo liver,150.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Medium shrimp sandwich,1/8 kilo liver,80.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Medium shrimp sandwich,Mokh sandwich,80.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,fast_food
+Medium shrimp sandwich,Liver salad,10.0,Picks for you 🔥,,2025-12-27 01:26:50,featured,2025-12,healthy
+Medium shrimp sandwich,Mixed sandwich,70.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Medium shrimp sandwich,Fillet sandwich,50.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Medium shrimp sandwich,Liver loaf,90.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Medium shrimp sandwich,Mokh loaf,160.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Medium shrimp sandwich,Medium shrimp loaf,180.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Medium shrimp sandwich,Mixed loaf,140.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Medium shrimp sandwich,Fillet loaf,100.0,Sandwiches,,2025-12-27 01:26:50,sandwiches,2025-12,fast_food
+Medium shrimp sandwich,kilo liver,550.0,Liver,,2025-12-27 01:26:50,liver,2025-12,fast_food
+Medium shrimp sandwich,3/4 kilo liver,430.0,Liver,,2025-12-27 01:26:50,liver,2025-12,fast_food
+Medium shrimp sandwich,1/2 kilo liver,290.0,Liver,,2025-12-27 01:26:50,liver,2025-12,fast_food
+Medium shrimp sandwich,Kilo Alexandrian liver,600.0,Alexandrian liver,,2025-12-27 01:26:50,alexandrian liver,2025-12,fast_food
+Medium shrimp sandwich,3/4 kilo Alexandrian liver,450.0,Alexandrian liver,,2025-12-27 01:26:50,alexandrian liver,2025-12,fast_food
+Medium shrimp sandwich,1/2 kilo Alexandrian liver,300.0,Alexandrian liver,,2025-12-27 01:26:50,alexandrian liver,2025-12,fast_food
+Medium shrimp sandwich,1/4 kilo Alexandrian liver,150.0,Alexandrian liver,,2025-12-27 01:26:50,alexandrian liver,2025-12,fast_food
+Medium shrimp sandwich,1/8 kilo Alexandrian liver,80.0,Alexandrian liver,,2025-12-27 01:26:50,alexandrian liver,2025-12,fast_food
+Medium shrimp sandwich,kilo Mokh,1350.0,Mokh,,2025-12-27 01:26:50,mokh,2025-12,fast_food
+Medium shrimp sandwich,3/4 kilo Mokh,1020.0,Mokh,,2025-12-27 01:26:50,mokh,2025-12,fast_food
+Medium shrimp sandwich,1/2 kilo Mokh,680.0,Mokh,,2025-12-27 01:26:50,mokh,2025-12,fast_food
+Medium shrimp sandwich,1/4 kilo Mokh,340.0,Mokh,,2025-12-27 01:26:50,mokh,2025-12,fast_food
+Medium shrimp sandwich,1/8 kilo Mokh,170.0,Mokh,,2025-12-27 01:26:50,mokh,2025-12,fast_food
+Medium shrimp sandwich,kilo mixed,760.0,Mixed,,2025-12-27 01:26:50,mixed,2025-12,fast_food
+Medium shrimp sandwich,3/4 kilo mixed,600.0,Mixed,,2025-12-27 01:26:50,mixed,2025-12,fast_food
+Medium shrimp sandwich,1/2 kilo mixed,400.0,Mixed,,2025-12-27 01:26:50,mixed,2025-12,fast_food
+Medium shrimp sandwich,1/4 kilo mixed,200.0,Mixed,,2025-12-27 01:26:50,mixed,2025-12,fast_food
+Medium shrimp sandwich,1/8 kilo mixed,105.0,Mixed,,2025-12-27 01:26:50,mixed,2025-12,fast_food
+Medium shrimp sandwich,kilo fillet,650.0,Fillet,,2025-12-27 01:26:50,fillet,2025-12,fast_food
+Medium shrimp sandwich,3/4 kilo fillet,510.0,Fillet,,2025-12-27 01:26:50,fillet,2025-12,fast_food
+Medium shrimp sandwich,1/2 kilo fillet,430.0,Fillet,,2025-12-27 01:26:50,fillet,2025-12,fast_food
+Medium shrimp sandwich,1/4 kilo fillet,170.0,Fillet,,2025-12-27 01:26:50,fillet,2025-12,fast_food
+Medium shrimp sandwich,1/8 kilo fillet,100.0,Fillet,,2025-12-27 01:26:50,fillet,2025-12,fast_food
+Medium shrimp sandwich,Kilo Shrimp,1600.0,Medium shrimp,,2025-12-27 01:26:50,medium shrimp,2025-12,fast_food
+Medium shrimp sandwich,3/4 kilo medium shrimp,1280.0,Medium shrimp,,2025-12-27 01:26:50,medium shrimp,2025-12,fast_food
+Medium shrimp sandwich,1/2 kilo shrimp,850.0,Medium shrimp,,2025-12-27 01:26:50,medium shrimp,2025-12,fast_food
+Medium shrimp sandwich,1/4 Kilo Shrimp,425.0,Medium shrimp,,2025-12-27 01:26:50,medium shrimp,2025-12,fast_food
+Medium shrimp sandwich,1/8 Kilo Shrimp,230.0,Medium shrimp,,2025-12-27 01:26:50,medium shrimp,2025-12,fast_food
+Medium shrimp sandwich,Liver meal,110.0,Meals,,2025-12-27 01:26:50,meals,2025-12,fast_food
+Medium shrimp sandwich,Mokh meal,200.0,Meals,,2025-12-27 01:26:50,meals,2025-12,fast_food
+Medium shrimp sandwich,Fillet meal,130.0,Meals,,2025-12-27 01:26:50,meals,2025-12,fast_food
+Medium shrimp sandwich,Shrimp meal,220.0,Meals,,2025-12-27 01:26:50,meals,2025-12,fast_food
+Medium shrimp sandwich,Plain rice small,30.0,rice,,2025-12-27 01:26:50,rice,2025-12,fast_food
+Medium shrimp sandwich,Plain rice Large,60.0,rice,,2025-12-27 01:26:50,rice,2025-12,fast_food
+Medium shrimp sandwich,Green salad,10.0,Extras,,2025-12-27 01:26:50,extras,2025-12,healthy
+Medium shrimp sandwich,Tahini salad,10.0,Extras,,2025-12-27 01:26:50,extras,2025-12,healthy
+Medium shrimp sandwich,Pickled Cucumbers,15.0,Extras,,2025-12-27 01:26:50,extras,2025-12,fast_food
+Medium shrimp sandwich,Bread,2.0,Extras,,2025-12-27 01:26:50,extras,2025-12,fast_food
+Sadaqah Meat,Sadaqah Meat,400.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+Sadaqah Meat,Medium Box,505.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+Sadaqah Meat,Big Box,770.0,Trending 🧡,,2025-12-27 01:26:50,trending,2025-12,fast_food
+Sadaqah Meat,Small Box,350.0,Ramadan Boxes,,2025-12-27 01:26:50,ramadan boxes,2025-12,fast_food
+Sadaqah Meat,8 Masaref Zakah,350.0,Sadakah W Zakah,,2025-12-27 01:26:50,sadakah w zakah,2025-12,fast_food
+Sadaqah Meat,Sadakah,350.0,Sadakah W Zakah,,2025-12-27 01:26:50,sadakah w zakah,2025-12,fast_food
+Sadaqah Meat,Sadakah Garyah,350.0,Sadakah W Zakah,,2025-12-27 01:26:50,sadakah w zakah,2025-12,fast_food
+Sadaqah Meat,Artificial Limbs,350.0,Sadakah W Zakah,,2025-12-27 01:26:50,sadakah w zakah,2025-12,fast_food
+Sadaqah Meat,Orphan Marriage,350.0,Sadakah W Zakah,,2025-12-27 01:26:50,sadakah w zakah,2025-12,fast_food
+Sadaqah Meat,Heart Surgeries,350.0,Sadakah W Zakah,,2025-12-27 01:26:50,sadakah w zakah,2025-12,fast_food
+Sadaqah Meat,Orphan Kafalah,350.0,Sadakah W Zakah,,2025-12-27 01:26:50,sadakah w zakah,2025-12,fast_food
+Sadaqah Meat,Eyes Surgeries,350.0,Sadakah W Zakah,,2025-12-27 01:26:50,sadakah w zakah,2025-12,fast_food
+Sadaqah Meat,Fadw W Nazr Meat,350.0,Sadakah W Zakah,,2025-12-27 01:26:50,sadakah w zakah,2025-12,fast_food
+Sadaqah Meat,Blanket,220.0,Satr W Dafa Campaign,,2025-12-27 01:26:50,satr w dafa campaign,2025-12,fast_food
+Sadaqah Meat,Bed Quilt,305.0,Satr W Dafa Campaign,,2025-12-27 01:26:50,satr w dafa campaign,2025-12,fast_food
+Sadaqah Meat,Share Apart Of Clean Water Connection,350.0,Clean Water And Sanitation,,2025-12-27 01:26:50,clean water and sanitation,2025-12,fast_food
+Sadaqah Meat,Share Apart Of Small Projects,350.0,Decent Work,,2025-12-27 01:26:50,decent work,2025-12,fast_food
+Sadaqah Meat,Share Apart Of Renovation houses,350.0,Sustainable Cities,,2025-12-27 01:26:50,sustainable cities,2025-12,fast_food
+Sadaqah Meat,Food Box,250.0,ETAAM Al taam,,2025-12-27 01:26:50,etaam al taam,2025-12,fast_food

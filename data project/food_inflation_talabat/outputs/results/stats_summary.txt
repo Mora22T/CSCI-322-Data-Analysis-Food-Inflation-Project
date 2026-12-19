@@ -1,0 +1,13 @@
+q1_months: 1
+q1_note: Insufficient months (or missing inflation values) to compute trend correlation/regression.
+q2_n_healthy: 122
+q2_n_fast_food: 1304
+q2_mean_healthy: 125.15983606557377
+q2_mean_fast_food: 264.93481595092027
+q2_t_stat: -7.372332774285803
+q2_p_value: 2.512029635872278e-12
+q2_cohens_d: -0.38143631188954497
+q3_modelA_note: Not enough months/rows for price-change regression (needs multi-month data).
+q3_modelB_beta_rating: -57.707892431084446
+q3_modelB_p_rating: 0.47302906444275916
+q3_modelB_r2: 0.001181599734805916
